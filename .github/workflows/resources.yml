@@ -18,3 +18,9 @@ jobs:
                       /opt/hostedtoolcache /usr/share/swift /usr/local/share/boost
           sudo docker image prune -af > /dev/null
           df -h / /mnt
+      - name: Publish summary
+        run: |
+          echo "::notice title=cpu::$(nproc) cores, $(lscpu | grep 'Model name' | cut -d: -f2 | xargs)"
+          echo "::notice title=ram::$(free -h | awk '/Mem:/{print "RAM "$2} /Swap:/{print "swap "$2}' | xargs)"
+          echo "::notice title=disk::$(df -h --output=target,size,avail / /mnt | tail -n +2 | xargs)"
+          echo "::notice title=kvm::$(ls /dev/kvm 2>/dev/null || echo none)"
