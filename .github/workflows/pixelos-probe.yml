@@ -1,0 +1,75 @@
+name: pixelos-probe
+on: workflow_dispatch
+
+jobs:
+  probe:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Free disk and merge free space
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /usr/local/.ghcup \
+                      /opt/hostedtoolcache /usr/share/swift /usr/local/share/boost
+          sudo docker image prune -af
+          sudo swapoff -a && sudo rm -f /swapfile /mnt/swapfile
+          devs=""
+          add() { sudo fallocate -l "$2G" "$1"; devs="$devs $(sudo losetup -f --show "$1")"; }
+          avail() { df -BG --output=avail "$1" | tail -1 | tr -dc 0-9; }
+          if [ "$(stat -c %d /mnt)" != "$(stat -c %d /)" ]; then add /mnt/pv.img $(( $(avail /mnt) - 2 )); fi
+          add /pv.img $(( $(avail /) - 10 ))
+          sudo vgcreate vg $devs
+          sudo lvcreate -l 100%FREE -n lv vg
+          sudo mkfs.ext4 -q /dev/vg/lv
+          sudo mkdir /aosp && sudo mount /dev/vg/lv /aosp && sudo chown $USER /aosp
+          df -h / /mnt /aosp; nproc; free -h
+
+      - name: Install repo
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq git-lfs
+          sudo curl -fsSL https://storage.googleapis.com/git-repo-downloads/repo -o /usr/local/bin/repo
+          sudo chmod +x /usr/local/bin/repo
+          git config --global user.name probe
+          git config --global user.email probe@example.com
+          git config --global color.ui false
+          git lfs install
+
+      - name: Sync PixelOS seventeen-qpr2
+        run: |
+          cd /aosp
+          repo init -u https://github.com/PixelOS-AOSP/android_manifest.git \
+            -b seventeen-qpr2 --depth=1 --git-lfs -g default,-darwin
+          ( while sleep 300; do df -h /aosp | tail -1; done ) &
+          timeout 5h repo sync -c -j8 --no-tags --no-clone-bundle --optimized-fetch --fail-fast
+
+      - name: Report
+        if: always()
+        run: |
+          df -h /aosp
+          sudo du -sh /aosp/.repo 2>/dev/null || true
+
+      - name: Drop git metadata
+        run: |
+          rm -rf /aosp/.repo
+          find /aosp -name .git -prune -exec rm -rf {} +
+          df -h /aosp
+
+      - name: Check product config (RAM test)
+        shell: bash
+        run: |
+          mkdir -p /aosp/device/darker
+          cp -r device/darker/cf /aosp/device/darker/
+          free=$(df -BG --output=avail /aosp | tail -1 | tr -dc 0-9)
+          if [ "$free" -gt 40 ]; then
+            sudo fallocate -l 24G /aosp/swap && sudo chmod 600 /aosp/swap
+            sudo mkswap /aosp/swap && sudo swapon /aosp/swap
+          fi
+          cd /aosp
+          set +e
+          source build/envsetup.sh
+          breakfast cf userdebug || exit 1
+          timeout 90m build/soong/soong_ui.bash --make-mode nothing
+          rc=$?
+          free -h; df -h /aosp
+          exit $rc
