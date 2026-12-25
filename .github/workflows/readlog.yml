@@ -1,0 +1,17 @@
+name: readlog
+on: workflow_dispatch
+permissions:
+  actions: read
+  contents: read
+jobs:
+  r:
+    runs-on: ubuntu-24.04
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/${{ github.repository }}/actions/jobs/160261587544/logs | cut -c30-330 > l.txt
+          note() { local m; m=$(head -c 3900); echo "::notice title=$1::${m//$'\n'/%0A}"; }
+          grep -iE "^error|error:|^panic|^fatal|killed|no space|signal|out of memory|exit status" l.txt | grep -vE "contrib|echo|grep" | head -30 | note errors
+          grep -n -B25 -m1 "FAILED: out/soong/build" l.txt | tail -26 | note before_fail
+          tail -n 45 l.txt | note tail
