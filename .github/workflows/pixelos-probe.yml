@@ -86,7 +86,9 @@ jobs:
           { source build/envsetup.sh && breakfast cf userdebug && timeout 90m build/soong/soong_ui.bash --make-mode nothing; } > /tmp/cfg.log 2>&1
           rc=$?
           echo "::notice title=cfg_end::rc=$rc free=$(df -h --output=avail /aosp | tail -1 | xargs) $(free -h | xargs)"
-          grep -iE "error|fatal|fail|no such|not found|cannot|missing|killed|denied" /tmp/cfg.log | head -4 | while read -r l; do echo "::notice title=cfg_err::$l"; done
-          tail -n 5 /tmp/cfg.log | while read -r l; do echo "::notice title=cfg_tail::$l"; done
+          note() { local m; m=$(tail -c 3800); m=${m//'%'/'%25'}; m=${m//$'\r'/}; m=${m//$'\n'/'%0A'}; echo "::notice title=$1::$m"; }
+          grep -B60 "soong bootstrap failed" /tmp/cfg.log | grep -vE "sandboxing|regenerating" | note log
+          grep -m1 -A30 -E "FAILED:|error:|^panic:" /tmp/cfg.log | head -c 3800 | note first_error
+          cat out/soong/siso_output 2>/dev/null | grep -m1 -A30 -E "FAILED|error|panic" | head -c 3800 | note siso
           free -h; df -h /aosp
           exit $rc
