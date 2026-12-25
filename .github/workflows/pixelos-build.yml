@@ -67,6 +67,15 @@ jobs:
         echo "::notice title=contrib::$(echo $files | head -c 3000)"
         [ -n "$files" ] && sed -i -E 's/[A-Za-z0-9_.]*\.google\.contributions\.prebuilt//g' $files
         find device/google/cuttlefish -name Android.bp -exec sed -i '/trendy_team_desktop_display/d' {} +
+        python3 - <<'PY'
+        import re
+        p='build/soong/cmd/soong_build/main.go'
+        s=open(p).read()
+        s,n=re.subn(r'func main\(\) \{\n',lambda m:m[0]+'\tdebug.SetGCPercent(25)\n',s,count=1)
+        if '"runtime/debug"' not in s: s=s.replace('import (\n','import (\n\t"runtime/debug"\n',1)
+        open(p,'w').write(s)
+        print('gc patch',n,'other SetGCPercent:',s.count('SetGCPercent')-1)
+        PY
         find /aosp -exec touch -h -d 2026-01-01 {} +
     - name: Build
       shell: bash
@@ -80,7 +89,7 @@ jobs:
         ( while sleep 120; do free -h | sed -n '2,3p'; df -h /aosp | tail -1; tail -n1 /tmp/b.log; rm -rf /aosp/out/target/product/*/symbols; done ) &
         mon=$!
         sudo systemctl stop systemd-oomd.service systemd-oomd.socket
-        sudo systemd-run --scope -q -p MemoryMax=14G -p OOMPolicy=continue sudo -u "$USER" -H bash /tmp/b.sh > /tmp/b.log 2>&1
+        sudo systemd-run --scope -q -p MemoryHigh=14G -p MemoryMax=15G -p OOMPolicy=continue sudo -u "$USER" -H bash /tmp/b.sh > /tmp/b.log 2>&1
         rc=$?
         kill $mon
         k=$( (sudo dmesg; sudo journalctl -b --no-pager -u 'systemd-oomd*') | grep -iE "out of memory|oom-kill|killed process|Killed .*scope" | tail -8 | cut -c1-300); echo "::notice title=oom::${k//$'\n'/%0A}"
@@ -162,6 +171,15 @@ jobs:
         echo "::notice title=contrib::$(echo $files | head -c 3000)"
         [ -n "$files" ] && sed -i -E 's/[A-Za-z0-9_.]*\.google\.contributions\.prebuilt//g' $files
         find device/google/cuttlefish -name Android.bp -exec sed -i '/trendy_team_desktop_display/d' {} +
+        python3 - <<'PY'
+        import re
+        p='build/soong/cmd/soong_build/main.go'
+        s=open(p).read()
+        s,n=re.subn(r'func main\(\) \{\n',lambda m:m[0]+'\tdebug.SetGCPercent(25)\n',s,count=1)
+        if '"runtime/debug"' not in s: s=s.replace('import (\n','import (\n\t"runtime/debug"\n',1)
+        open(p,'w').write(s)
+        print('gc patch',n,'other SetGCPercent:',s.count('SetGCPercent')-1)
+        PY
         find /aosp -exec touch -h -d 2026-01-01 {} +
     - uses: actions/download-artifact@v4
       with:
@@ -181,7 +199,7 @@ jobs:
         ( while sleep 120; do free -h | sed -n '2,3p'; df -h /aosp | tail -1; tail -n1 /tmp/b.log; rm -rf /aosp/out/target/product/*/symbols; done ) &
         mon=$!
         sudo systemctl stop systemd-oomd.service systemd-oomd.socket
-        sudo systemd-run --scope -q -p MemoryMax=14G -p OOMPolicy=continue sudo -u "$USER" -H bash /tmp/b.sh > /tmp/b.log 2>&1
+        sudo systemd-run --scope -q -p MemoryHigh=14G -p MemoryMax=15G -p OOMPolicy=continue sudo -u "$USER" -H bash /tmp/b.sh > /tmp/b.log 2>&1
         rc=$?
         kill $mon
         k=$( (sudo dmesg; sudo journalctl -b --no-pager -u 'systemd-oomd*') | grep -iE "out of memory|oom-kill|killed process|Killed .*scope" | tail -8 | cut -c1-300); echo "::notice title=oom::${k//$'\n'/%0A}"
@@ -264,6 +282,15 @@ jobs:
         echo "::notice title=contrib::$(echo $files | head -c 3000)"
         [ -n "$files" ] && sed -i -E 's/[A-Za-z0-9_.]*\.google\.contributions\.prebuilt//g' $files
         find device/google/cuttlefish -name Android.bp -exec sed -i '/trendy_team_desktop_display/d' {} +
+        python3 - <<'PY'
+        import re
+        p='build/soong/cmd/soong_build/main.go'
+        s=open(p).read()
+        s,n=re.subn(r'func main\(\) \{\n',lambda m:m[0]+'\tdebug.SetGCPercent(25)\n',s,count=1)
+        if '"runtime/debug"' not in s: s=s.replace('import (\n','import (\n\t"runtime/debug"\n',1)
+        open(p,'w').write(s)
+        print('gc patch',n,'other SetGCPercent:',s.count('SetGCPercent')-1)
+        PY
         find /aosp -exec touch -h -d 2026-01-01 {} +
     - uses: actions/download-artifact@v4
       with:
@@ -283,7 +310,7 @@ jobs:
         ( while sleep 120; do free -h | sed -n '2,3p'; df -h /aosp | tail -1; tail -n1 /tmp/b.log; rm -rf /aosp/out/target/product/*/symbols; done ) &
         mon=$!
         sudo systemctl stop systemd-oomd.service systemd-oomd.socket
-        sudo systemd-run --scope -q -p MemoryMax=14G -p OOMPolicy=continue sudo -u "$USER" -H bash /tmp/b.sh > /tmp/b.log 2>&1
+        sudo systemd-run --scope -q -p MemoryHigh=14G -p MemoryMax=15G -p OOMPolicy=continue sudo -u "$USER" -H bash /tmp/b.sh > /tmp/b.log 2>&1
         rc=$?
         kill $mon
         k=$( (sudo dmesg; sudo journalctl -b --no-pager -u 'systemd-oomd*') | grep -iE "out of memory|oom-kill|killed process|Killed .*scope" | tail -8 | cut -c1-300); echo "::notice title=oom::${k//$'\n'/%0A}"
@@ -366,6 +393,15 @@ jobs:
         echo "::notice title=contrib::$(echo $files | head -c 3000)"
         [ -n "$files" ] && sed -i -E 's/[A-Za-z0-9_.]*\.google\.contributions\.prebuilt//g' $files
         find device/google/cuttlefish -name Android.bp -exec sed -i '/trendy_team_desktop_display/d' {} +
+        python3 - <<'PY'
+        import re
+        p='build/soong/cmd/soong_build/main.go'
+        s=open(p).read()
+        s,n=re.subn(r'func main\(\) \{\n',lambda m:m[0]+'\tdebug.SetGCPercent(25)\n',s,count=1)
+        if '"runtime/debug"' not in s: s=s.replace('import (\n','import (\n\t"runtime/debug"\n',1)
+        open(p,'w').write(s)
+        print('gc patch',n,'other SetGCPercent:',s.count('SetGCPercent')-1)
+        PY
         find /aosp -exec touch -h -d 2026-01-01 {} +
     - uses: actions/download-artifact@v4
       with:
@@ -385,7 +421,7 @@ jobs:
         ( while sleep 120; do free -h | sed -n '2,3p'; df -h /aosp | tail -1; tail -n1 /tmp/b.log; rm -rf /aosp/out/target/product/*/symbols; done ) &
         mon=$!
         sudo systemctl stop systemd-oomd.service systemd-oomd.socket
-        sudo systemd-run --scope -q -p MemoryMax=14G -p OOMPolicy=continue sudo -u "$USER" -H bash /tmp/b.sh > /tmp/b.log 2>&1
+        sudo systemd-run --scope -q -p MemoryHigh=14G -p MemoryMax=15G -p OOMPolicy=continue sudo -u "$USER" -H bash /tmp/b.sh > /tmp/b.log 2>&1
         rc=$?
         kill $mon
         k=$( (sudo dmesg; sudo journalctl -b --no-pager -u 'systemd-oomd*') | grep -iE "out of memory|oom-kill|killed process|Killed .*scope" | tail -8 | cut -c1-300); echo "::notice title=oom::${k//$'\n'/%0A}"
@@ -468,6 +504,15 @@ jobs:
         echo "::notice title=contrib::$(echo $files | head -c 3000)"
         [ -n "$files" ] && sed -i -E 's/[A-Za-z0-9_.]*\.google\.contributions\.prebuilt//g' $files
         find device/google/cuttlefish -name Android.bp -exec sed -i '/trendy_team_desktop_display/d' {} +
+        python3 - <<'PY'
+        import re
+        p='build/soong/cmd/soong_build/main.go'
+        s=open(p).read()
+        s,n=re.subn(r'func main\(\) \{\n',lambda m:m[0]+'\tdebug.SetGCPercent(25)\n',s,count=1)
+        if '"runtime/debug"' not in s: s=s.replace('import (\n','import (\n\t"runtime/debug"\n',1)
+        open(p,'w').write(s)
+        print('gc patch',n,'other SetGCPercent:',s.count('SetGCPercent')-1)
+        PY
         find /aosp -exec touch -h -d 2026-01-01 {} +
     - uses: actions/download-artifact@v4
       with:
@@ -487,7 +532,7 @@ jobs:
         ( while sleep 120; do free -h | sed -n '2,3p'; df -h /aosp | tail -1; tail -n1 /tmp/b.log; rm -rf /aosp/out/target/product/*/symbols; done ) &
         mon=$!
         sudo systemctl stop systemd-oomd.service systemd-oomd.socket
-        sudo systemd-run --scope -q -p MemoryMax=14G -p OOMPolicy=continue sudo -u "$USER" -H bash /tmp/b.sh > /tmp/b.log 2>&1
+        sudo systemd-run --scope -q -p MemoryHigh=14G -p MemoryMax=15G -p OOMPolicy=continue sudo -u "$USER" -H bash /tmp/b.sh > /tmp/b.log 2>&1
         rc=$?
         kill $mon
         k=$( (sudo dmesg; sudo journalctl -b --no-pager -u 'systemd-oomd*') | grep -iE "out of memory|oom-kill|killed process|Killed .*scope" | tail -8 | cut -c1-300); echo "::notice title=oom::${k//$'\n'/%0A}"
