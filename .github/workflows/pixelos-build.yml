@@ -98,6 +98,13 @@ jobs:
         m=$(grep -E "^(error|FAILED):" /tmp/b.log | sort -u | head -c 3800); m=${m//$'\n'/%0A}; echo "::notice title=err::$m"
         sudo swapoff /aosp/swap && sudo rm /aosp/swap
         exit $rc
+    - name: Save log to repo
+      if: always()
+      env:
+        GH_TOKEN: ${{ github.token }}
+      run: |
+        { grep -nE -i -A3 "^error|error:|^panic|fatal error|killed|no space|cannot allocate" /tmp/b.log | head -150; echo ----TAIL----; tail -n 150 /tmp/b.log; } | cut -c1-600 | tail -c 60000 > /tmp/short.log
+        gh api -X PUT "repos/$GITHUB_REPOSITORY/contents/logs/$GITHUB_RUN_ID-$GITHUB_JOB.txt" -f message="log $GITHUB_JOB" -f content="$(base64 -w0 /tmp/short.log)" > /dev/null
     - name: Pack out
       run: cd /aosp && tar -I "zstd -T0 -3" -cf /aosp/out.tar.zst out && rm -rf out && ls -lh out.tar.zst
     - uses: actions/upload-artifact@v4
@@ -208,6 +215,13 @@ jobs:
         m=$(grep -E "^(error|FAILED):" /tmp/b.log | sort -u | head -c 3800); m=${m//$'\n'/%0A}; echo "::notice title=err::$m"
         sudo swapoff /aosp/swap && sudo rm /aosp/swap
         exit $rc
+    - name: Save log to repo
+      if: always()
+      env:
+        GH_TOKEN: ${{ github.token }}
+      run: |
+        { grep -nE -i -A3 "^error|error:|^panic|fatal error|killed|no space|cannot allocate" /tmp/b.log | head -150; echo ----TAIL----; tail -n 150 /tmp/b.log; } | cut -c1-600 | tail -c 60000 > /tmp/short.log
+        gh api -X PUT "repos/$GITHUB_REPOSITORY/contents/logs/$GITHUB_RUN_ID-$GITHUB_JOB.txt" -f message="log $GITHUB_JOB" -f content="$(base64 -w0 /tmp/short.log)" > /dev/null
     - name: Pack out
       run: cd /aosp && tar -I "zstd -T0 -3" -cf /aosp/out.tar.zst out && rm -rf out && ls -lh out.tar.zst
     - uses: actions/upload-artifact@v4
@@ -319,6 +333,13 @@ jobs:
         m=$(grep -E "^(error|FAILED):" /tmp/b.log | sort -u | head -c 3800); m=${m//$'\n'/%0A}; echo "::notice title=err::$m"
         sudo swapoff /aosp/swap && sudo rm /aosp/swap
         exit $rc
+    - name: Save log to repo
+      if: always()
+      env:
+        GH_TOKEN: ${{ github.token }}
+      run: |
+        { grep -nE -i -A3 "^error|error:|^panic|fatal error|killed|no space|cannot allocate" /tmp/b.log | head -150; echo ----TAIL----; tail -n 150 /tmp/b.log; } | cut -c1-600 | tail -c 60000 > /tmp/short.log
+        gh api -X PUT "repos/$GITHUB_REPOSITORY/contents/logs/$GITHUB_RUN_ID-$GITHUB_JOB.txt" -f message="log $GITHUB_JOB" -f content="$(base64 -w0 /tmp/short.log)" > /dev/null
     - name: Pack out
       run: cd /aosp && tar -I "zstd -T0 -3" -cf /aosp/out.tar.zst out && rm -rf out && ls -lh out.tar.zst
     - uses: actions/upload-artifact@v4
@@ -430,6 +451,13 @@ jobs:
         m=$(grep -E "^(error|FAILED):" /tmp/b.log | sort -u | head -c 3800); m=${m//$'\n'/%0A}; echo "::notice title=err::$m"
         sudo swapoff /aosp/swap && sudo rm /aosp/swap
         exit $rc
+    - name: Save log to repo
+      if: always()
+      env:
+        GH_TOKEN: ${{ github.token }}
+      run: |
+        { grep -nE -i -A3 "^error|error:|^panic|fatal error|killed|no space|cannot allocate" /tmp/b.log | head -150; echo ----TAIL----; tail -n 150 /tmp/b.log; } | cut -c1-600 | tail -c 60000 > /tmp/short.log
+        gh api -X PUT "repos/$GITHUB_REPOSITORY/contents/logs/$GITHUB_RUN_ID-$GITHUB_JOB.txt" -f message="log $GITHUB_JOB" -f content="$(base64 -w0 /tmp/short.log)" > /dev/null
     - name: Pack out
       run: cd /aosp && tar -I "zstd -T0 -3" -cf /aosp/out.tar.zst out && rm -rf out && ls -lh out.tar.zst
     - uses: actions/upload-artifact@v4
@@ -541,8 +569,17 @@ jobs:
         m=$(grep -E "^(error|FAILED):" /tmp/b.log | sort -u | head -c 3800); m=${m//$'\n'/%0A}; echo "::notice title=err::$m"
         sudo swapoff /aosp/swap && sudo rm /aosp/swap
         exit $rc
+    - name: Save log to repo
+      if: always()
+      env:
+        GH_TOKEN: ${{ github.token }}
+      run: |
+        { grep -nE -i -A3 "^error|error:|^panic|fatal error|killed|no space|cannot allocate" /tmp/b.log | head -150; echo ----TAIL----; tail -n 150 /tmp/b.log; } | cut -c1-600 | tail -c 60000 > /tmp/short.log
+        gh api -X PUT "repos/$GITHUB_REPOSITORY/contents/logs/$GITHUB_RUN_ID-$GITHUB_JOB.txt" -f message="log $GITHUB_JOB" -f content="$(base64 -w0 /tmp/short.log)" > /dev/null
     - uses: actions/upload-artifact@v4
       with:
         name: pixelos-images
         path: /aosp/out/target/product/*/*.img
     needs: s4
+permissions:
+  contents: write
