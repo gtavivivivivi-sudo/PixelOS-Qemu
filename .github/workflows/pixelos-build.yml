@@ -66,6 +66,7 @@ jobs:
         files=$(grep -rlE '\.google\.contributions\.prebuilt' build/release vendor device --include='*.textproto' --include='*.mk' --include='*.scl' 2>/dev/null)
         echo "::notice title=contrib::$(echo $files | head -c 3000)"
         [ -n "$files" ] && sed -i -E 's/[A-Za-z0-9_.]*\.google\.contributions\.prebuilt//g' $files
+        find device/google/cuttlefish -name Android.bp -exec sed -i '/trendy_team_desktop_display/d' {} +
         find /aosp -exec touch -h -d 2026-01-01 {} +
     - name: Build
       shell: bash
@@ -158,6 +159,7 @@ jobs:
         files=$(grep -rlE '\.google\.contributions\.prebuilt' build/release vendor device --include='*.textproto' --include='*.mk' --include='*.scl' 2>/dev/null)
         echo "::notice title=contrib::$(echo $files | head -c 3000)"
         [ -n "$files" ] && sed -i -E 's/[A-Za-z0-9_.]*\.google\.contributions\.prebuilt//g' $files
+        find device/google/cuttlefish -name Android.bp -exec sed -i '/trendy_team_desktop_display/d' {} +
         find /aosp -exec touch -h -d 2026-01-01 {} +
     - uses: actions/download-artifact@v4
       with:
@@ -257,6 +259,7 @@ jobs:
         files=$(grep -rlE '\.google\.contributions\.prebuilt' build/release vendor device --include='*.textproto' --include='*.mk' --include='*.scl' 2>/dev/null)
         echo "::notice title=contrib::$(echo $files | head -c 3000)"
         [ -n "$files" ] && sed -i -E 's/[A-Za-z0-9_.]*\.google\.contributions\.prebuilt//g' $files
+        find device/google/cuttlefish -name Android.bp -exec sed -i '/trendy_team_desktop_display/d' {} +
         find /aosp -exec touch -h -d 2026-01-01 {} +
     - uses: actions/download-artifact@v4
       with:
@@ -356,6 +359,7 @@ jobs:
         files=$(grep -rlE '\.google\.contributions\.prebuilt' build/release vendor device --include='*.textproto' --include='*.mk' --include='*.scl' 2>/dev/null)
         echo "::notice title=contrib::$(echo $files | head -c 3000)"
         [ -n "$files" ] && sed -i -E 's/[A-Za-z0-9_.]*\.google\.contributions\.prebuilt//g' $files
+        find device/google/cuttlefish -name Android.bp -exec sed -i '/trendy_team_desktop_display/d' {} +
         find /aosp -exec touch -h -d 2026-01-01 {} +
     - uses: actions/download-artifact@v4
       with:
@@ -455,6 +459,7 @@ jobs:
         files=$(grep -rlE '\.google\.contributions\.prebuilt' build/release vendor device --include='*.textproto' --include='*.mk' --include='*.scl' 2>/dev/null)
         echo "::notice title=contrib::$(echo $files | head -c 3000)"
         [ -n "$files" ] && sed -i -E 's/[A-Za-z0-9_.]*\.google\.contributions\.prebuilt//g' $files
+        find device/google/cuttlefish -name Android.bp -exec sed -i '/trendy_team_desktop_display/d' {} +
         find /aosp -exec touch -h -d 2026-01-01 {} +
     - uses: actions/download-artifact@v4
       with:
