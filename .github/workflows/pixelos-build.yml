@@ -72,16 +72,18 @@ jobs:
       shell: bash
       run: |
         set +e
-        sudo btrfs filesystem mkswapfile --size 32g /aosp/swap && sudo swapon /aosp/swap
+        sudo btrfs filesystem mkswapfile --size 48g /aosp/swap && sudo swapon /aosp/swap
         echo zstd | sudo tee /sys/module/zswap/parameters/compressor
         echo 1 | sudo tee /sys/module/zswap/parameters/enabled
         printf '%s\n' 'cd /aosp' 'export SOONG_ALLOW_MISSING_DEPENDENCIES=true' 'source build/envsetup.sh && breakfast cf userdebug && timeout 180m build/soong/soong_ui.bash --make-mode -k nothing' > /tmp/b.sh
         touch /tmp/b.log
         ( while sleep 120; do free -h | sed -n '2,3p'; df -h /aosp | tail -1; tail -n1 /tmp/b.log; rm -rf /aosp/out/target/product/*/symbols; done ) &
         mon=$!
-        sudo systemd-run --scope -q -p MemoryMax=14G sudo -u "$USER" -H bash /tmp/b.sh > /tmp/b.log 2>&1
+        sudo systemctl stop systemd-oomd.service systemd-oomd.socket
+        sudo systemd-run --scope -q -p MemoryMax=14G -p OOMPolicy=continue sudo -u "$USER" -H bash /tmp/b.sh > /tmp/b.log 2>&1
         rc=$?
         kill $mon
+        k=$( (sudo dmesg; sudo journalctl -b --no-pager -u 'systemd-oomd*') | grep -iE "out of memory|oom-kill|killed process|Killed .*scope" | tail -8 | cut -c1-300); echo "::notice title=oom::${k//$'\n'/%0A}"
         tail -n 60 /tmp/b.log
         echo "::notice title=end::rc=$rc $(df -h /aosp | tail -1) out=$(du -sh /aosp/out | cut -f1)"
         m=$(grep -E "^(error|FAILED):" /tmp/b.log | sort -u | head -c 3800); m=${m//$'\n'/%0A}; echo "::notice title=err::$m"
@@ -178,9 +180,11 @@ jobs:
         touch /tmp/b.log
         ( while sleep 120; do free -h | sed -n '2,3p'; df -h /aosp | tail -1; tail -n1 /tmp/b.log; rm -rf /aosp/out/target/product/*/symbols; done ) &
         mon=$!
-        sudo systemd-run --scope -q -p MemoryMax=14G sudo -u "$USER" -H bash /tmp/b.sh > /tmp/b.log 2>&1
+        sudo systemctl stop systemd-oomd.service systemd-oomd.socket
+        sudo systemd-run --scope -q -p MemoryMax=14G -p OOMPolicy=continue sudo -u "$USER" -H bash /tmp/b.sh > /tmp/b.log 2>&1
         rc=$?
         kill $mon
+        k=$( (sudo dmesg; sudo journalctl -b --no-pager -u 'systemd-oomd*') | grep -iE "out of memory|oom-kill|killed process|Killed .*scope" | tail -8 | cut -c1-300); echo "::notice title=oom::${k//$'\n'/%0A}"
         tail -n 60 /tmp/b.log
         echo "::notice title=end::rc=$rc $(df -h /aosp | tail -1) out=$(du -sh /aosp/out | cut -f1)"
         m=$(grep -E "^(error|FAILED):" /tmp/b.log | sort -u | head -c 3800); m=${m//$'\n'/%0A}; echo "::notice title=err::$m"
@@ -278,9 +282,11 @@ jobs:
         touch /tmp/b.log
         ( while sleep 120; do free -h | sed -n '2,3p'; df -h /aosp | tail -1; tail -n1 /tmp/b.log; rm -rf /aosp/out/target/product/*/symbols; done ) &
         mon=$!
-        sudo systemd-run --scope -q -p MemoryMax=14G sudo -u "$USER" -H bash /tmp/b.sh > /tmp/b.log 2>&1
+        sudo systemctl stop systemd-oomd.service systemd-oomd.socket
+        sudo systemd-run --scope -q -p MemoryMax=14G -p OOMPolicy=continue sudo -u "$USER" -H bash /tmp/b.sh > /tmp/b.log 2>&1
         rc=$?
         kill $mon
+        k=$( (sudo dmesg; sudo journalctl -b --no-pager -u 'systemd-oomd*') | grep -iE "out of memory|oom-kill|killed process|Killed .*scope" | tail -8 | cut -c1-300); echo "::notice title=oom::${k//$'\n'/%0A}"
         tail -n 60 /tmp/b.log
         echo "::notice title=end::rc=$rc $(df -h /aosp | tail -1) out=$(du -sh /aosp/out | cut -f1)"
         m=$(grep -E "^(error|FAILED):" /tmp/b.log | sort -u | head -c 3800); m=${m//$'\n'/%0A}; echo "::notice title=err::$m"
@@ -378,9 +384,11 @@ jobs:
         touch /tmp/b.log
         ( while sleep 120; do free -h | sed -n '2,3p'; df -h /aosp | tail -1; tail -n1 /tmp/b.log; rm -rf /aosp/out/target/product/*/symbols; done ) &
         mon=$!
-        sudo systemd-run --scope -q -p MemoryMax=14G sudo -u "$USER" -H bash /tmp/b.sh > /tmp/b.log 2>&1
+        sudo systemctl stop systemd-oomd.service systemd-oomd.socket
+        sudo systemd-run --scope -q -p MemoryMax=14G -p OOMPolicy=continue sudo -u "$USER" -H bash /tmp/b.sh > /tmp/b.log 2>&1
         rc=$?
         kill $mon
+        k=$( (sudo dmesg; sudo journalctl -b --no-pager -u 'systemd-oomd*') | grep -iE "out of memory|oom-kill|killed process|Killed .*scope" | tail -8 | cut -c1-300); echo "::notice title=oom::${k//$'\n'/%0A}"
         tail -n 60 /tmp/b.log
         echo "::notice title=end::rc=$rc $(df -h /aosp | tail -1) out=$(du -sh /aosp/out | cut -f1)"
         m=$(grep -E "^(error|FAILED):" /tmp/b.log | sort -u | head -c 3800); m=${m//$'\n'/%0A}; echo "::notice title=err::$m"
@@ -478,9 +486,11 @@ jobs:
         touch /tmp/b.log
         ( while sleep 120; do free -h | sed -n '2,3p'; df -h /aosp | tail -1; tail -n1 /tmp/b.log; rm -rf /aosp/out/target/product/*/symbols; done ) &
         mon=$!
-        sudo systemd-run --scope -q -p MemoryMax=14G sudo -u "$USER" -H bash /tmp/b.sh > /tmp/b.log 2>&1
+        sudo systemctl stop systemd-oomd.service systemd-oomd.socket
+        sudo systemd-run --scope -q -p MemoryMax=14G -p OOMPolicy=continue sudo -u "$USER" -H bash /tmp/b.sh > /tmp/b.log 2>&1
         rc=$?
         kill $mon
+        k=$( (sudo dmesg; sudo journalctl -b --no-pager -u 'systemd-oomd*') | grep -iE "out of memory|oom-kill|killed process|Killed .*scope" | tail -8 | cut -c1-300); echo "::notice title=oom::${k//$'\n'/%0A}"
         tail -n 60 /tmp/b.log
         echo "::notice title=end::rc=$rc $(df -h /aosp | tail -1) out=$(du -sh /aosp/out | cut -f1)"
         m=$(grep -E "^(error|FAILED):" /tmp/b.log | sort -u | head -c 3800); m=${m//$'\n'/%0A}; echo "::notice title=err::$m"
