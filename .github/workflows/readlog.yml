@@ -10,8 +10,10 @@ jobs:
       - env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh api repos/${{ github.repository }}/actions/jobs/160261587544/logs | cut -c30-330 > l.txt
-          note() { local m; m=$(head -c 3900); echo "::notice title=$1::${m//$'\n'/%0A}"; }
-          grep -iE "^error|error:|^panic|^fatal|killed|no space|signal|out of memory|exit status" l.txt | grep -vE "contrib|echo|grep" | head -30 | note errors
-          grep -n -B25 -m1 "FAILED: out/soong/build" l.txt | tail -26 | note before_fail
+          code=$(curl -sSL -o raw.txt -w '%{http_code}' -H "Authorization: Bearer $GH_TOKEN" https://api.github.com/repos/${{ github.repository }}/actions/jobs/160261587544/logs)
+          echo "::notice title=size::http=$code $(wc -lc < raw.txt | xargs)"
+          sed -E 's/^.{28} //; s/\x1b\[[0-9;]*m//g; s/\r//g' raw.txt | cut -c1-300 > l.txt
+          note() { local m; m=$(head -c 3900); m=${m//'%'/'%25'}; echo "::notice title=$1::${m//$'\n'/'%0A'}"; }
+          { grep -iE "error|panic|fatal|killed|no space|signal:|out of memory|exit status" l.txt | grep -vE "contributions|echo |grep " | head -30 || true; } | note errors
+          { grep -B25 -m1 "FAILED: out/soong/build" l.txt || true; } | note before_fail
           tail -n 45 l.txt | note tail
