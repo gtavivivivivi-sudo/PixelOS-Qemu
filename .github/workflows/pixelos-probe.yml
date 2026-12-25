@@ -52,7 +52,8 @@ jobs:
           open('.repo/local_manifests/trim.xml','w').write('<manifest>'+''.join(f'<remove-project name="{n}"/>' for n in sorted(set(names)))+'</manifest>')
           print('removed',len(names),names)
           PY
-          timeout 5h repo sync -c -j8 --no-tags --no-clone-bundle --optimized-fetch --fail-fast 2>&1 | tee /tmp/sync.log
+          set -o pipefail
+          timeout 5h repo sync -c -j8 --no-tags --no-clone-bundle --optimized-fetch --fail-fast 2>&1 | tee /tmp/sync.log 2>&1 | tee /tmp/sync.log
 
       - name: Report
         if: always()
@@ -60,6 +61,8 @@ jobs:
           echo "::notice title=disk::$(df -h /aosp | tail -1 | xargs)"
           grep -iE 'error|fatal|no space|failed' /tmp/sync.log | tail -8 | cut -c1-230 | while read -r l; do echo "::warning::$l"; done || true
           df -h /aosp
+          echo "::notice title=disk::$(df -h /aosp | tail -1)"
+          grep -iE '^(error|fatal)|No space|failed' /tmp/sync.log | tail -8 | while read -r l; do echo "::warning title=sync::$l"; done || true
           sudo du -sh /aosp/.repo 2>/dev/null || true
 
       - name: Drop git metadata
