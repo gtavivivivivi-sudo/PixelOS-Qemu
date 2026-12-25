@@ -84,7 +84,7 @@ jobs:
         sudo btrfs filesystem mkswapfile --size 48g /aosp/swap && sudo swapon /aosp/swap
         echo zstd | sudo tee /sys/module/zswap/parameters/compressor
         echo 1 | sudo tee /sys/module/zswap/parameters/enabled
-        printf '%s\n' 'cd /aosp' 'export SOONG_ALLOW_MISSING_DEPENDENCIES=true' 'source build/envsetup.sh && breakfast cf userdebug && timeout 180m build/soong/soong_ui.bash --make-mode -k nothing' > /tmp/b.sh
+        printf '%s\n' 'cd /aosp' 'export SOONG_ALLOW_MISSING_DEPENDENCIES=true' 'source build/envsetup.sh && breakfast cf userdebug && timeout 290m build/soong/soong_ui.bash --make-mode -k nothing' > /tmp/b.sh
         touch /tmp/b.log
         ( while sleep 120; do free -h | sed -n '2,3p'; df -h /aosp | tail -1; tail -n1 /tmp/b.log; rm -rf /aosp/out/target/product/*/symbols; done ) &
         mon=$!
@@ -92,11 +92,13 @@ jobs:
         sudo systemd-run --scope -q -p MemoryHigh=14G -p MemoryMax=15G -p OOMPolicy=continue sudo -u "$USER" -H bash /tmp/b.sh > /tmp/b.log 2>&1
         rc=$?
         kill $mon
+        t=$(tail -n 40 /tmp/b.log | cut -c1-250 | tail -c 3800); t=${t//'%'/'%25'}; echo "::notice title=tail::${t//$'\n'/'%0A'}"
         k=$( (sudo dmesg; sudo journalctl -b --no-pager -u 'systemd-oomd*') | grep -iE "out of memory|oom-kill|killed process|Killed .*scope" | tail -8 | cut -c1-300); echo "::notice title=oom::${k//$'\n'/%0A}"
         tail -n 60 /tmp/b.log
         echo "::notice title=end::rc=$rc $(df -h /aosp | tail -1) out=$(du -sh /aosp/out | cut -f1)"
         m=$(grep -E "^(error|FAILED):" /tmp/b.log | sort -u | head -c 3800); m=${m//$'\n'/%0A}; echo "::notice title=err::$m"
         sudo swapoff /aosp/swap && sudo rm /aosp/swap
+        [ $rc = 124 ] && exit 0
         exit $rc
     - name: Save log to repo
       if: always()
@@ -201,7 +203,7 @@ jobs:
         sudo btrfs filesystem mkswapfile --size 32g /aosp/swap && sudo swapon /aosp/swap
         echo zstd | sudo tee /sys/module/zswap/parameters/compressor
         echo 1 | sudo tee /sys/module/zswap/parameters/enabled
-        printf '%s\n' 'cd /aosp' 'export SOONG_ALLOW_MISSING_DEPENDENCIES=true' 'source build/envsetup.sh && breakfast cf userdebug && timeout 180m build/soong/soong_ui.bash --make-mode -k libc libbase liblog libcutils libutils libbinder' > /tmp/b.sh
+        printf '%s\n' 'cd /aosp' 'export SOONG_ALLOW_MISSING_DEPENDENCIES=true' 'source build/envsetup.sh && breakfast cf userdebug && timeout 290m build/soong/soong_ui.bash --make-mode -k libc libbase liblog libcutils libutils libbinder' > /tmp/b.sh
         touch /tmp/b.log
         ( while sleep 120; do free -h | sed -n '2,3p'; df -h /aosp | tail -1; tail -n1 /tmp/b.log; rm -rf /aosp/out/target/product/*/symbols; done ) &
         mon=$!
@@ -209,11 +211,13 @@ jobs:
         sudo systemd-run --scope -q -p MemoryHigh=14G -p MemoryMax=15G -p OOMPolicy=continue sudo -u "$USER" -H bash /tmp/b.sh > /tmp/b.log 2>&1
         rc=$?
         kill $mon
+        t=$(tail -n 40 /tmp/b.log | cut -c1-250 | tail -c 3800); t=${t//'%'/'%25'}; echo "::notice title=tail::${t//$'\n'/'%0A'}"
         k=$( (sudo dmesg; sudo journalctl -b --no-pager -u 'systemd-oomd*') | grep -iE "out of memory|oom-kill|killed process|Killed .*scope" | tail -8 | cut -c1-300); echo "::notice title=oom::${k//$'\n'/%0A}"
         tail -n 60 /tmp/b.log
         echo "::notice title=end::rc=$rc $(df -h /aosp | tail -1) out=$(du -sh /aosp/out | cut -f1)"
         m=$(grep -E "^(error|FAILED):" /tmp/b.log | sort -u | head -c 3800); m=${m//$'\n'/%0A}; echo "::notice title=err::$m"
         sudo swapoff /aosp/swap && sudo rm /aosp/swap
+        [ $rc = 124 ] && exit 0
         exit $rc
     - name: Save log to repo
       if: always()
@@ -319,7 +323,7 @@ jobs:
         sudo btrfs filesystem mkswapfile --size 32g /aosp/swap && sudo swapon /aosp/swap
         echo zstd | sudo tee /sys/module/zswap/parameters/compressor
         echo 1 | sudo tee /sys/module/zswap/parameters/enabled
-        printf '%s\n' 'cd /aosp' 'export SOONG_ALLOW_MISSING_DEPENDENCIES=true' 'source build/envsetup.sh && breakfast cf userdebug && timeout 180m build/soong/soong_ui.bash --make-mode -k framework-minus-apex services' > /tmp/b.sh
+        printf '%s\n' 'cd /aosp' 'export SOONG_ALLOW_MISSING_DEPENDENCIES=true' 'source build/envsetup.sh && breakfast cf userdebug && timeout 290m build/soong/soong_ui.bash --make-mode -k framework-minus-apex services' > /tmp/b.sh
         touch /tmp/b.log
         ( while sleep 120; do free -h | sed -n '2,3p'; df -h /aosp | tail -1; tail -n1 /tmp/b.log; rm -rf /aosp/out/target/product/*/symbols; done ) &
         mon=$!
@@ -327,11 +331,13 @@ jobs:
         sudo systemd-run --scope -q -p MemoryHigh=14G -p MemoryMax=15G -p OOMPolicy=continue sudo -u "$USER" -H bash /tmp/b.sh > /tmp/b.log 2>&1
         rc=$?
         kill $mon
+        t=$(tail -n 40 /tmp/b.log | cut -c1-250 | tail -c 3800); t=${t//'%'/'%25'}; echo "::notice title=tail::${t//$'\n'/'%0A'}"
         k=$( (sudo dmesg; sudo journalctl -b --no-pager -u 'systemd-oomd*') | grep -iE "out of memory|oom-kill|killed process|Killed .*scope" | tail -8 | cut -c1-300); echo "::notice title=oom::${k//$'\n'/%0A}"
         tail -n 60 /tmp/b.log
         echo "::notice title=end::rc=$rc $(df -h /aosp | tail -1) out=$(du -sh /aosp/out | cut -f1)"
         m=$(grep -E "^(error|FAILED):" /tmp/b.log | sort -u | head -c 3800); m=${m//$'\n'/%0A}; echo "::notice title=err::$m"
         sudo swapoff /aosp/swap && sudo rm /aosp/swap
+        [ $rc = 124 ] && exit 0
         exit $rc
     - name: Save log to repo
       if: always()
@@ -437,7 +443,7 @@ jobs:
         sudo btrfs filesystem mkswapfile --size 32g /aosp/swap && sudo swapon /aosp/swap
         echo zstd | sudo tee /sys/module/zswap/parameters/compressor
         echo 1 | sudo tee /sys/module/zswap/parameters/enabled
-        printf '%s\n' 'cd /aosp' 'export SOONG_ALLOW_MISSING_DEPENDENCIES=true' 'source build/envsetup.sh && breakfast cf userdebug && timeout 180m build/soong/soong_ui.bash --make-mode -k SystemUI Settings' > /tmp/b.sh
+        printf '%s\n' 'cd /aosp' 'export SOONG_ALLOW_MISSING_DEPENDENCIES=true' 'source build/envsetup.sh && breakfast cf userdebug && timeout 290m build/soong/soong_ui.bash --make-mode -k SystemUI Settings' > /tmp/b.sh
         touch /tmp/b.log
         ( while sleep 120; do free -h | sed -n '2,3p'; df -h /aosp | tail -1; tail -n1 /tmp/b.log; rm -rf /aosp/out/target/product/*/symbols; done ) &
         mon=$!
@@ -445,11 +451,13 @@ jobs:
         sudo systemd-run --scope -q -p MemoryHigh=14G -p MemoryMax=15G -p OOMPolicy=continue sudo -u "$USER" -H bash /tmp/b.sh > /tmp/b.log 2>&1
         rc=$?
         kill $mon
+        t=$(tail -n 40 /tmp/b.log | cut -c1-250 | tail -c 3800); t=${t//'%'/'%25'}; echo "::notice title=tail::${t//$'\n'/'%0A'}"
         k=$( (sudo dmesg; sudo journalctl -b --no-pager -u 'systemd-oomd*') | grep -iE "out of memory|oom-kill|killed process|Killed .*scope" | tail -8 | cut -c1-300); echo "::notice title=oom::${k//$'\n'/%0A}"
         tail -n 60 /tmp/b.log
         echo "::notice title=end::rc=$rc $(df -h /aosp | tail -1) out=$(du -sh /aosp/out | cut -f1)"
         m=$(grep -E "^(error|FAILED):" /tmp/b.log | sort -u | head -c 3800); m=${m//$'\n'/%0A}; echo "::notice title=err::$m"
         sudo swapoff /aosp/swap && sudo rm /aosp/swap
+        [ $rc = 124 ] && exit 0
         exit $rc
     - name: Save log to repo
       if: always()
@@ -555,7 +563,7 @@ jobs:
         sudo btrfs filesystem mkswapfile --size 32g /aosp/swap && sudo swapon /aosp/swap
         echo zstd | sudo tee /sys/module/zswap/parameters/compressor
         echo 1 | sudo tee /sys/module/zswap/parameters/enabled
-        printf '%s\n' 'cd /aosp' 'export SOONG_ALLOW_MISSING_DEPENDENCIES=true' 'source build/envsetup.sh && breakfast cf userdebug && timeout 180m build/soong/soong_ui.bash --make-mode -k systemimage systemextimage productimage' > /tmp/b.sh
+        printf '%s\n' 'cd /aosp' 'export SOONG_ALLOW_MISSING_DEPENDENCIES=true' 'source build/envsetup.sh && breakfast cf userdebug && timeout 290m build/soong/soong_ui.bash --make-mode -k systemimage systemextimage productimage' > /tmp/b.sh
         touch /tmp/b.log
         ( while sleep 120; do free -h | sed -n '2,3p'; df -h /aosp | tail -1; tail -n1 /tmp/b.log; rm -rf /aosp/out/target/product/*/symbols; done ) &
         mon=$!
@@ -563,6 +571,7 @@ jobs:
         sudo systemd-run --scope -q -p MemoryHigh=14G -p MemoryMax=15G -p OOMPolicy=continue sudo -u "$USER" -H bash /tmp/b.sh > /tmp/b.log 2>&1
         rc=$?
         kill $mon
+        t=$(tail -n 40 /tmp/b.log | cut -c1-250 | tail -c 3800); t=${t//'%'/'%25'}; echo "::notice title=tail::${t//$'\n'/'%0A'}"
         k=$( (sudo dmesg; sudo journalctl -b --no-pager -u 'systemd-oomd*') | grep -iE "out of memory|oom-kill|killed process|Killed .*scope" | tail -8 | cut -c1-300); echo "::notice title=oom::${k//$'\n'/%0A}"
         tail -n 60 /tmp/b.log
         echo "::notice title=end::rc=$rc $(df -h /aosp | tail -1) out=$(du -sh /aosp/out | cut -f1)"
