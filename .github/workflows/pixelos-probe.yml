@@ -70,6 +70,7 @@ jobs:
           rm -rf /aosp/.repo
           find /aosp -name .git -prune -exec rm -rf {} +
           df -h /aosp
+          echo "::notice title=after_drop::$(df -h /aosp | tail -1)"
 
       - name: Check product config (RAM test)
         shell: bash
@@ -78,14 +79,14 @@ jobs:
           cp -r device/darker/cf /aosp/device/darker/
           free=$(df -BG --output=avail /aosp | tail -1 | tr -dc 0-9)
           if [ "$free" -gt 40 ]; then
-            sudo fallocate -l 24G /aosp/swap && sudo chmod 600 /aosp/swap
-            sudo mkswap /aosp/swap && sudo swapon /aosp/swap
+            sudo btrfs filesystem mkswapfile --size 24g /aosp/swap && sudo swapon /aosp/swap
           fi
           cd /aosp
           set +e
-          source build/envsetup.sh
-          breakfast cf userdebug || exit 1
-          timeout 90m build/soong/soong_ui.bash --make-mode nothing
+          { source build/envsetup.sh && breakfast cf userdebug && timeout 90m build/soong/soong_ui.bash --make-mode nothing; } > /tmp/cfg.log 2>&1
           rc=$?
+          echo "::notice title=cfg_end::rc=$rc free=$(df -h --output=avail /aosp | tail -1 | xargs) $(free -h | xargs)"
+          grep -iE "error|fatal|fail|no such|not found|cannot|missing|killed|denied" /tmp/cfg.log | head -4 | while read -r l; do echo "::notice title=cfg_err::$l"; done
+          tail -n 5 /tmp/cfg.log | while read -r l; do echo "::notice title=cfg_tail::$l"; done
           free -h; df -h /aosp
           exit $rc
