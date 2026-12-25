@@ -75,7 +75,7 @@ jobs:
         sudo btrfs filesystem mkswapfile --size 32g /aosp/swap && sudo swapon /aosp/swap
         echo zstd | sudo tee /sys/module/zswap/parameters/compressor
         echo 1 | sudo tee /sys/module/zswap/parameters/enabled
-        printf '%s\n' 'cd /aosp' 'export SOONG_ALLOW_MISSING_DEPENDENCIES=true' 'source build/envsetup.sh && breakfast cf userdebug && timeout 180m build/soong/soong_ui.bash --make-mode nothing' > /tmp/b.sh
+        printf '%s\n' 'cd /aosp' 'export SOONG_ALLOW_MISSING_DEPENDENCIES=true' 'source build/envsetup.sh && breakfast cf userdebug && timeout 180m build/soong/soong_ui.bash --make-mode -k nothing' > /tmp/b.sh
         touch /tmp/b.log
         ( while sleep 120; do free -h | sed -n '2,3p'; df -h /aosp | tail -1; tail -n1 /tmp/b.log; rm -rf /aosp/out/target/product/*/symbols; done ) &
         mon=$!
@@ -84,7 +84,7 @@ jobs:
         kill $mon
         tail -n 60 /tmp/b.log
         echo "::notice title=end::rc=$rc $(df -h /aosp | tail -1) out=$(du -sh /aosp/out | cut -f1)"
-        m=$(grep -m1 -A20 -E "FAILED:|error:" /tmp/b.log | head -c 3000); m=${m//$'\n'/%0A}; echo "::notice title=err::$m"
+        m=$(grep -E "^(error|FAILED):" /tmp/b.log | sort -u | head -c 3800); m=${m//$'\n'/%0A}; echo "::notice title=err::$m"
         sudo swapoff /aosp/swap && sudo rm /aosp/swap
         exit $rc
     - name: Pack out
@@ -174,7 +174,7 @@ jobs:
         sudo btrfs filesystem mkswapfile --size 32g /aosp/swap && sudo swapon /aosp/swap
         echo zstd | sudo tee /sys/module/zswap/parameters/compressor
         echo 1 | sudo tee /sys/module/zswap/parameters/enabled
-        printf '%s\n' 'cd /aosp' 'export SOONG_ALLOW_MISSING_DEPENDENCIES=true' 'source build/envsetup.sh && breakfast cf userdebug && timeout 180m build/soong/soong_ui.bash --make-mode libc libbase liblog libcutils libutils libbinder' > /tmp/b.sh
+        printf '%s\n' 'cd /aosp' 'export SOONG_ALLOW_MISSING_DEPENDENCIES=true' 'source build/envsetup.sh && breakfast cf userdebug && timeout 180m build/soong/soong_ui.bash --make-mode -k libc libbase liblog libcutils libutils libbinder' > /tmp/b.sh
         touch /tmp/b.log
         ( while sleep 120; do free -h | sed -n '2,3p'; df -h /aosp | tail -1; tail -n1 /tmp/b.log; rm -rf /aosp/out/target/product/*/symbols; done ) &
         mon=$!
@@ -183,7 +183,7 @@ jobs:
         kill $mon
         tail -n 60 /tmp/b.log
         echo "::notice title=end::rc=$rc $(df -h /aosp | tail -1) out=$(du -sh /aosp/out | cut -f1)"
-        m=$(grep -m1 -A20 -E "FAILED:|error:" /tmp/b.log | head -c 3000); m=${m//$'\n'/%0A}; echo "::notice title=err::$m"
+        m=$(grep -E "^(error|FAILED):" /tmp/b.log | sort -u | head -c 3800); m=${m//$'\n'/%0A}; echo "::notice title=err::$m"
         sudo swapoff /aosp/swap && sudo rm /aosp/swap
         exit $rc
     - name: Pack out
@@ -274,7 +274,7 @@ jobs:
         sudo btrfs filesystem mkswapfile --size 32g /aosp/swap && sudo swapon /aosp/swap
         echo zstd | sudo tee /sys/module/zswap/parameters/compressor
         echo 1 | sudo tee /sys/module/zswap/parameters/enabled
-        printf '%s\n' 'cd /aosp' 'export SOONG_ALLOW_MISSING_DEPENDENCIES=true' 'source build/envsetup.sh && breakfast cf userdebug && timeout 180m build/soong/soong_ui.bash --make-mode framework-minus-apex services' > /tmp/b.sh
+        printf '%s\n' 'cd /aosp' 'export SOONG_ALLOW_MISSING_DEPENDENCIES=true' 'source build/envsetup.sh && breakfast cf userdebug && timeout 180m build/soong/soong_ui.bash --make-mode -k framework-minus-apex services' > /tmp/b.sh
         touch /tmp/b.log
         ( while sleep 120; do free -h | sed -n '2,3p'; df -h /aosp | tail -1; tail -n1 /tmp/b.log; rm -rf /aosp/out/target/product/*/symbols; done ) &
         mon=$!
@@ -283,7 +283,7 @@ jobs:
         kill $mon
         tail -n 60 /tmp/b.log
         echo "::notice title=end::rc=$rc $(df -h /aosp | tail -1) out=$(du -sh /aosp/out | cut -f1)"
-        m=$(grep -m1 -A20 -E "FAILED:|error:" /tmp/b.log | head -c 3000); m=${m//$'\n'/%0A}; echo "::notice title=err::$m"
+        m=$(grep -E "^(error|FAILED):" /tmp/b.log | sort -u | head -c 3800); m=${m//$'\n'/%0A}; echo "::notice title=err::$m"
         sudo swapoff /aosp/swap && sudo rm /aosp/swap
         exit $rc
     - name: Pack out
@@ -374,7 +374,7 @@ jobs:
         sudo btrfs filesystem mkswapfile --size 32g /aosp/swap && sudo swapon /aosp/swap
         echo zstd | sudo tee /sys/module/zswap/parameters/compressor
         echo 1 | sudo tee /sys/module/zswap/parameters/enabled
-        printf '%s\n' 'cd /aosp' 'export SOONG_ALLOW_MISSING_DEPENDENCIES=true' 'source build/envsetup.sh && breakfast cf userdebug && timeout 180m build/soong/soong_ui.bash --make-mode SystemUI Settings' > /tmp/b.sh
+        printf '%s\n' 'cd /aosp' 'export SOONG_ALLOW_MISSING_DEPENDENCIES=true' 'source build/envsetup.sh && breakfast cf userdebug && timeout 180m build/soong/soong_ui.bash --make-mode -k SystemUI Settings' > /tmp/b.sh
         touch /tmp/b.log
         ( while sleep 120; do free -h | sed -n '2,3p'; df -h /aosp | tail -1; tail -n1 /tmp/b.log; rm -rf /aosp/out/target/product/*/symbols; done ) &
         mon=$!
@@ -383,7 +383,7 @@ jobs:
         kill $mon
         tail -n 60 /tmp/b.log
         echo "::notice title=end::rc=$rc $(df -h /aosp | tail -1) out=$(du -sh /aosp/out | cut -f1)"
-        m=$(grep -m1 -A20 -E "FAILED:|error:" /tmp/b.log | head -c 3000); m=${m//$'\n'/%0A}; echo "::notice title=err::$m"
+        m=$(grep -E "^(error|FAILED):" /tmp/b.log | sort -u | head -c 3800); m=${m//$'\n'/%0A}; echo "::notice title=err::$m"
         sudo swapoff /aosp/swap && sudo rm /aosp/swap
         exit $rc
     - name: Pack out
@@ -474,7 +474,7 @@ jobs:
         sudo btrfs filesystem mkswapfile --size 32g /aosp/swap && sudo swapon /aosp/swap
         echo zstd | sudo tee /sys/module/zswap/parameters/compressor
         echo 1 | sudo tee /sys/module/zswap/parameters/enabled
-        printf '%s\n' 'cd /aosp' 'export SOONG_ALLOW_MISSING_DEPENDENCIES=true' 'source build/envsetup.sh && breakfast cf userdebug && timeout 180m build/soong/soong_ui.bash --make-mode systemimage systemextimage productimage' > /tmp/b.sh
+        printf '%s\n' 'cd /aosp' 'export SOONG_ALLOW_MISSING_DEPENDENCIES=true' 'source build/envsetup.sh && breakfast cf userdebug && timeout 180m build/soong/soong_ui.bash --make-mode -k systemimage systemextimage productimage' > /tmp/b.sh
         touch /tmp/b.log
         ( while sleep 120; do free -h | sed -n '2,3p'; df -h /aosp | tail -1; tail -n1 /tmp/b.log; rm -rf /aosp/out/target/product/*/symbols; done ) &
         mon=$!
@@ -483,7 +483,7 @@ jobs:
         kill $mon
         tail -n 60 /tmp/b.log
         echo "::notice title=end::rc=$rc $(df -h /aosp | tail -1) out=$(du -sh /aosp/out | cut -f1)"
-        m=$(grep -m1 -A20 -E "FAILED:|error:" /tmp/b.log | head -c 3000); m=${m//$'\n'/%0A}; echo "::notice title=err::$m"
+        m=$(grep -E "^(error|FAILED):" /tmp/b.log | sort -u | head -c 3800); m=${m//$'\n'/%0A}; echo "::notice title=err::$m"
         sudo swapoff /aosp/swap && sudo rm /aosp/swap
         exit $rc
     - uses: actions/upload-artifact@v4
