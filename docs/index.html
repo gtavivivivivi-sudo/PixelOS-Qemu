@@ -1,0 +1,37 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PixelOS QEMU</title>
+<meta name="claude:search" content="Project page for an unofficial, experimental build of PixelOS for x86-64 virtual machines on GitHub Actions. Available in English and Russian, with a monitor-and-launcher logo and the five build stages.">
+<style>
+:root{color-scheme:light;--bg:#eef2fb;--fg:#131a2e;--dim:#4d5773;--card:#fff;--ac:#3457d5;--onac:#fff}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0f1526;--fg:#e8edfb;--dim:#a4afcc;--card:#19223a;--ac:#8fb8ff;--onac:#0f1526}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0f1526;--fg:#e8edfb;--dim:#a4afcc;--card:#19223a;--ac:#8fb8ff;--onac:#0f1526}
+:root{box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}*{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.55 system-ui,sans-serif}
+main{max-width:1080px;margin:auto;padding:20px}
+html[lang=en] [lang=ru],html[lang=ru] [lang=en]:not(html){display:none}
+header{display:flex;justify-content:flex-end}
+button{font:inherit;border:1px solid var(--ac);background:none;color:var(--fg);border-radius:20px;padding:6px 18px;cursor:pointer}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:center;padding:48px 0}
+h1{font-size:clamp(2.4rem,6vw,4.4rem);line-height:1.05;margin:0 0 20px;letter-spacing:-.02em}
+.hero svg{width:100%;max-width:440px;justify-self:center}
+p{color:var(--dim);max-width:60ch}
+a.go{display:inline-block;background:var(--ac);color:var(--onac);padding:12px 26px;border-radius:28px;text-decoration:none;font-weight:600}
+section{background:var(--card);border-radius:24px;padding:28px;margin-bottom:20px}h2{margin-top:0}
+ol{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;padding:0;list-style-position:inside}
+li{border-top:4px solid var(--ac);padding-top:10px}
+@media(max-width:760px){.hero{grid-template-columns:1fr;gap:24px;padding:24px 0}.hero svg{order:-1;max-width:260px}ol{grid-template-columns:1fr}}
+</style></head><body><main>
+<header><button id="b" type="button">Русский</button></header>
+<div class="hero"><div><h1>PixelOS QEMU</h1>
+<p><span lang="en">An unofficial experiment: building PixelOS with Android 17 for x86-64 virtual machines with Cuttlefish drivers, using free GitHub Actions runners.</span><span lang="ru">Неофициальный эксперимент: сборка PixelOS на Android 17 для виртуальных машин x86-64 с драйверами Cuttlefish на бесплатных раннерах GitHub Actions.</span></p>
+<p><a class="go" href="https://github.com/gtavivivivivi-sudo/PixelOS-Qemu"><span lang="en">Open the repository</span><span lang="ru">Открыть репозиторий</span></a></p></div><svg viewBox="0 0 120 110" role="img" aria-label="PixelOS QEMU"><rect x="4" y="6" width="112" height="80" rx="9" fill="#24304f" stroke="#8fb8ff" stroke-width="3"/><path d="M48 87h24l5 13H43z" fill="#8fb8ff"/><rect x="34" y="101" width="52" height="5" rx="2.5" fill="#8fb8ff"/><rect x="29" y="14" width="62" height="66" rx="5" fill="#0d1220" stroke="#dfe7ff" stroke-width="1.5"/><path d="M29 24h62" stroke="#dfe7ff" stroke-width="1"/><circle cx="35" cy="19" r="1.7" fill="#ff7a90"/><circle cx="41" cy="19" r="1.7" fill="#ffb347"/><circle cx="47" cy="19" r="1.7" fill="#9be27a"/><rect x="37" y="34" width="9" height="9" rx="3" fill="#ffb347"/><rect x="53" y="34" width="9" height="9" rx="3" fill="#5ad1c4"/><rect x="69" y="34" width="9" height="9" rx="3" fill="#ff7a90"/><rect x="37" y="48" width="9" height="9" rx="3" fill="#8fb8ff"/><rect x="53" y="48" width="9" height="9" rx="3" fill="#c9a2ff"/><rect x="69" y="48" width="9" height="9" rx="3" fill="#9be27a"/><rect x="37" y="62" width="9" height="9" rx="3" fill="#ffb347"/><rect x="53" y="62" width="9" height="9" rx="3" fill="#5ad1c4"/><rect x="69" y="62" width="9" height="9" rx="3" fill="#ff7a90"/><rect x="48" y="74" width="24" height="2" rx="1" fill="#dfe7ff"/></svg></div>
+<section><h2><span lang="en">Build pipeline</span><span lang="ru">Этапы сборки</span></h2><p><span lang="en">Each stage hands its output to the next one.</span><span lang="ru">Каждый этап передаёт результат следующему.</span></p><ol><li><span lang="en">Tree analysis</span><span lang="ru">Разбор дерева</span></li><li><span lang="en">Native libraries</span><span lang="ru">Нативные библиотеки</span></li><li><span lang="en">Framework</span><span lang="ru">Framework</span></li><li><span lang="en">System apps</span><span lang="ru">Системные приложения</span></li><li><span lang="en">Glue: system images</span><span lang="ru">Glue: образы системы</span></li></ol></section>
+<section><h2><span lang="en">Status</span><span lang="ru">Статус</span></h2><p><span lang="en">Work in progress. There are no downloadable images yet. Not affiliated with, endorsed or supported by the PixelOS team, Google, the Android Open Source Project, QEMU or GitHub. All names and trademarks belong to their owners. Use at your own risk.</span><span lang="ru">В разработке. Готовых образов пока нет. Проект не связан с командой PixelOS, Google, Android Open Source Project, QEMU и GitHub, не одобрен и не поддерживается ими. Все названия и товарные знаки принадлежат их владельцам. Используйте на свой риск.</span></p></section>
+</main><script>
+var h=document.documentElement,b=document.getElementById('b');
+function set(l){h.lang=l;b.textContent=l=='en'?'Русский':'English';try{localStorage.setItem('l',l)}catch(e){}}
+var s;try{s=localStorage.getItem('l')}catch(e){}
+set(s||(navigator.language.startsWith('ru')?'ru':'en'));
+b.onclick=function(){set(h.lang=='en'?'ru':'en')};
+</script></body></html>
