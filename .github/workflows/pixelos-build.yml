@@ -1,0 +1,478 @@
+name: pixelos-build
+'on':
+  workflow_dispatch: null
+jobs:
+  s1:
+    name: 1 analysis
+    runs-on: ubuntu-24.04
+    timeout-minutes: 355
+    steps:
+    - uses: actions/checkout@v4
+    - name: Free disk and merge free space
+      run: |
+        sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /usr/local/.ghcup \
+                    /opt/hostedtoolcache /usr/share/swift /usr/local/share/boost
+        sudo docker image prune -af
+        sudo swapoff -a && sudo rm -f /swapfile /mnt/swapfile
+        devs=""
+        add() { sudo fallocate -l "$2G" "$1"; devs="$devs $(sudo losetup -f --show "$1")"; }
+        avail() { df -BG --output=avail "$1" | tail -1 | tr -dc 0-9; }
+        if [ "$(stat -c %d /mnt)" != "$(stat -c %d /)" ]; then add /mnt/pv.img $(( $(avail /mnt) - 2 )); fi
+        add /pv.img $(( $(avail /) - 10 ))
+        sudo vgcreate vg $devs
+        sudo lvcreate -l 100%FREE -n lv vg
+        sudo apt-get update -qq && sudo apt-get install -y -qq btrfs-progs
+        sudo mkfs.btrfs -q /dev/vg/lv
+        sudo mkdir /aosp && sudo mount -o compress-force=zstd:3 /dev/vg/lv /aosp && sudo chown $USER /aosp
+        df -h / /mnt /aosp; nproc; free -h
+    - name: Install repo
+      run: |
+        sudo apt-get update -qq && sudo apt-get install -y -qq git-lfs
+        sudo curl -fsSL https://storage.googleapis.com/git-repo-downloads/repo -o /usr/local/bin/repo
+        sudo chmod +x /usr/local/bin/repo
+        git config --global user.name probe
+        git config --global user.email probe@example.com
+        git config --global color.ui false
+        git lfs install
+    - name: Sync PixelOS seventeen-qpr2
+      run: |
+        set -o pipefail
+        cd /aosp
+        repo init -u https://github.com/PixelOS-AOSP/android_manifest.git \
+          -b seventeen-qpr2 --depth=1 --git-lfs -g default,-darwin
+        ( while sleep 300; do df -h /aosp | tail -1; done ) &
+        python3 - <<'PY'
+        import os,re,subprocess,xml.etree.ElementTree as ET
+        x=ET.fromstring(subprocess.check_output(['repo','manifest']))
+        drop=re.compile(r'darwin|^cts$|^platform_testing$|^developers/|^test/(vts|vts-testcase/.*|mts|dts|sts|catbox|cts-root)$|^device/google/[^/]+-kernels?(/|$)|^kernel/prebuilts/.*riscv64|^device/(amlogic|linaro)/|^prebuilts/(clang/host|go|rust-toolchain)/linux-arm64$')
+        names=[p.get('name') for p in x.findall('project') if drop.search(p.get('path') or p.get('name'))]
+        os.makedirs('.repo/local_manifests',exist_ok=True)
+        open('.repo/local_manifests/trim.xml','w').write('<manifest>'+''.join(f'<remove-project name="{n}"/>' for n in sorted(set(names)))+'</manifest>')
+        print('removed',len(names),names)
+        PY
+        set -o pipefail
+        timeout 5h repo sync -c -j8 --no-tags --no-clone-bundle --optimized-fetch --fail-fast 2>&1 | tee /tmp/sync.log 2>&1 | tee /tmp/sync.log
+    - name: Drop git metadata
+      run: |
+        rm -rf /aosp/.repo
+        find /aosp -name .git -prune -exec rm -rf {} +
+        df -h /aosp
+        echo "::notice title=after_drop::$(df -h /aosp | tail -1)"
+    - name: Prepare tree
+      shell: bash
+      run: |
+        mkdir -p /aosp/device/darker && cp -r device/darker/cf /aosp/device/darker/
+        cd /aosp
+        files=$(grep -rlE '\.google\.contributions\.prebuilt' build/release vendor device --include='*.textproto' --include='*.mk' --include='*.scl' 2>/dev/null)
+        echo "::notice title=contrib::$(echo $files | head -c 3000)"
+        [ -n "$files" ] && sed -i -E 's/[A-Za-z0-9_.]*\.google\.contributions\.prebuilt//g' $files
+        find /aosp -exec touch -h -d 2026-01-01 {} +
+    - name: Build
+      shell: bash
+      run: |
+        sudo btrfs filesystem mkswapfile --size 32g /aosp/swap && sudo swapon /aosp/swap
+        echo zstd | sudo tee /sys/module/zswap/parameters/compressor
+        echo 1 | sudo tee /sys/module/zswap/parameters/enabled
+        printf '%s\n' 'cd /aosp' 'export SOONG_ALLOW_MISSING_DEPENDENCIES=true' 'source build/envsetup.sh && breakfast cf userdebug && timeout 180m build/soong/soong_ui.bash --make-mode nothing' > /tmp/b.sh
+        touch /tmp/b.log
+        ( while sleep 120; do free -h | sed -n '2,3p'; df -h /aosp | tail -1; tail -n1 /tmp/b.log; rm -rf /aosp/out/target/product/*/symbols; done ) &
+        mon=$!
+        sudo systemd-run --scope -q -p MemoryMax=14G sudo -u "$USER" -H bash /tmp/b.sh > /tmp/b.log 2>&1
+        rc=$?
+        kill $mon
+        echo "::notice title=end::rc=$rc $(df -h /aosp | tail -1) out=$(du -sh /aosp/out | cut -f1)"
+        m=$(grep -m1 -A20 -E "FAILED:|error:" /tmp/b.log | head -c 3000); m=${m//$'\n'/%0A}; echo "::notice title=err::$m"
+        sudo swapoff /aosp/swap && sudo rm /aosp/swap
+        exit $rc
+    - name: Pack out
+      run: cd /aosp && tar -I "zstd -T0 -3" -cf /aosp/out.tar.zst out && rm -rf out && ls -lh out.tar.zst
+    - uses: actions/upload-artifact@v4
+      with:
+        name: out1
+        path: /aosp/out.tar.zst
+        compression-level: 0
+        retention-days: 1
+  s2:
+    name: 2 native libs
+    runs-on: ubuntu-24.04
+    timeout-minutes: 355
+    steps:
+    - uses: actions/checkout@v4
+    - name: Free disk and merge free space
+      run: |
+        sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /usr/local/.ghcup \
+                    /opt/hostedtoolcache /usr/share/swift /usr/local/share/boost
+        sudo docker image prune -af
+        sudo swapoff -a && sudo rm -f /swapfile /mnt/swapfile
+        devs=""
+        add() { sudo fallocate -l "$2G" "$1"; devs="$devs $(sudo losetup -f --show "$1")"; }
+        avail() { df -BG --output=avail "$1" | tail -1 | tr -dc 0-9; }
+        if [ "$(stat -c %d /mnt)" != "$(stat -c %d /)" ]; then add /mnt/pv.img $(( $(avail /mnt) - 2 )); fi
+        add /pv.img $(( $(avail /) - 10 ))
+        sudo vgcreate vg $devs
+        sudo lvcreate -l 100%FREE -n lv vg
+        sudo apt-get update -qq && sudo apt-get install -y -qq btrfs-progs
+        sudo mkfs.btrfs -q /dev/vg/lv
+        sudo mkdir /aosp && sudo mount -o compress-force=zstd:3 /dev/vg/lv /aosp && sudo chown $USER /aosp
+        df -h / /mnt /aosp; nproc; free -h
+    - name: Install repo
+      run: |
+        sudo apt-get update -qq && sudo apt-get install -y -qq git-lfs
+        sudo curl -fsSL https://storage.googleapis.com/git-repo-downloads/repo -o /usr/local/bin/repo
+        sudo chmod +x /usr/local/bin/repo
+        git config --global user.name probe
+        git config --global user.email probe@example.com
+        git config --global color.ui false
+        git lfs install
+    - name: Sync PixelOS seventeen-qpr2
+      run: |
+        set -o pipefail
+        cd /aosp
+        repo init -u https://github.com/PixelOS-AOSP/android_manifest.git \
+          -b seventeen-qpr2 --depth=1 --git-lfs -g default,-darwin
+        ( while sleep 300; do df -h /aosp | tail -1; done ) &
+        python3 - <<'PY'
+        import os,re,subprocess,xml.etree.ElementTree as ET
+        x=ET.fromstring(subprocess.check_output(['repo','manifest']))
+        drop=re.compile(r'darwin|^cts$|^platform_testing$|^developers/|^test/(vts|vts-testcase/.*|mts|dts|sts|catbox|cts-root)$|^device/google/[^/]+-kernels?(/|$)|^kernel/prebuilts/.*riscv64|^device/(amlogic|linaro)/|^prebuilts/(clang/host|go|rust-toolchain)/linux-arm64$')
+        names=[p.get('name') for p in x.findall('project') if drop.search(p.get('path') or p.get('name'))]
+        os.makedirs('.repo/local_manifests',exist_ok=True)
+        open('.repo/local_manifests/trim.xml','w').write('<manifest>'+''.join(f'<remove-project name="{n}"/>' for n in sorted(set(names)))+'</manifest>')
+        print('removed',len(names),names)
+        PY
+        set -o pipefail
+        timeout 5h repo sync -c -j8 --no-tags --no-clone-bundle --optimized-fetch --fail-fast 2>&1 | tee /tmp/sync.log 2>&1 | tee /tmp/sync.log
+    - name: Drop git metadata
+      run: |
+        rm -rf /aosp/.repo
+        find /aosp -name .git -prune -exec rm -rf {} +
+        df -h /aosp
+        echo "::notice title=after_drop::$(df -h /aosp | tail -1)"
+    - name: Prepare tree
+      shell: bash
+      run: |
+        mkdir -p /aosp/device/darker && cp -r device/darker/cf /aosp/device/darker/
+        cd /aosp
+        files=$(grep -rlE '\.google\.contributions\.prebuilt' build/release vendor device --include='*.textproto' --include='*.mk' --include='*.scl' 2>/dev/null)
+        echo "::notice title=contrib::$(echo $files | head -c 3000)"
+        [ -n "$files" ] && sed -i -E 's/[A-Za-z0-9_.]*\.google\.contributions\.prebuilt//g' $files
+        find /aosp -exec touch -h -d 2026-01-01 {} +
+    - uses: actions/download-artifact@v4
+      with:
+        name: out1
+        path: /aosp
+    - name: Unpack out
+      run: cd /aosp && tar -I zstd -xpf out.tar.zst && rm out.tar.zst
+    - name: Build
+      shell: bash
+      run: |
+        sudo btrfs filesystem mkswapfile --size 32g /aosp/swap && sudo swapon /aosp/swap
+        echo zstd | sudo tee /sys/module/zswap/parameters/compressor
+        echo 1 | sudo tee /sys/module/zswap/parameters/enabled
+        printf '%s\n' 'cd /aosp' 'export SOONG_ALLOW_MISSING_DEPENDENCIES=true' 'source build/envsetup.sh && breakfast cf userdebug && timeout 180m build/soong/soong_ui.bash --make-mode libc libbase liblog libcutils libutils libbinder' > /tmp/b.sh
+        touch /tmp/b.log
+        ( while sleep 120; do free -h | sed -n '2,3p'; df -h /aosp | tail -1; tail -n1 /tmp/b.log; rm -rf /aosp/out/target/product/*/symbols; done ) &
+        mon=$!
+        sudo systemd-run --scope -q -p MemoryMax=14G sudo -u "$USER" -H bash /tmp/b.sh > /tmp/b.log 2>&1
+        rc=$?
+        kill $mon
+        echo "::notice title=end::rc=$rc $(df -h /aosp | tail -1) out=$(du -sh /aosp/out | cut -f1)"
+        m=$(grep -m1 -A20 -E "FAILED:|error:" /tmp/b.log | head -c 3000); m=${m//$'\n'/%0A}; echo "::notice title=err::$m"
+        sudo swapoff /aosp/swap && sudo rm /aosp/swap
+        exit $rc
+    - name: Pack out
+      run: cd /aosp && tar -I "zstd -T0 -3" -cf /aosp/out.tar.zst out && rm -rf out && ls -lh out.tar.zst
+    - uses: actions/upload-artifact@v4
+      with:
+        name: out2
+        path: /aosp/out.tar.zst
+        compression-level: 0
+        retention-days: 1
+    needs: s1
+  s3:
+    name: 3 framework
+    runs-on: ubuntu-24.04
+    timeout-minutes: 355
+    steps:
+    - uses: actions/checkout@v4
+    - name: Free disk and merge free space
+      run: |
+        sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /usr/local/.ghcup \
+                    /opt/hostedtoolcache /usr/share/swift /usr/local/share/boost
+        sudo docker image prune -af
+        sudo swapoff -a && sudo rm -f /swapfile /mnt/swapfile
+        devs=""
+        add() { sudo fallocate -l "$2G" "$1"; devs="$devs $(sudo losetup -f --show "$1")"; }
+        avail() { df -BG --output=avail "$1" | tail -1 | tr -dc 0-9; }
+        if [ "$(stat -c %d /mnt)" != "$(stat -c %d /)" ]; then add /mnt/pv.img $(( $(avail /mnt) - 2 )); fi
+        add /pv.img $(( $(avail /) - 10 ))
+        sudo vgcreate vg $devs
+        sudo lvcreate -l 100%FREE -n lv vg
+        sudo apt-get update -qq && sudo apt-get install -y -qq btrfs-progs
+        sudo mkfs.btrfs -q /dev/vg/lv
+        sudo mkdir /aosp && sudo mount -o compress-force=zstd:3 /dev/vg/lv /aosp && sudo chown $USER /aosp
+        df -h / /mnt /aosp; nproc; free -h
+    - name: Install repo
+      run: |
+        sudo apt-get update -qq && sudo apt-get install -y -qq git-lfs
+        sudo curl -fsSL https://storage.googleapis.com/git-repo-downloads/repo -o /usr/local/bin/repo
+        sudo chmod +x /usr/local/bin/repo
+        git config --global user.name probe
+        git config --global user.email probe@example.com
+        git config --global color.ui false
+        git lfs install
+    - name: Sync PixelOS seventeen-qpr2
+      run: |
+        set -o pipefail
+        cd /aosp
+        repo init -u https://github.com/PixelOS-AOSP/android_manifest.git \
+          -b seventeen-qpr2 --depth=1 --git-lfs -g default,-darwin
+        ( while sleep 300; do df -h /aosp | tail -1; done ) &
+        python3 - <<'PY'
+        import os,re,subprocess,xml.etree.ElementTree as ET
+        x=ET.fromstring(subprocess.check_output(['repo','manifest']))
+        drop=re.compile(r'darwin|^cts$|^platform_testing$|^developers/|^test/(vts|vts-testcase/.*|mts|dts|sts|catbox|cts-root)$|^device/google/[^/]+-kernels?(/|$)|^kernel/prebuilts/.*riscv64|^device/(amlogic|linaro)/|^prebuilts/(clang/host|go|rust-toolchain)/linux-arm64$')
+        names=[p.get('name') for p in x.findall('project') if drop.search(p.get('path') or p.get('name'))]
+        os.makedirs('.repo/local_manifests',exist_ok=True)
+        open('.repo/local_manifests/trim.xml','w').write('<manifest>'+''.join(f'<remove-project name="{n}"/>' for n in sorted(set(names)))+'</manifest>')
+        print('removed',len(names),names)
+        PY
+        set -o pipefail
+        timeout 5h repo sync -c -j8 --no-tags --no-clone-bundle --optimized-fetch --fail-fast 2>&1 | tee /tmp/sync.log 2>&1 | tee /tmp/sync.log
+    - name: Drop git metadata
+      run: |
+        rm -rf /aosp/.repo
+        find /aosp -name .git -prune -exec rm -rf {} +
+        df -h /aosp
+        echo "::notice title=after_drop::$(df -h /aosp | tail -1)"
+    - name: Prepare tree
+      shell: bash
+      run: |
+        mkdir -p /aosp/device/darker && cp -r device/darker/cf /aosp/device/darker/
+        cd /aosp
+        files=$(grep -rlE '\.google\.contributions\.prebuilt' build/release vendor device --include='*.textproto' --include='*.mk' --include='*.scl' 2>/dev/null)
+        echo "::notice title=contrib::$(echo $files | head -c 3000)"
+        [ -n "$files" ] && sed -i -E 's/[A-Za-z0-9_.]*\.google\.contributions\.prebuilt//g' $files
+        find /aosp -exec touch -h -d 2026-01-01 {} +
+    - uses: actions/download-artifact@v4
+      with:
+        name: out2
+        path: /aosp
+    - name: Unpack out
+      run: cd /aosp && tar -I zstd -xpf out.tar.zst && rm out.tar.zst
+    - name: Build
+      shell: bash
+      run: |
+        sudo btrfs filesystem mkswapfile --size 32g /aosp/swap && sudo swapon /aosp/swap
+        echo zstd | sudo tee /sys/module/zswap/parameters/compressor
+        echo 1 | sudo tee /sys/module/zswap/parameters/enabled
+        printf '%s\n' 'cd /aosp' 'export SOONG_ALLOW_MISSING_DEPENDENCIES=true' 'source build/envsetup.sh && breakfast cf userdebug && timeout 180m build/soong/soong_ui.bash --make-mode framework-minus-apex services' > /tmp/b.sh
+        touch /tmp/b.log
+        ( while sleep 120; do free -h | sed -n '2,3p'; df -h /aosp | tail -1; tail -n1 /tmp/b.log; rm -rf /aosp/out/target/product/*/symbols; done ) &
+        mon=$!
+        sudo systemd-run --scope -q -p MemoryMax=14G sudo -u "$USER" -H bash /tmp/b.sh > /tmp/b.log 2>&1
+        rc=$?
+        kill $mon
+        echo "::notice title=end::rc=$rc $(df -h /aosp | tail -1) out=$(du -sh /aosp/out | cut -f1)"
+        m=$(grep -m1 -A20 -E "FAILED:|error:" /tmp/b.log | head -c 3000); m=${m//$'\n'/%0A}; echo "::notice title=err::$m"
+        sudo swapoff /aosp/swap && sudo rm /aosp/swap
+        exit $rc
+    - name: Pack out
+      run: cd /aosp && tar -I "zstd -T0 -3" -cf /aosp/out.tar.zst out && rm -rf out && ls -lh out.tar.zst
+    - uses: actions/upload-artifact@v4
+      with:
+        name: out3
+        path: /aosp/out.tar.zst
+        compression-level: 0
+        retention-days: 1
+    needs: s2
+  s4:
+    name: 4 system apps
+    runs-on: ubuntu-24.04
+    timeout-minutes: 355
+    steps:
+    - uses: actions/checkout@v4
+    - name: Free disk and merge free space
+      run: |
+        sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /usr/local/.ghcup \
+                    /opt/hostedtoolcache /usr/share/swift /usr/local/share/boost
+        sudo docker image prune -af
+        sudo swapoff -a && sudo rm -f /swapfile /mnt/swapfile
+        devs=""
+        add() { sudo fallocate -l "$2G" "$1"; devs="$devs $(sudo losetup -f --show "$1")"; }
+        avail() { df -BG --output=avail "$1" | tail -1 | tr -dc 0-9; }
+        if [ "$(stat -c %d /mnt)" != "$(stat -c %d /)" ]; then add /mnt/pv.img $(( $(avail /mnt) - 2 )); fi
+        add /pv.img $(( $(avail /) - 10 ))
+        sudo vgcreate vg $devs
+        sudo lvcreate -l 100%FREE -n lv vg
+        sudo apt-get update -qq && sudo apt-get install -y -qq btrfs-progs
+        sudo mkfs.btrfs -q /dev/vg/lv
+        sudo mkdir /aosp && sudo mount -o compress-force=zstd:3 /dev/vg/lv /aosp && sudo chown $USER /aosp
+        df -h / /mnt /aosp; nproc; free -h
+    - name: Install repo
+      run: |
+        sudo apt-get update -qq && sudo apt-get install -y -qq git-lfs
+        sudo curl -fsSL https://storage.googleapis.com/git-repo-downloads/repo -o /usr/local/bin/repo
+        sudo chmod +x /usr/local/bin/repo
+        git config --global user.name probe
+        git config --global user.email probe@example.com
+        git config --global color.ui false
+        git lfs install
+    - name: Sync PixelOS seventeen-qpr2
+      run: |
+        set -o pipefail
+        cd /aosp
+        repo init -u https://github.com/PixelOS-AOSP/android_manifest.git \
+          -b seventeen-qpr2 --depth=1 --git-lfs -g default,-darwin
+        ( while sleep 300; do df -h /aosp | tail -1; done ) &
+        python3 - <<'PY'
+        import os,re,subprocess,xml.etree.ElementTree as ET
+        x=ET.fromstring(subprocess.check_output(['repo','manifest']))
+        drop=re.compile(r'darwin|^cts$|^platform_testing$|^developers/|^test/(vts|vts-testcase/.*|mts|dts|sts|catbox|cts-root)$|^device/google/[^/]+-kernels?(/|$)|^kernel/prebuilts/.*riscv64|^device/(amlogic|linaro)/|^prebuilts/(clang/host|go|rust-toolchain)/linux-arm64$')
+        names=[p.get('name') for p in x.findall('project') if drop.search(p.get('path') or p.get('name'))]
+        os.makedirs('.repo/local_manifests',exist_ok=True)
+        open('.repo/local_manifests/trim.xml','w').write('<manifest>'+''.join(f'<remove-project name="{n}"/>' for n in sorted(set(names)))+'</manifest>')
+        print('removed',len(names),names)
+        PY
+        set -o pipefail
+        timeout 5h repo sync -c -j8 --no-tags --no-clone-bundle --optimized-fetch --fail-fast 2>&1 | tee /tmp/sync.log 2>&1 | tee /tmp/sync.log
+    - name: Drop git metadata
+      run: |
+        rm -rf /aosp/.repo
+        find /aosp -name .git -prune -exec rm -rf {} +
+        df -h /aosp
+        echo "::notice title=after_drop::$(df -h /aosp | tail -1)"
+    - name: Prepare tree
+      shell: bash
+      run: |
+        mkdir -p /aosp/device/darker && cp -r device/darker/cf /aosp/device/darker/
+        cd /aosp
+        files=$(grep -rlE '\.google\.contributions\.prebuilt' build/release vendor device --include='*.textproto' --include='*.mk' --include='*.scl' 2>/dev/null)
+        echo "::notice title=contrib::$(echo $files | head -c 3000)"
+        [ -n "$files" ] && sed -i -E 's/[A-Za-z0-9_.]*\.google\.contributions\.prebuilt//g' $files
+        find /aosp -exec touch -h -d 2026-01-01 {} +
+    - uses: actions/download-artifact@v4
+      with:
+        name: out3
+        path: /aosp
+    - name: Unpack out
+      run: cd /aosp && tar -I zstd -xpf out.tar.zst && rm out.tar.zst
+    - name: Build
+      shell: bash
+      run: |
+        sudo btrfs filesystem mkswapfile --size 32g /aosp/swap && sudo swapon /aosp/swap
+        echo zstd | sudo tee /sys/module/zswap/parameters/compressor
+        echo 1 | sudo tee /sys/module/zswap/parameters/enabled
+        printf '%s\n' 'cd /aosp' 'export SOONG_ALLOW_MISSING_DEPENDENCIES=true' 'source build/envsetup.sh && breakfast cf userdebug && timeout 180m build/soong/soong_ui.bash --make-mode SystemUI Settings' > /tmp/b.sh
+        touch /tmp/b.log
+        ( while sleep 120; do free -h | sed -n '2,3p'; df -h /aosp | tail -1; tail -n1 /tmp/b.log; rm -rf /aosp/out/target/product/*/symbols; done ) &
+        mon=$!
+        sudo systemd-run --scope -q -p MemoryMax=14G sudo -u "$USER" -H bash /tmp/b.sh > /tmp/b.log 2>&1
+        rc=$?
+        kill $mon
+        echo "::notice title=end::rc=$rc $(df -h /aosp | tail -1) out=$(du -sh /aosp/out | cut -f1)"
+        m=$(grep -m1 -A20 -E "FAILED:|error:" /tmp/b.log | head -c 3000); m=${m//$'\n'/%0A}; echo "::notice title=err::$m"
+        sudo swapoff /aosp/swap && sudo rm /aosp/swap
+        exit $rc
+    - name: Pack out
+      run: cd /aosp && tar -I "zstd -T0 -3" -cf /aosp/out.tar.zst out && rm -rf out && ls -lh out.tar.zst
+    - uses: actions/upload-artifact@v4
+      with:
+        name: out4
+        path: /aosp/out.tar.zst
+        compression-level: 0
+        retention-days: 1
+    needs: s3
+  s5:
+    name: 5 glue
+    runs-on: ubuntu-24.04
+    timeout-minutes: 355
+    steps:
+    - uses: actions/checkout@v4
+    - name: Free disk and merge free space
+      run: |
+        sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /usr/local/.ghcup \
+                    /opt/hostedtoolcache /usr/share/swift /usr/local/share/boost
+        sudo docker image prune -af
+        sudo swapoff -a && sudo rm -f /swapfile /mnt/swapfile
+        devs=""
+        add() { sudo fallocate -l "$2G" "$1"; devs="$devs $(sudo losetup -f --show "$1")"; }
+        avail() { df -BG --output=avail "$1" | tail -1 | tr -dc 0-9; }
+        if [ "$(stat -c %d /mnt)" != "$(stat -c %d /)" ]; then add /mnt/pv.img $(( $(avail /mnt) - 2 )); fi
+        add /pv.img $(( $(avail /) - 10 ))
+        sudo vgcreate vg $devs
+        sudo lvcreate -l 100%FREE -n lv vg
+        sudo apt-get update -qq && sudo apt-get install -y -qq btrfs-progs
+        sudo mkfs.btrfs -q /dev/vg/lv
+        sudo mkdir /aosp && sudo mount -o compress-force=zstd:3 /dev/vg/lv /aosp && sudo chown $USER /aosp
+        df -h / /mnt /aosp; nproc; free -h
+    - name: Install repo
+      run: |
+        sudo apt-get update -qq && sudo apt-get install -y -qq git-lfs
+        sudo curl -fsSL https://storage.googleapis.com/git-repo-downloads/repo -o /usr/local/bin/repo
+        sudo chmod +x /usr/local/bin/repo
+        git config --global user.name probe
+        git config --global user.email probe@example.com
+        git config --global color.ui false
+        git lfs install
+    - name: Sync PixelOS seventeen-qpr2
+      run: |
+        set -o pipefail
+        cd /aosp
+        repo init -u https://github.com/PixelOS-AOSP/android_manifest.git \
+          -b seventeen-qpr2 --depth=1 --git-lfs -g default,-darwin
+        ( while sleep 300; do df -h /aosp | tail -1; done ) &
+        python3 - <<'PY'
+        import os,re,subprocess,xml.etree.ElementTree as ET
+        x=ET.fromstring(subprocess.check_output(['repo','manifest']))
+        drop=re.compile(r'darwin|^cts$|^platform_testing$|^developers/|^test/(vts|vts-testcase/.*|mts|dts|sts|catbox|cts-root)$|^device/google/[^/]+-kernels?(/|$)|^kernel/prebuilts/.*riscv64|^device/(amlogic|linaro)/|^prebuilts/(clang/host|go|rust-toolchain)/linux-arm64$')
+        names=[p.get('name') for p in x.findall('project') if drop.search(p.get('path') or p.get('name'))]
+        os.makedirs('.repo/local_manifests',exist_ok=True)
+        open('.repo/local_manifests/trim.xml','w').write('<manifest>'+''.join(f'<remove-project name="{n}"/>' for n in sorted(set(names)))+'</manifest>')
+        print('removed',len(names),names)
+        PY
+        set -o pipefail
+        timeout 5h repo sync -c -j8 --no-tags --no-clone-bundle --optimized-fetch --fail-fast 2>&1 | tee /tmp/sync.log 2>&1 | tee /tmp/sync.log
+    - name: Drop git metadata
+      run: |
+        rm -rf /aosp/.repo
+        find /aosp -name .git -prune -exec rm -rf {} +
+        df -h /aosp
+        echo "::notice title=after_drop::$(df -h /aosp | tail -1)"
+    - name: Prepare tree
+      shell: bash
+      run: |
+        mkdir -p /aosp/device/darker && cp -r device/darker/cf /aosp/device/darker/
+        cd /aosp
+        files=$(grep -rlE '\.google\.contributions\.prebuilt' build/release vendor device --include='*.textproto' --include='*.mk' --include='*.scl' 2>/dev/null)
+        echo "::notice title=contrib::$(echo $files | head -c 3000)"
+        [ -n "$files" ] && sed -i -E 's/[A-Za-z0-9_.]*\.google\.contributions\.prebuilt//g' $files
+        find /aosp -exec touch -h -d 2026-01-01 {} +
+    - uses: actions/download-artifact@v4
+      with:
+        name: out4
+        path: /aosp
+    - name: Unpack out
+      run: cd /aosp && tar -I zstd -xpf out.tar.zst && rm out.tar.zst
+    - name: Build
+      shell: bash
+      run: |
+        sudo btrfs filesystem mkswapfile --size 32g /aosp/swap && sudo swapon /aosp/swap
+        echo zstd | sudo tee /sys/module/zswap/parameters/compressor
+        echo 1 | sudo tee /sys/module/zswap/parameters/enabled
+        printf '%s\n' 'cd /aosp' 'export SOONG_ALLOW_MISSING_DEPENDENCIES=true' 'source build/envsetup.sh && breakfast cf userdebug && timeout 180m build/soong/soong_ui.bash --make-mode systemimage systemextimage productimage' > /tmp/b.sh
+        touch /tmp/b.log
+        ( while sleep 120; do free -h | sed -n '2,3p'; df -h /aosp | tail -1; tail -n1 /tmp/b.log; rm -rf /aosp/out/target/product/*/symbols; done ) &
+        mon=$!
+        sudo systemd-run --scope -q -p MemoryMax=14G sudo -u "$USER" -H bash /tmp/b.sh > /tmp/b.log 2>&1
+        rc=$?
+        kill $mon
+        echo "::notice title=end::rc=$rc $(df -h /aosp | tail -1) out=$(du -sh /aosp/out | cut -f1)"
+        m=$(grep -m1 -A20 -E "FAILED:|error:" /tmp/b.log | head -c 3000); m=${m//$'\n'/%0A}; echo "::notice title=err::$m"
+        sudo swapoff /aosp/swap && sudo rm /aosp/swap
+        exit $rc
+    - uses: actions/upload-artifact@v4
+      with:
+        name: pixelos-images
+        path: /aosp/out/target/product/*/*.img
+    needs: s4
