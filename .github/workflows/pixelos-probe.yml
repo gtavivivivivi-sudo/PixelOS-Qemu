@@ -21,8 +21,9 @@ jobs:
           add /pv.img $(( $(avail /) - 10 ))
           sudo vgcreate vg $devs
           sudo lvcreate -l 100%FREE -n lv vg
-          sudo mkfs.ext4 -q /dev/vg/lv
-          sudo mkdir /aosp && sudo mount /dev/vg/lv /aosp && sudo chown $USER /aosp
+          sudo apt-get update -qq && sudo apt-get install -y -qq btrfs-progs
+          sudo mkfs.btrfs -q /dev/vg/lv
+          sudo mkdir /aosp && sudo mount -o compress-force=zstd:3 /dev/vg/lv /aosp && sudo chown $USER /aosp
           df -h / /mnt /aosp; nproc; free -h
 
       - name: Install repo
@@ -37,15 +38,27 @@ jobs:
 
       - name: Sync PixelOS seventeen-qpr2
         run: |
+          set -o pipefail
           cd /aosp
           repo init -u https://github.com/PixelOS-AOSP/android_manifest.git \
             -b seventeen-qpr2 --depth=1 --git-lfs -g default,-darwin
           ( while sleep 300; do df -h /aosp | tail -1; done ) &
-          timeout 5h repo sync -c -j8 --no-tags --no-clone-bundle --optimized-fetch --fail-fast
+          python3 - <<'PY'
+          import os,re,subprocess,xml.etree.ElementTree as ET
+          x=ET.fromstring(subprocess.check_output(['repo','manifest']))
+          drop=re.compile(r'darwin|^device/google/[^/]+-kernels?(/|$)|^kernel/prebuilts/.*(arm64|riscv64)')
+          names=[p.get('name') for p in x.findall('project') if drop.search(p.get('path') or p.get('name'))]
+          os.makedirs('.repo/local_manifests',exist_ok=True)
+          open('.repo/local_manifests/trim.xml','w').write('<manifest>'+''.join(f'<remove-project name="{n}"/>' for n in sorted(set(names)))+'</manifest>')
+          print('removed',len(names),names)
+          PY
+          timeout 5h repo sync -c -j8 --no-tags --no-clone-bundle --optimized-fetch --fail-fast 2>&1 | tee /tmp/sync.log
 
       - name: Report
         if: always()
         run: |
+          echo "::notice title=disk::$(df -h /aosp | tail -1 | xargs)"
+          grep -iE 'error|fatal|no space|failed' /tmp/sync.log | tail -8 | cut -c1-230 | while read -r l; do echo "::warning::$l"; done || true
           df -h /aosp
           sudo du -sh /aosp/.repo 2>/dev/null || true
 
