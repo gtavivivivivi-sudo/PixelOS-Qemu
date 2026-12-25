@@ -70,6 +70,7 @@ jobs:
     - name: Build
       shell: bash
       run: |
+        set +e
         sudo btrfs filesystem mkswapfile --size 32g /aosp/swap && sudo swapon /aosp/swap
         echo zstd | sudo tee /sys/module/zswap/parameters/compressor
         echo 1 | sudo tee /sys/module/zswap/parameters/enabled
@@ -80,6 +81,7 @@ jobs:
         sudo systemd-run --scope -q -p MemoryMax=14G sudo -u "$USER" -H bash /tmp/b.sh > /tmp/b.log 2>&1
         rc=$?
         kill $mon
+        tail -n 60 /tmp/b.log
         echo "::notice title=end::rc=$rc $(df -h /aosp | tail -1) out=$(du -sh /aosp/out | cut -f1)"
         m=$(grep -m1 -A20 -E "FAILED:|error:" /tmp/b.log | head -c 3000); m=${m//$'\n'/%0A}; echo "::notice title=err::$m"
         sudo swapoff /aosp/swap && sudo rm /aosp/swap
@@ -166,6 +168,7 @@ jobs:
     - name: Build
       shell: bash
       run: |
+        set +e
         sudo btrfs filesystem mkswapfile --size 32g /aosp/swap && sudo swapon /aosp/swap
         echo zstd | sudo tee /sys/module/zswap/parameters/compressor
         echo 1 | sudo tee /sys/module/zswap/parameters/enabled
@@ -176,6 +179,7 @@ jobs:
         sudo systemd-run --scope -q -p MemoryMax=14G sudo -u "$USER" -H bash /tmp/b.sh > /tmp/b.log 2>&1
         rc=$?
         kill $mon
+        tail -n 60 /tmp/b.log
         echo "::notice title=end::rc=$rc $(df -h /aosp | tail -1) out=$(du -sh /aosp/out | cut -f1)"
         m=$(grep -m1 -A20 -E "FAILED:|error:" /tmp/b.log | head -c 3000); m=${m//$'\n'/%0A}; echo "::notice title=err::$m"
         sudo swapoff /aosp/swap && sudo rm /aosp/swap
@@ -263,6 +267,7 @@ jobs:
     - name: Build
       shell: bash
       run: |
+        set +e
         sudo btrfs filesystem mkswapfile --size 32g /aosp/swap && sudo swapon /aosp/swap
         echo zstd | sudo tee /sys/module/zswap/parameters/compressor
         echo 1 | sudo tee /sys/module/zswap/parameters/enabled
@@ -273,6 +278,7 @@ jobs:
         sudo systemd-run --scope -q -p MemoryMax=14G sudo -u "$USER" -H bash /tmp/b.sh > /tmp/b.log 2>&1
         rc=$?
         kill $mon
+        tail -n 60 /tmp/b.log
         echo "::notice title=end::rc=$rc $(df -h /aosp | tail -1) out=$(du -sh /aosp/out | cut -f1)"
         m=$(grep -m1 -A20 -E "FAILED:|error:" /tmp/b.log | head -c 3000); m=${m//$'\n'/%0A}; echo "::notice title=err::$m"
         sudo swapoff /aosp/swap && sudo rm /aosp/swap
@@ -360,6 +366,7 @@ jobs:
     - name: Build
       shell: bash
       run: |
+        set +e
         sudo btrfs filesystem mkswapfile --size 32g /aosp/swap && sudo swapon /aosp/swap
         echo zstd | sudo tee /sys/module/zswap/parameters/compressor
         echo 1 | sudo tee /sys/module/zswap/parameters/enabled
@@ -370,6 +377,7 @@ jobs:
         sudo systemd-run --scope -q -p MemoryMax=14G sudo -u "$USER" -H bash /tmp/b.sh > /tmp/b.log 2>&1
         rc=$?
         kill $mon
+        tail -n 60 /tmp/b.log
         echo "::notice title=end::rc=$rc $(df -h /aosp | tail -1) out=$(du -sh /aosp/out | cut -f1)"
         m=$(grep -m1 -A20 -E "FAILED:|error:" /tmp/b.log | head -c 3000); m=${m//$'\n'/%0A}; echo "::notice title=err::$m"
         sudo swapoff /aosp/swap && sudo rm /aosp/swap
@@ -457,6 +465,7 @@ jobs:
     - name: Build
       shell: bash
       run: |
+        set +e
         sudo btrfs filesystem mkswapfile --size 32g /aosp/swap && sudo swapon /aosp/swap
         echo zstd | sudo tee /sys/module/zswap/parameters/compressor
         echo 1 | sudo tee /sys/module/zswap/parameters/enabled
@@ -467,6 +476,7 @@ jobs:
         sudo systemd-run --scope -q -p MemoryMax=14G sudo -u "$USER" -H bash /tmp/b.sh > /tmp/b.log 2>&1
         rc=$?
         kill $mon
+        tail -n 60 /tmp/b.log
         echo "::notice title=end::rc=$rc $(df -h /aosp | tail -1) out=$(du -sh /aosp/out | cut -f1)"
         m=$(grep -m1 -A20 -E "FAILED:|error:" /tmp/b.log | head -c 3000); m=${m//$'\n'/%0A}; echo "::notice title=err::$m"
         sudo swapoff /aosp/swap && sudo rm /aosp/swap
