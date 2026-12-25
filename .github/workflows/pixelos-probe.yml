@@ -46,7 +46,7 @@ jobs:
           python3 - <<'PY'
           import os,re,subprocess,xml.etree.ElementTree as ET
           x=ET.fromstring(subprocess.check_output(['repo','manifest']))
-          drop=re.compile(r'darwin|^device/google/[^/]+-kernels?(/|$)|^kernel/prebuilts/(?!common-modules/trusty).*(arm64|riscv64)|^device/(amlogic|linaro)/|^prebuilts/(clang/host|go|rust-toolchain)/linux-arm64$')
+          drop=re.compile(r'darwin|^device/google/[^/]+-kernels?(/|$)|^kernel/prebuilts/.*riscv64|^device/(amlogic|linaro)/|^prebuilts/(clang/host|go|rust-toolchain)/linux-arm64$')
           names=[p.get('name') for p in x.findall('project') if drop.search(p.get('path') or p.get('name'))]
           os.makedirs('.repo/local_manifests',exist_ok=True)
           open('.repo/local_manifests/trim.xml','w').write('<manifest>'+''.join(f'<remove-project name="{n}"/>' for n in sorted(set(names)))+'</manifest>')
