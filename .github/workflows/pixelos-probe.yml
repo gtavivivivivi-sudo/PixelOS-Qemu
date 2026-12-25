@@ -83,6 +83,9 @@ jobs:
           fi
           cd /aosp
           set +e
+          files=$(grep -rlE '\.google\.contributions\.prebuilt' build/release vendor device --include='*.textproto' --include='*.mk' --include='*.scl' 2>/dev/null)
+          echo "::notice title=contrib::$(echo $files | head -c 3000)"
+          [ -n "$files" ] && sed -i -E 's/[A-Za-z0-9_.]*\.google\.contributions\.prebuilt//g' $files
           { source build/envsetup.sh && breakfast cf userdebug && timeout 90m build/soong/soong_ui.bash --make-mode nothing; } > /tmp/cfg.log 2>&1
           rc=$?
           echo "::notice title=cfg_end::rc=$rc free=$(df -h --output=avail /aosp | tail -1 | xargs) $(free -h | xargs)"
