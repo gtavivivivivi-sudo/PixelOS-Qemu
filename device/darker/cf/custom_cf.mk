@@ -16,3 +16,7 @@ PRODUCT_ARTIFACT_PATH_REQUIREMENT_ALLOWED_LIST += \
     system/priv-app/TagGoogle/TagGoogle.apk \
     system/etc/permissions/android.hardware.biometrics.face.xml \
     system/etc/permissions/privapp-permissions-google.xml
+
+# x86-64: 4 KB pages only (16 KB is just simulated on Cuttlefish)
+PRODUCT_MAX_PAGE_SIZE_SUPPORTED := 4096
+PRODUCT_NO_BIONIC_PAGE_SIZE_MACRO := false
