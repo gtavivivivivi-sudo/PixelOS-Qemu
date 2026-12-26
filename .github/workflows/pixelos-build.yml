@@ -2,7 +2,7 @@ name: pixelos-build
 'on':
   workflow_dispatch: null
 permissions:
-  contents: read
+  contents: write
   actions: read
 jobs:
   s2:
@@ -129,7 +129,7 @@ jobs:
       env:
         GH_TOKEN: ${{ github.token }}
       run: |
-        { grep -nE -i -A3 "^error|error:|^panic|fatal error|killed|no space|cannot allocate" /tmp/b.log | head -150; echo ----TAIL----; tail -n 150 /tmp/b.log; } | cut -c1-600 | tail -c 60000 > /tmp/short.log
+        { grep -vE '^FAILED: ' /tmp/b.log | grep -m1 -A60 -iE 'header-abi|error|^ninja: ' | head -80; echo ----GREP----; grep -nE -i -A3 "^error|error:|^panic|fatal error|killed|no space|cannot allocate" /tmp/b.log | head -150; echo ----TAIL----; tail -n 150 /tmp/b.log; } | cut -c1-600 | tail -c 60000 > /tmp/short.log
         gh api -X PUT "repos/$GITHUB_REPOSITORY/contents/logs/$GITHUB_RUN_ID-$GITHUB_JOB.txt" -f message="log $GITHUB_JOB" -f content="$(base64 -w0 /tmp/short.log)" > /dev/null
       continue-on-error: true
     - name: Pack out
@@ -264,7 +264,7 @@ jobs:
       env:
         GH_TOKEN: ${{ github.token }}
       run: |
-        { grep -nE -i -A3 "^error|error:|^panic|fatal error|killed|no space|cannot allocate" /tmp/b.log | head -150; echo ----TAIL----; tail -n 150 /tmp/b.log; } | cut -c1-600 | tail -c 60000 > /tmp/short.log
+        { grep -vE '^FAILED: ' /tmp/b.log | grep -m1 -A60 -iE 'header-abi|error|^ninja: ' | head -80; echo ----GREP----; grep -nE -i -A3 "^error|error:|^panic|fatal error|killed|no space|cannot allocate" /tmp/b.log | head -150; echo ----TAIL----; tail -n 150 /tmp/b.log; } | cut -c1-600 | tail -c 60000 > /tmp/short.log
         gh api -X PUT "repos/$GITHUB_REPOSITORY/contents/logs/$GITHUB_RUN_ID-$GITHUB_JOB.txt" -f message="log $GITHUB_JOB" -f content="$(base64 -w0 /tmp/short.log)" > /dev/null
       continue-on-error: true
     - name: Pack out
@@ -400,7 +400,7 @@ jobs:
       env:
         GH_TOKEN: ${{ github.token }}
       run: |
-        { grep -nE -i -A3 "^error|error:|^panic|fatal error|killed|no space|cannot allocate" /tmp/b.log | head -150; echo ----TAIL----; tail -n 150 /tmp/b.log; } | cut -c1-600 | tail -c 60000 > /tmp/short.log
+        { grep -vE '^FAILED: ' /tmp/b.log | grep -m1 -A60 -iE 'header-abi|error|^ninja: ' | head -80; echo ----GREP----; grep -nE -i -A3 "^error|error:|^panic|fatal error|killed|no space|cannot allocate" /tmp/b.log | head -150; echo ----TAIL----; tail -n 150 /tmp/b.log; } | cut -c1-600 | tail -c 60000 > /tmp/short.log
         gh api -X PUT "repos/$GITHUB_REPOSITORY/contents/logs/$GITHUB_RUN_ID-$GITHUB_JOB.txt" -f message="log $GITHUB_JOB" -f content="$(base64 -w0 /tmp/short.log)" > /dev/null
       continue-on-error: true
     - name: Pack out
@@ -535,7 +535,7 @@ jobs:
       env:
         GH_TOKEN: ${{ github.token }}
       run: |
-        { grep -nE -i -A3 "^error|error:|^panic|fatal error|killed|no space|cannot allocate" /tmp/b.log | head -150; echo ----TAIL----; tail -n 150 /tmp/b.log; } | cut -c1-600 | tail -c 60000 > /tmp/short.log
+        { grep -vE '^FAILED: ' /tmp/b.log | grep -m1 -A60 -iE 'header-abi|error|^ninja: ' | head -80; echo ----GREP----; grep -nE -i -A3 "^error|error:|^panic|fatal error|killed|no space|cannot allocate" /tmp/b.log | head -150; echo ----TAIL----; tail -n 150 /tmp/b.log; } | cut -c1-600 | tail -c 60000 > /tmp/short.log
         gh api -X PUT "repos/$GITHUB_REPOSITORY/contents/logs/$GITHUB_RUN_ID-$GITHUB_JOB.txt" -f message="log $GITHUB_JOB" -f content="$(base64 -w0 /tmp/short.log)" > /dev/null
       continue-on-error: true
     - uses: actions/upload-artifact@v4
