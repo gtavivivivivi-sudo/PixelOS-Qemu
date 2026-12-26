@@ -1,0 +1,153 @@
+865:build/make/core/artifact_path_requirements.mk:34: error: Build failed.
+866-01:11:41 kati failed with: exit status 1
+----TAIL----
+[ 83% 628/753] compile out/soong/.intermediates/build/soong/genrule/soong-genrule/soong-genrule.a
+[ 83% 629/753] compile out/soong/.intermediates/build/soong/aconfig/soong-aconfig/soong-aconfig.a
+[ 83% 630/753] compile out/soong/.intermediates/build/soong/bloaty/soong-bloaty/soong-bloaty.a
+[ 83% 631/753] compile out/soong/.intermediates/build/soong/phony/soong-phony/soong-phony.a
+[ 83% 632/753] compile out/soong/.intermediates/build/soong/rust/config/soong-rust-config/soong-rust-config.a
+[ 84% 633/753] compile out/soong/.intermediates/build/soong/dexpreopt/soong-dexpreopt/soong-dexpreopt.a
+[ 84% 634/753] compile out/soong/.intermediates/external/error_prone/soong/soong-java-config-error_prone/soong-java-config-error_prone.a
+[ 84% 635/753] compile out/soong/.intermediates/external/icu/build/soong-icu/soong-icu.a
+[ 84% 636/753] compile out/soong/.intermediates/kernel/configs/build/kernel-config-soong-rules/kernel-config-soong-rules.a
+[ 84% 637/753] compile out/soong/.intermediates/build/soong/android/cipd/soong-android-cipd/soong-android-cipd.a
+[ 84% 638/753] compile out/soong/.intermediates/build/soong/testconfigs/soong-testconfigs/soong-testconfigs.a
+[ 84% 639/753] compile out/soong/.intermediates/build/soong/aconfig/build_flags/soong-aconfig-build_flags/soong-aconfig-build_flags.a
+[ 84% 640/753] compile out/soong/.intermediates/build/soong/xml/soong-xml/soong-xml.a
+[ 85% 641/753] compile out/soong/.intermediates/build/make/tools/fs_config/soong-fs_config/soong-fs_config.a
+[ 85% 642/753] generate serializers out/soong/.intermediates/build/soong/aconfig/build_flags/soong-aconfig-build_flags/soong-aconfig-build_flags.a.serializers.stamp
+[ 85% 643/753] generate serializers out/soong/.intermediates/build/soong/xml/soong-xml/soong-xml.a.serializers.stamp
+[ 85% 644/753] generate serializers out/soong/.intermediates/build/make/tools/fs_config/soong-fs_config/soong-fs_config.a.serializers.stamp
+[ 85% 645/753] generate serializers out/soong/.intermediates/build/soong/aconfig/soong-aconfig/soong-aconfig.a.serializers.stamp
+[ 85% 646/753] generate serializers out/soong/.intermediates/vendor/lineage/build/soong/soong-lineage-generator/soong-lineage-generator.a.serializers.stamp
+[ 85% 647/753] generate serializers out/soong/.intermediates/build/soong/phony/soong-phony/soong-phony.a.serializers.stamp
+[ 86% 648/753] generate serializers out/soong/.intermediates/build/soong/fsverity/soong-fsverity/soong-fsverity.a.serializers.stamp
+[ 86% 649/753] compile out/soong/.intermediates/external/libchrome/soong/soong-libchrome/soong-libchrome.a
+[ 86% 650/753] generate serializers out/soong/.intermediates/build/soong/cc/config/soong-cc-config/soong-cc-config.a.serializers.stamp
+[ 86% 651/753] generate serializers out/soong/.intermediates/build/soong/tradefed/soong-tradefed/soong-tradefed.a.serializers.stamp
+[ 86% 652/753] generate serializers out/soong/.intermediates/build/soong/java/config/soong-java-config/soong-java-config.a.serializers.stamp
+[ 86% 653/753] generate serializers out/soong/.intermediates/build/soong/fuzz/soong-fuzz/soong-fuzz.a.serializers.stamp
+[ 86% 654/753] generate serializers out/soong/.intermediates/external/libchrome/soong/soong-libchrome/soong-libchrome.a.serializers.stamp
+[ 86% 655/753] generate serializers out/soong/.intermediates/build/soong/snapshot/soong-snapshot/soong-snapshot.a.serializers.stamp
+[ 87% 656/753] generate serializers out/soong/.intermediates/kernel/configs/build/kernel-config-soong-rules/kernel-config-soong-rules.a.serializers.stamp
+[ 87% 657/753] compile out/soong/.intermediates/vendor/lineage/build/soong/soong-lineage-mkdir/soong-lineage-mkdir.a
+[ 87% 658/753] generate serializers out/soong/.intermediates/build/soong/genrule/soong-genrule/soong-genrule.a.serializers.stamp
+[ 87% 659/753] generate serializers out/soong/.intermediates/build/soong/rust/config/soong-rust-config/soong-rust-config.a.serializers.stamp
+[ 87% 660/753] generate serializers out/soong/.intermediates/vendor/lineage/build/soong/soong-lineage-mkdir/soong-lineage-mkdir.a.serializers.stamp
+[ 87% 661/753] generate serializers out/soong/.intermediates/build/soong/aidl_library/soong-aidl-library/soong-aidl-library.a.serializers.stamp
+[ 87% 662/753] generate serializers out/soong/.intermediates/build/soong/etc/soong-etc/soong-etc.a.serializers.stamp
+[ 88% 663/753] generate serializers out/soong/.intermediates/build/soong/android/cipd/soong-android-cipd/soong-android-cipd.a.serializers.stamp
+[ 88% 664/753] generate serializers out/soong/.intermediates/build/soong/provenance/soong-provenance/soong-provenance.a.serializers.stamp
+[ 88% 665/753] generate serializers out/soong/.intermediates/build/soong/dexpreopt/soong-dexpreopt/soong-dexpreopt.a.serializers.stamp
+[ 88% 666/753] generate serializers out/soong/.intermediates/external/error_prone/soong/soong-java-config-error_prone/soong-java-config-error_prone.a.serializers.stamp
+[ 88% 667/753] generate serializers out/soong/.intermediates/build/soong/golang/soong-golang/soong-golang.a.serializers.stamp
+[ 88% 668/753] generate serializers out/soong/.intermediates/external/icu/build/soong-icu/soong-icu.a.serializers.stamp
+[ 88% 669/753] generate serializers out/soong/.intermediates/build/soong/testconfigs/soong-testconfigs/soong-testconfigs.a.serializers.stamp
+[ 88% 670/753] compile out/soong/.intermediates/external/robolectric/soong/soong-robolectric/soong-robolectric.a
+[ 89% 671/753] generate serializers out/soong/.intermediates/build/soong/bloaty/soong-bloaty/soong-bloaty.a.serializers.stamp
+[ 89% 672/753] generate serializers out/soong/.intermediates/external/robolectric/soong/soong-robolectric/soong-robolectric.a.serializers.stamp
+[ 89% 673/753] compile out/soong/.intermediates/build/soong/compliance/soong-compliance/soong-compliance.a
+[ 89% 674/753] generate serializers out/soong/.intermediates/build/soong/compliance/soong-compliance/soong-compliance.a.serializers.stamp
+[ 89% 675/753] compile out/soong/.intermediates/build/soong/cc/soong-cc/soong-cc.a
+[ 89% 676/753] generate serializers out/soong/.intermediates/build/soong/cc/soong-cc/soong-cc.a.serializers.stamp
+[ 89% 677/753] compile out/soong/.intermediates/build/soong/kernel/soong-kernel/soong-kernel.a
+[ 90% 678/753] compile out/soong/.intermediates/packages/modules/Virtualization/build/debian/ferrochrome-soong-rules/ferrochrome-soong-rules.a
+[ 90% 679/753] compile out/soong/.intermediates/build/soong/bpf/soong-bpf/soong-bpf.a
+[ 90% 680/753] compile out/soong/.intermediates/build/soong/linkerconfig/soong-linkerconfig/soong-linkerconfig.a
+[ 90% 681/753] compile out/soong/.intermediates/prebuilts/clang/host/linux-x86/soong/soong-clang-prebuilts/soong-clang-prebuilts.a
+[ 90% 682/753] compile out/soong/.intermediates/build/soong/android_sdk/soong-android-sdk/soong-android-sdk.a
+[ 90% 683/753] compile out/soong/.intermediates/build/soong/bpf/libbpf/soong-libbpf/soong-libbpf.a
+[ 90% 684/753] compile out/soong/.intermediates/build/soong/python/soong-python/soong-python.a
+[ 90% 685/753] generate serializers out/soong/.intermediates/prebuilts/clang/host/linux-x86/soong/soong-clang-prebuilts/soong-clang-prebuilts.a.serializers.stamp
+[ 91% 686/753] generate serializers out/soong/.intermediates/build/soong/android_sdk/soong-android-sdk/soong-android-sdk.a.serializers.stamp
+[ 91% 687/753] generate serializers out/soong/.intermediates/build/soong/python/soong-python/soong-python.a.serializers.stamp
+[ 91% 688/753] generate serializers out/soong/.intermediates/build/soong/linkerconfig/soong-linkerconfig/soong-linkerconfig.a.serializers.stamp
+[ 91% 689/753] generate serializers out/soong/.intermediates/packages/modules/Virtualization/build/debian/ferrochrome-soong-rules/ferrochrome-soong-rules.a.serializers.stamp
+[ 91% 690/753] generate serializers out/soong/.intermediates/build/soong/kernel/soong-kernel/soong-kernel.a.serializers.stamp
+[ 91% 691/753] generate serializers out/soong/.intermediates/build/soong/bpf/libbpf/soong-libbpf/soong-libbpf.a.serializers.stamp
+[ 91% 692/753] generate serializers out/soong/.intermediates/build/soong/bpf/soong-bpf/soong-bpf.a.serializers.stamp
+[ 92% 693/753] compile out/soong/.intermediates/external/llvm/soong/soong-llvm/soong-llvm.a
+[ 92% 694/753] generate serializers out/soong/.intermediates/external/llvm/soong/soong-llvm/soong-llvm.a.serializers.stamp
+[ 92% 695/753] compile out/soong/.intermediates/build/soong/rust/soong-rust/soong-rust.a
+[ 92% 696/753] generate serializers out/soong/.intermediates/build/soong/rust/soong-rust/soong-rust.a.serializers.stamp
+[ 92% 697/753] compile out/soong/.intermediates/device/google/cuttlefish/build/cuttlefish-soong-rules/cuttlefish-soong-rules.a
+[ 92% 698/753] compile out/soong/.intermediates/external/clang/soong/soong-clang/soong-clang.a
+[ 92% 699/753] generate serializers out/soong/.intermediates/device/google/cuttlefish/build/cuttlefish-soong-rules/cuttlefish-soong-rules.a.serializers.stamp
+[ 92% 700/753] generate serializers out/soong/.intermediates/external/clang/soong/soong-clang/soong-clang.a.serializers.stamp
+[ 93% 701/753] compile out/soong/.intermediates/build/soong/java/soong-java/soong-java.a
+[ 93% 702/753] generate serializers out/soong/.intermediates/build/soong/java/soong-java/soong-java.a.serializers.stamp
+[ 93% 703/753] compile out/soong/.intermediates/build/soong/tradefed/soong-suite-harness/soong-suite-harness.a
+[ 93% 704/753] compile out/soong/.intermediates/test/app_compat/csuite/tools/csuite_test/soong-csuite/soong-csuite.a
+[ 93% 705/753] compile out/soong/.intermediates/build/soong/aconfig/codegen/soong-aconfig-codegen/soong-aconfig-codegen.a
+[ 93% 706/753] compile out/soong/.intermediates/build/soong/sysprop/soong-sysprop/soong-sysprop.a
+[ 93% 707/753] compile out/soong/.intermediates/build/soong/test_suites/soong-test_suites/soong-test_suites.a
+[ 94% 708/753] compile out/soong/.intermediates/build/soong/sh/soong-sh/soong-sh.a
+[ 94% 709/753] compile out/soong/.intermediates/system/tools/xsdc/build/xsdc-soong-rules/xsdc-soong-rules.a
+[ 94% 710/753] compile out/soong/.intermediates/frameworks/base/api/soong-api/soong-api.a
+[ 94% 711/753] compile out/soong/.intermediates/build/soong/atomsapigen/soong-atomsapigen/soong-atomsapigen.a
+[ 94% 712/753] compile out/soong/.intermediates/build/soong/systemfeatures/soong-systemfeatures/soong-systemfeatures.a
+[ 94% 713/753] compile out/soong/.intermediates/system/tools/hidl/build/hidl-soong-rules/hidl-soong-rules.a
+[ 94% 714/753] compile out/soong/.intermediates/system/sepolicy/build/soong/soong-selinux/soong-selinux.a
+[ 94% 715/753] generate serializers out/soong/.intermediates/build/soong/atomsapigen/soong-atomsapigen/soong-atomsapigen.a.serializers.stamp
+[ 95% 716/753] generate serializers out/soong/.intermediates/build/soong/systemfeatures/soong-systemfeatures/soong-systemfeatures.a.serializers.stamp
+[ 95% 717/753] generate serializers out/soong/.intermediates/system/sepolicy/build/soong/soong-selinux/soong-selinux.a.serializers.stamp
+[ 95% 718/753] generate serializers out/soong/.intermediates/test/app_compat/csuite/tools/csuite_test/soong-csuite/soong-csuite.a.serializers.stamp
+[ 95% 719/753] generate serializers out/soong/.intermediates/build/soong/aconfig/codegen/soong-aconfig-codegen/soong-aconfig-codegen.a.serializers.stamp
+[ 95% 720/753] generate serializers out/soong/.intermediates/build/soong/tradefed/soong-suite-harness/soong-suite-harness.a.serializers.stamp
+[ 95% 721/753] generate serializers out/soong/.intermediates/system/tools/xsdc/build/xsdc-soong-rules/xsdc-soong-rules.a.serializers.stamp
+[ 95% 722/753] generate serializers out/soong/.intermediates/build/soong/test_suites/soong-test_suites/soong-test_suites.a.serializers.stamp
+[ 96% 723/753] generate serializers out/soong/.intermediates/build/soong/sh/soong-sh/soong-sh.a.serializers.stamp
+[ 96% 724/753] generate serializers out/soong/.intermediates/build/soong/sysprop/soong-sysprop/soong-sysprop.a.serializers.stamp
+[ 96% 725/753] compile out/soong/.intermediates/build/soong/filesystem/soong-filesystem/soong-filesystem.a
+[ 96% 726/753] generate serializers out/soong/.intermediates/frameworks/base/api/soong-api/soong-api.a.serializers.stamp
+[ 96% 727/753] generate serializers out/soong/.intermediates/system/tools/hidl/build/hidl-soong-rules/hidl-soong-rules.a.serializers.stamp
+[ 96% 728/753] compile out/soong/.intermediates/build/soong/tradefed_modules/soong-tradefed-modules/soong-tradefed-modules.a
+[ 96% 729/753] compile out/soong/.intermediates/build/soong/ci_tests/soong-ci-tests/soong-ci-tests.a
+[ 96% 730/753] compile out/soong/.intermediates/hardware/interfaces/compatibility_matrices/build/vintf-compatibility-matrix-soong-rules/vintf-compatibility-matrix-soong-rules.a
+[ 97% 731/753] generate serializers out/soong/.intermediates/build/soong/filesystem/soong-filesystem/soong-filesystem.a.serializers.stamp
+[ 97% 732/753] generate serializers out/soong/.intermediates/build/soong/ci_tests/soong-ci-tests/soong-ci-tests.a.serializers.stamp
+[ 97% 733/753] generate serializers out/soong/.intermediates/hardware/interfaces/compatibility_matrices/build/vintf-compatibility-matrix-soong-rules/vintf-compatibility-matrix-soong-rules.a.serializers.stamp
+[ 97% 734/753] generate serializers out/soong/.intermediates/build/soong/tradefed_modules/soong-tradefed-modules/soong-tradefed-modules.a.serializers.stamp
+[ 97% 735/753] compile out/soong/.intermediates/build/soong/unbundled/soong-unbundled/soong-unbundled.a
+[ 97% 736/753] generate serializers out/soong/.intermediates/build/soong/unbundled/soong-unbundled/soong-unbundled.a.serializers.stamp
+[ 97% 737/753] compile out/soong/.intermediates/system/tools/aidl/build/aidl-soong-rules/aidl-soong-rules.a
+[ 98% 738/753] compile out/soong/.intermediates/build/soong/fsgen/soong-fsgen/soong-fsgen.a
+[ 98% 739/753] generate serializers out/soong/.intermediates/system/tools/aidl/build/aidl-soong-rules/aidl-soong-rules.a.serializers.stamp
+[ 98% 740/753] generate serializers out/soong/.intermediates/build/soong/fsgen/soong-fsgen/soong-fsgen.a.serializers.stamp
+[ 98% 741/753] compile out/soong/.intermediates/build/soong/apex/soong-apex/soong-apex.a
+[ 98% 742/753] generate serializers out/soong/.intermediates/build/soong/apex/soong-apex/soong-apex.a.serializers.stamp
+[ 98% 743/753] compile out/soong/.intermediates/art/build/soong-art/soong-art.a
+[ 98% 744/753] generate serializers out/soong/.intermediates/art/build/soong-art/soong-art.a.serializers.stamp
+[ 98% 745/753] compile out/soong/.intermediates/build/soong/sdk/soong-sdk/soong-sdk.a
+[ 99% 746/753] generate serializers out/soong/.intermediates/build/soong/sdk/soong-sdk/soong-sdk.a.serializers.stamp
+[ 99% 747/753] compile out/soong/.intermediates/build/soong/soong_api/soong-soong-api/soong-soong-api.a
+[ 99% 748/753] generate serializers out/soong/.intermediates/build/soong/soong_api/soong-soong-api/soong-soong-api.a.serializers.stamp
+[ 99% 749/753] compile out/soong/.intermediates/build/soong/cmd/soong_build/soong_build/soong_build.a
+[ 99% 750/753] generate serializers out/soong/.intermediates/build/soong/cmd/soong_build/soong_build/soong_build.a.serializers.stamp
+[ 99% 751/753] link out/soong/.intermediates/build/soong/cmd/soong_build/soong_build/soong_build
+[ 99% 752/753] cp out/host/linux-x86/bin/soong_build
+[100% 753/753] analyzing Android.bp files and generating ninja file at out/soong/build.custom_cf.ninja
+ninja: 
+2h39m09.48s Build Succeeded: 752 steps - 0.08/s
+
+out/build-custom_cf-cleanspec.ninja is missing, regenerating...
+vendor/custom/config/common.mk:5: warning: "TARGET_SCREEN_WIDTH is undefined, assuming 1080p"
+Adding CUSTOM_LOCALES [ast_ES ckb_IQ ckb_IR gd_GB cy_GB fur_IT nn_NO] to PRODUCT_LOCALES [en_US af_ZA am_ET ar_EG ar_XB as_IN az_AZ be_BY bg_BG bn_BD bs_BA ca_ES cs_CZ da_DK de_DE el_GR en_AU en_CA en_GB en_IN en_XA es_ES es_US et_EE eu_ES fa_IR fi_FI fr_CA fr_FR gl_ES gu_IN hi_IN hr_HR hu_HU hy_AM in_ID is_IS it_IT iw_IL ja_JP ka_GE kk_KZ km_KH kn_IN ko_KR ky_KG lo_LA lt_LT lv_LV mk_MK ml_IN mn_MN mr_IN ms_MY my_MM nb_NO ne_NP nl_NL or_IN pa_IN pl_PL pt_BR pt_PT ro_RO ru_RU si_LK sk_SK sl_SI sq_AL sr_Latn_RS sr_RS sv_SE sw_TZ ta_IN te_IN th_TH tl_PH tr_TR uk_UA ur_PK uz_UZ vi_VN zh_CN zh_HK z
+out/build-custom_cf.ninja is missing, regenerating...
+[100% 754/754] initializing Make module parser
+vendor/custom/config/common.mk:5: warning: "TARGET_SCREEN_WIDTH is undefined, assuming 1080p"
+Adding CUSTOM_LOCALES [ast_ES ckb_IQ ckb_IR gd_GB cy_GB fur_IT nn_NO] to PRODUCT_LOCALES [en_US af_ZA am_ET ar_EG ar_XB as_IN az_AZ be_BY bg_BG bn_BD bs_BA ca_ES cs_CZ da_DK de_DE el_GR en_AU en_CA en_GB en_IN en_XA es_ES es_US et_EE eu_ES fa_IR fi_FI fr_CA fr_FR gl_ES gu_IN hi_IN hr_HR hu_HU hy_AM in_ID is_IS it_IT iw_IL ja_JP ka_GE kk_KZ km_KH kn_IN ko_KR ky_KG lo_LA lt_LT lv_LV mk_MK ml_IN mn_MN mr_IN ms_MY my_MM nb_NO ne_NP nl_NL or_IN pa_IN pl_PL pt_BR pt_PT ro_RO ru_RU si_LK sk_SK sl_SI sq_AL sr_Latn_RS sr_RS sv_SE sw_TZ ta_IN te_IN th_TH tl_PH tr_TR uk_UA ur_PK uz_UZ vi_VN zh_CN zh_HK z
+[ 99% 755/758] including out/soong/installs-custom_cf.mk
+[ 99% 756/758] including out/soong/Android-custom_cf.mk
+[ 99% 757/758] including build/make/target/board/android-info.mk
+[100% 758/758] including out/soong/late-custom_cf.mk
+[100% 759/759] finishing Make module rules
+[100% 760/760] finishing Make module rules: Adding module dependencies
+FAILED: 
+build/make/core/artifact_path_requirements.mk:34: warning:  device/darker/cf/custom_cf.mk produces files inside build/make/target/product/generic_system.mks artifact path requirement. 
+Offending entries:
+system/etc/permissions/android.hardware.biometrics.face.xml
+system/etc/permissions/privapp-permissions-google.xml
+In file included from build/make/core/main.mk:1126:
+build/make/core/artifact_path_requirements.mk:34: error: Build failed.
+01:11:41 kati failed with: exit status 1
