@@ -76,6 +76,7 @@ jobs:
         open(p,'w').write(s)
         print('gc patch',n,'other SetGCPercent:',s.count('SetGCPercent')-1)
         PY
+        echo 'TARGET_NO_KERNEL_OVERRIDE := true' >> device/google/cuttlefish/vsoc_x86_64_only/BoardConfig.mk
         find /aosp -exec touch -h -d 2026-01-01 {} +
     - name: Build
       shell: bash
@@ -189,6 +190,7 @@ jobs:
         open(p,'w').write(s)
         print('gc patch',n,'other SetGCPercent:',s.count('SetGCPercent')-1)
         PY
+        echo 'TARGET_NO_KERNEL_OVERRIDE := true' >> device/google/cuttlefish/vsoc_x86_64_only/BoardConfig.mk
         find /aosp -exec touch -h -d 2026-01-01 {} +
     - uses: actions/download-artifact@v4
       with:
@@ -309,6 +311,7 @@ jobs:
         open(p,'w').write(s)
         print('gc patch',n,'other SetGCPercent:',s.count('SetGCPercent')-1)
         PY
+        echo 'TARGET_NO_KERNEL_OVERRIDE := true' >> device/google/cuttlefish/vsoc_x86_64_only/BoardConfig.mk
         find /aosp -exec touch -h -d 2026-01-01 {} +
     - uses: actions/download-artifact@v4
       with:
@@ -429,6 +432,7 @@ jobs:
         open(p,'w').write(s)
         print('gc patch',n,'other SetGCPercent:',s.count('SetGCPercent')-1)
         PY
+        echo 'TARGET_NO_KERNEL_OVERRIDE := true' >> device/google/cuttlefish/vsoc_x86_64_only/BoardConfig.mk
         find /aosp -exec touch -h -d 2026-01-01 {} +
     - uses: actions/download-artifact@v4
       with:
@@ -549,6 +553,7 @@ jobs:
         open(p,'w').write(s)
         print('gc patch',n,'other SetGCPercent:',s.count('SetGCPercent')-1)
         PY
+        echo 'TARGET_NO_KERNEL_OVERRIDE := true' >> device/google/cuttlefish/vsoc_x86_64_only/BoardConfig.mk
         find /aosp -exec touch -h -d 2026-01-01 {} +
     - uses: actions/download-artifact@v4
       with:
