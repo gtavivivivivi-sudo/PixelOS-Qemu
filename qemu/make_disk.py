@@ -34,6 +34,11 @@ androidboot.verifiedbootstate=orange
 androidboot.lcd_density=512
 androidboot.setupwizard_mode=OPTIONAL
 androidboot.qemu=0
+androidboot.hardware.egl=mesa
+androidboot.hardware.gralloc=minigbm
+androidboot.hardware.hwcomposer=ranchu
+androidboot.hardware.hwcomposer.display_finder_mode=drm
+androidboot.cpuvulkan.version=0
 '''
 bc = bootconfig.rstrip(b'\0\n') + b'\n' + extra.encode() + b'\0'
 rd = vrd + generic
