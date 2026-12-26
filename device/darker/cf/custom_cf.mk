@@ -13,4 +13,6 @@ PRODUCT_ARTIFACT_PATH_REQUIREMENT_ALLOWED_LIST += \
     system/app/GooglePrintRecommendationService/GooglePrintRecommendationService.apk \
     system/lib64/libtensorflowlite_jni.so \
     system/priv-app/DocumentsUIGoogle/DocumentsUIGoogle.apk \
-    system/priv-app/TagGoogle/TagGoogle.apk
+    system/priv-app/TagGoogle/TagGoogle.apk \
+    system/etc/permissions/android.hardware.biometrics.face.xml \
+    system/etc/permissions/privapp-permissions-google.xml
