@@ -1,6 +1,9 @@
 name: pixelos-build
 'on':
   workflow_dispatch: null
+permissions:
+  contents: read
+  actions: read
 jobs:
   s1:
     name: 1 analysis
@@ -79,6 +82,18 @@ jobs:
         echo 'TARGET_NO_KERNEL_OVERRIDE := true' >> device/google/cuttlefish/vsoc_x86_64_only/BoardConfig.mk
         echo 'TARGET_NO_KERNEL_OVERRIDE := true' >> device/google/cuttlefish/vsoc_x86_64_only/BoardConfig.mk
         find /aosp -exec touch -h -d 2026-01-01 {} +
+        touch device/darker/cf/*.mk device/google/cuttlefish/vsoc_x86_64_only/BoardConfig.mk
+    - name: Restore saved out
+      env:
+        GH_TOKEN: ${{ github.token }}
+      run: |
+        id=$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts?per_page=100" --jq '[.artifacts[]|select((.name|test("^out[1-4]$")) and (.expired|not))]|sort_by(.created_at)|last|.id // empty')
+        if [ -z "$id" ]; then echo "no saved out"; exit 0; fi
+        cd /aosp
+        gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > a.zip
+        unzip -q a.zip && rm a.zip
+        tar -I zstd -xpf out.tar.zst && rm out.tar.zst
+        du -sh out
     - name: Build
       shell: bash
       run: |
@@ -110,13 +125,18 @@ jobs:
         { grep -nE -i -A3 "^error|error:|^panic|fatal error|killed|no space|cannot allocate" /tmp/b.log | head -150; echo ----TAIL----; tail -n 150 /tmp/b.log; } | cut -c1-600 | tail -c 60000 > /tmp/short.log
         gh api -X PUT "repos/$GITHUB_REPOSITORY/contents/logs/$GITHUB_RUN_ID-$GITHUB_JOB.txt" -f message="log $GITHUB_JOB" -f content="$(base64 -w0 /tmp/short.log)" > /dev/null
     - name: Pack out
-      run: cd /aosp && tar -I "zstd -T0 -3" -cf /aosp/out.tar.zst out && rm -rf out && ls -lh out.tar.zst
+      run: |-
+        cd /aosp 2>/dev/null && [ -d out ] || exit 0
+        cd /aosp && tar -I "zstd -T0 -3" -cf /aosp/out.tar.zst out && rm -rf out && ls -lh out.tar.zst
+      if: ${{ !cancelled() }}
     - uses: actions/upload-artifact@v4
       with:
         name: out1
         path: /aosp/out.tar.zst
         compression-level: 0
         retention-days: 1
+        if-no-files-found: ignore
+      if: ${{ !cancelled() }}
   s2:
     name: 2 native libs
     runs-on: ubuntu-24.04
@@ -194,6 +214,7 @@ jobs:
         echo 'TARGET_NO_KERNEL_OVERRIDE := true' >> device/google/cuttlefish/vsoc_x86_64_only/BoardConfig.mk
         echo 'TARGET_NO_KERNEL_OVERRIDE := true' >> device/google/cuttlefish/vsoc_x86_64_only/BoardConfig.mk
         find /aosp -exec touch -h -d 2026-01-01 {} +
+        touch device/darker/cf/*.mk device/google/cuttlefish/vsoc_x86_64_only/BoardConfig.mk
     - uses: actions/download-artifact@v4
       with:
         name: out1
@@ -231,13 +252,18 @@ jobs:
         { grep -nE -i -A3 "^error|error:|^panic|fatal error|killed|no space|cannot allocate" /tmp/b.log | head -150; echo ----TAIL----; tail -n 150 /tmp/b.log; } | cut -c1-600 | tail -c 60000 > /tmp/short.log
         gh api -X PUT "repos/$GITHUB_REPOSITORY/contents/logs/$GITHUB_RUN_ID-$GITHUB_JOB.txt" -f message="log $GITHUB_JOB" -f content="$(base64 -w0 /tmp/short.log)" > /dev/null
     - name: Pack out
-      run: cd /aosp && tar -I "zstd -T0 -3" -cf /aosp/out.tar.zst out && rm -rf out && ls -lh out.tar.zst
+      run: |-
+        cd /aosp 2>/dev/null && [ -d out ] || exit 0
+        cd /aosp && tar -I "zstd -T0 -3" -cf /aosp/out.tar.zst out && rm -rf out && ls -lh out.tar.zst
+      if: ${{ !cancelled() }}
     - uses: actions/upload-artifact@v4
       with:
         name: out2
         path: /aosp/out.tar.zst
         compression-level: 0
         retention-days: 1
+        if-no-files-found: ignore
+      if: ${{ !cancelled() }}
     needs: s1
   s3:
     name: 3 framework
@@ -316,6 +342,7 @@ jobs:
         echo 'TARGET_NO_KERNEL_OVERRIDE := true' >> device/google/cuttlefish/vsoc_x86_64_only/BoardConfig.mk
         echo 'TARGET_NO_KERNEL_OVERRIDE := true' >> device/google/cuttlefish/vsoc_x86_64_only/BoardConfig.mk
         find /aosp -exec touch -h -d 2026-01-01 {} +
+        touch device/darker/cf/*.mk device/google/cuttlefish/vsoc_x86_64_only/BoardConfig.mk
     - uses: actions/download-artifact@v4
       with:
         name: out2
@@ -353,13 +380,18 @@ jobs:
         { grep -nE -i -A3 "^error|error:|^panic|fatal error|killed|no space|cannot allocate" /tmp/b.log | head -150; echo ----TAIL----; tail -n 150 /tmp/b.log; } | cut -c1-600 | tail -c 60000 > /tmp/short.log
         gh api -X PUT "repos/$GITHUB_REPOSITORY/contents/logs/$GITHUB_RUN_ID-$GITHUB_JOB.txt" -f message="log $GITHUB_JOB" -f content="$(base64 -w0 /tmp/short.log)" > /dev/null
     - name: Pack out
-      run: cd /aosp && tar -I "zstd -T0 -3" -cf /aosp/out.tar.zst out && rm -rf out && ls -lh out.tar.zst
+      run: |-
+        cd /aosp 2>/dev/null && [ -d out ] || exit 0
+        cd /aosp && tar -I "zstd -T0 -3" -cf /aosp/out.tar.zst out && rm -rf out && ls -lh out.tar.zst
+      if: ${{ !cancelled() }}
     - uses: actions/upload-artifact@v4
       with:
         name: out3
         path: /aosp/out.tar.zst
         compression-level: 0
         retention-days: 1
+        if-no-files-found: ignore
+      if: ${{ !cancelled() }}
     needs: s2
   s4:
     name: 4 system apps
@@ -438,6 +470,7 @@ jobs:
         echo 'TARGET_NO_KERNEL_OVERRIDE := true' >> device/google/cuttlefish/vsoc_x86_64_only/BoardConfig.mk
         echo 'TARGET_NO_KERNEL_OVERRIDE := true' >> device/google/cuttlefish/vsoc_x86_64_only/BoardConfig.mk
         find /aosp -exec touch -h -d 2026-01-01 {} +
+        touch device/darker/cf/*.mk device/google/cuttlefish/vsoc_x86_64_only/BoardConfig.mk
     - uses: actions/download-artifact@v4
       with:
         name: out3
@@ -475,13 +508,18 @@ jobs:
         { grep -nE -i -A3 "^error|error:|^panic|fatal error|killed|no space|cannot allocate" /tmp/b.log | head -150; echo ----TAIL----; tail -n 150 /tmp/b.log; } | cut -c1-600 | tail -c 60000 > /tmp/short.log
         gh api -X PUT "repos/$GITHUB_REPOSITORY/contents/logs/$GITHUB_RUN_ID-$GITHUB_JOB.txt" -f message="log $GITHUB_JOB" -f content="$(base64 -w0 /tmp/short.log)" > /dev/null
     - name: Pack out
-      run: cd /aosp && tar -I "zstd -T0 -3" -cf /aosp/out.tar.zst out && rm -rf out && ls -lh out.tar.zst
+      run: |-
+        cd /aosp 2>/dev/null && [ -d out ] || exit 0
+        cd /aosp && tar -I "zstd -T0 -3" -cf /aosp/out.tar.zst out && rm -rf out && ls -lh out.tar.zst
+      if: ${{ !cancelled() }}
     - uses: actions/upload-artifact@v4
       with:
         name: out4
         path: /aosp/out.tar.zst
         compression-level: 0
         retention-days: 1
+        if-no-files-found: ignore
+      if: ${{ !cancelled() }}
     needs: s3
   s5:
     name: 5 glue
@@ -560,6 +598,7 @@ jobs:
         echo 'TARGET_NO_KERNEL_OVERRIDE := true' >> device/google/cuttlefish/vsoc_x86_64_only/BoardConfig.mk
         echo 'TARGET_NO_KERNEL_OVERRIDE := true' >> device/google/cuttlefish/vsoc_x86_64_only/BoardConfig.mk
         find /aosp -exec touch -h -d 2026-01-01 {} +
+        touch device/darker/cf/*.mk device/google/cuttlefish/vsoc_x86_64_only/BoardConfig.mk
     - uses: actions/download-artifact@v4
       with:
         name: out4
@@ -600,5 +639,3 @@ jobs:
         name: pixelos-images
         path: /aosp/out/target/product/*/*.img
     needs: s4
-permissions:
-  contents: write
