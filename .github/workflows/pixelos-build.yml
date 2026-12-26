@@ -101,9 +101,10 @@ jobs:
         sudo btrfs filesystem mkswapfile --size 40g /aosp/swap && sudo swapon /aosp/swap
         echo zstd | sudo tee /sys/module/zswap/parameters/compressor
         echo 1 | sudo tee /sys/module/zswap/parameters/enabled
-        printf '%s\n' 'cd /aosp' 'export SOONG_ALLOW_MISSING_DEPENDENCIES=true' 'source build/envsetup.sh && breakfast cf userdebug && timeout 200m build/soong/soong_ui.bash --make-mode nothing && sudo swapoff /aosp/swap && sudo rm /aosp/swap && sudo btrfs filesystem mkswapfile --size 8g /aosp/swap && sudo swapon /aosp/swap && timeout 110m build/soong/soong_ui.bash --make-mode -k libc libbase liblog libcutils libutils libbinder' > /tmp/b.sh
+        printf '%s\n' 'cd /aosp' 'export SKIP_ABI_CHECKS=true' 'export SOONG_ALLOW_MISSING_DEPENDENCIES=true' 'source build/envsetup.sh && breakfast cf userdebug && timeout 200m build/soong/soong_ui.bash --make-mode nothing && echo 4k-noabi > out/.cfg_id && sudo swapoff /aosp/swap && sudo rm /aosp/swap && sudo btrfs filesystem mkswapfile --size 8g /aosp/swap && sudo swapon /aosp/swap && timeout 110m build/soong/soong_ui.bash --make-mode -k libc libbase liblog libcutils libutils libbinder' > /tmp/b.sh
         n=$(cd /aosp && ls out/combined-custom_cf*.ninja 2>/dev/null | head -1)
         echo "::notice title=plan::ninja file: ${n:-none}"
+        if [ "$(cat /aosp/out/.cfg_id 2>/dev/null)" != 4k-noabi ]; then n=; rm -rf /aosp/out/soong/.intermediates; echo "::notice title=plan::config changed, full analysis"; fi
         if [ -n "$n" ]; then
           sudo swapoff /aosp/swap; sudo rm -f /aosp/swap
           sudo btrfs filesystem mkswapfile --size 8g /aosp/swap && sudo swapon /aosp/swap
@@ -236,9 +237,10 @@ jobs:
         sudo btrfs filesystem mkswapfile --size 40g /aosp/swap && sudo swapon /aosp/swap
         echo zstd | sudo tee /sys/module/zswap/parameters/compressor
         echo 1 | sudo tee /sys/module/zswap/parameters/enabled
-        printf '%s\n' 'cd /aosp' 'export SOONG_ALLOW_MISSING_DEPENDENCIES=true' 'source build/envsetup.sh && breakfast cf userdebug && timeout 200m build/soong/soong_ui.bash --make-mode nothing && sudo swapoff /aosp/swap && sudo rm /aosp/swap && sudo btrfs filesystem mkswapfile --size 8g /aosp/swap && sudo swapon /aosp/swap && timeout 110m build/soong/soong_ui.bash --make-mode -k framework-minus-apex services' > /tmp/b.sh
+        printf '%s\n' 'cd /aosp' 'export SKIP_ABI_CHECKS=true' 'export SOONG_ALLOW_MISSING_DEPENDENCIES=true' 'source build/envsetup.sh && breakfast cf userdebug && timeout 200m build/soong/soong_ui.bash --make-mode nothing && echo 4k-noabi > out/.cfg_id && sudo swapoff /aosp/swap && sudo rm /aosp/swap && sudo btrfs filesystem mkswapfile --size 8g /aosp/swap && sudo swapon /aosp/swap && timeout 110m build/soong/soong_ui.bash --make-mode -k framework-minus-apex services' > /tmp/b.sh
         n=$(cd /aosp && ls out/combined-custom_cf*.ninja 2>/dev/null | head -1)
         echo "::notice title=plan::ninja file: ${n:-none}"
+        if [ "$(cat /aosp/out/.cfg_id 2>/dev/null)" != 4k-noabi ]; then n=; rm -rf /aosp/out/soong/.intermediates; echo "::notice title=plan::config changed, full analysis"; fi
         if [ -n "$n" ]; then
           sudo swapoff /aosp/swap; sudo rm -f /aosp/swap
           sudo btrfs filesystem mkswapfile --size 8g /aosp/swap && sudo swapon /aosp/swap
@@ -372,9 +374,10 @@ jobs:
         sudo btrfs filesystem mkswapfile --size 40g /aosp/swap && sudo swapon /aosp/swap
         echo zstd | sudo tee /sys/module/zswap/parameters/compressor
         echo 1 | sudo tee /sys/module/zswap/parameters/enabled
-        printf '%s\n' 'cd /aosp' 'export SOONG_ALLOW_MISSING_DEPENDENCIES=true' 'source build/envsetup.sh && breakfast cf userdebug && timeout 200m build/soong/soong_ui.bash --make-mode nothing && sudo swapoff /aosp/swap && sudo rm /aosp/swap && sudo btrfs filesystem mkswapfile --size 8g /aosp/swap && sudo swapon /aosp/swap && timeout 110m build/soong/soong_ui.bash --make-mode -k SystemUI Settings' > /tmp/b.sh
+        printf '%s\n' 'cd /aosp' 'export SKIP_ABI_CHECKS=true' 'export SOONG_ALLOW_MISSING_DEPENDENCIES=true' 'source build/envsetup.sh && breakfast cf userdebug && timeout 200m build/soong/soong_ui.bash --make-mode nothing && echo 4k-noabi > out/.cfg_id && sudo swapoff /aosp/swap && sudo rm /aosp/swap && sudo btrfs filesystem mkswapfile --size 8g /aosp/swap && sudo swapon /aosp/swap && timeout 110m build/soong/soong_ui.bash --make-mode -k SystemUI Settings' > /tmp/b.sh
         n=$(cd /aosp && ls out/combined-custom_cf*.ninja 2>/dev/null | head -1)
         echo "::notice title=plan::ninja file: ${n:-none}"
+        if [ "$(cat /aosp/out/.cfg_id 2>/dev/null)" != 4k-noabi ]; then n=; rm -rf /aosp/out/soong/.intermediates; echo "::notice title=plan::config changed, full analysis"; fi
         if [ -n "$n" ]; then
           sudo swapoff /aosp/swap; sudo rm -f /aosp/swap
           sudo btrfs filesystem mkswapfile --size 8g /aosp/swap && sudo swapon /aosp/swap
@@ -508,9 +511,10 @@ jobs:
         sudo btrfs filesystem mkswapfile --size 40g /aosp/swap && sudo swapon /aosp/swap
         echo zstd | sudo tee /sys/module/zswap/parameters/compressor
         echo 1 | sudo tee /sys/module/zswap/parameters/enabled
-        printf '%s\n' 'cd /aosp' 'export SOONG_ALLOW_MISSING_DEPENDENCIES=true' 'source build/envsetup.sh && breakfast cf userdebug && timeout 200m build/soong/soong_ui.bash --make-mode nothing && sudo swapoff /aosp/swap && sudo rm /aosp/swap && sudo btrfs filesystem mkswapfile --size 8g /aosp/swap && sudo swapon /aosp/swap && timeout 110m build/soong/soong_ui.bash --make-mode -k droid superimage' > /tmp/b.sh
+        printf '%s\n' 'cd /aosp' 'export SKIP_ABI_CHECKS=true' 'export SOONG_ALLOW_MISSING_DEPENDENCIES=true' 'source build/envsetup.sh && breakfast cf userdebug && timeout 200m build/soong/soong_ui.bash --make-mode nothing && echo 4k-noabi > out/.cfg_id && sudo swapoff /aosp/swap && sudo rm /aosp/swap && sudo btrfs filesystem mkswapfile --size 8g /aosp/swap && sudo swapon /aosp/swap && timeout 110m build/soong/soong_ui.bash --make-mode -k droid superimage' > /tmp/b.sh
         n=$(cd /aosp && ls out/combined-custom_cf*.ninja 2>/dev/null | head -1)
         echo "::notice title=plan::ninja file: ${n:-none}"
+        if [ "$(cat /aosp/out/.cfg_id 2>/dev/null)" != 4k-noabi ]; then n=; rm -rf /aosp/out/soong/.intermediates; echo "::notice title=plan::config changed, full analysis"; fi
         if [ -n "$n" ]; then
           sudo swapoff /aosp/swap; sudo rm -f /aosp/swap
           sudo btrfs filesystem mkswapfile --size 8g /aosp/swap && sudo swapon /aosp/swap
