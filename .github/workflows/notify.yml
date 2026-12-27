@@ -16,9 +16,4 @@ jobs:
           RESULT: ${{ github.event.workflow_run.conclusion || 'test' }}
           URL: ${{ github.event.workflow_run.html_url || 'test notification' }}
         run: |
-          gh issue create -R "$GITHUB_REPOSITORY" -t "pixelos-build: $RESULT" -b "@${{ github.repository_owner }} Бро, загляни: $RESULT. $URL. Напиши в чат «Продолжить»."
-      - if: always()
-        env:
-          RESULT: ${{ github.event.workflow_run.conclusion || 'test' }}
-        run: |
-          curl -fsS -H "Title: PixelOS build" -d "Result: $RESULT" https://ntfy.sh/pixelos-72ba45a7a1
+          gh issue create -R "$GITHUB_REPOSITORY" --assignee "$GITHUB_REPOSITORY_OWNER" -t "pixelos-build: $RESULT" -b "@${{ github.repository_owner }} Бро, загляни: $RESULT. $URL. Напиши в чат «Продолжить»."
