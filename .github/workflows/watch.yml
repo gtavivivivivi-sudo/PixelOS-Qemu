@@ -1,0 +1,24 @@
+name: watch
+run-name: watch ${{ github.event.workflow_run.id || inputs.run_id }}
+on:
+  workflow_run:
+    workflows: [pixelos-build]
+    types: [requested]
+  workflow_dispatch:
+    inputs:
+      run_id:
+        required: true
+permissions:
+  actions: read
+  contents: read
+  issues: write
+jobs:
+  w:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          RID: ${{ github.event.workflow_run.id || inputs.run_id }}
+        run: python3 .github/watch.py
