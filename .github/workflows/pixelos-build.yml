@@ -534,6 +534,15 @@ jobs:
         m=$(grep -E "^(error|FAILED):" /tmp/b.log | sort -u | head -c 3800); m=${m//$'\n'/%0A}; echo "::notice title=err::$m"
         sudo swapoff /aosp/swap && sudo rm /aosp/swap
         exit $rc
+    - name: Check images
+      shell: bash
+      run: |
+        cd /aosp/out/target/product/vsoc_x86_64_only
+        bad=0
+        for f in boot init_boot vendor_boot vbmeta vbmeta_system super; do
+          if [ -s $f.img ]; then echo "$f.img $(stat -c %s $f.img)"; else echo "::error::missing $f.img"; bad=1; fi
+        done
+        exit $bad
     - name: Save log to repo
       if: always()
       env:
