@@ -10,11 +10,7 @@ jobs:
       - env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          code=$(curl -sSL -o raw.txt -w '%{http_code}' -H "Authorization: Bearer $GH_TOKEN" https://api.github.com/repos/${{ github.repository }}/actions/jobs/160790748168/logs)
-          echo "::notice title=size::http=$code $(wc -lc < raw.txt | xargs)"
-          sed -E 's/^.{28} //; s/\x1b\[[0-9;]*m//g; s/\r//g' raw.txt | cut -c1-300 > l.txt
-          note() { local m; m=$(head -c 3900); m=${m//'%'/'%25'}; echo "::notice title=$1::${m//$'\n'/'%0A'}"; }
-          { grep -iE "error|panic|fatal|killed|no space|signal:|out of memory|exit status" l.txt | grep -vE "contributions|echo |grep " | head -30 || true; } | note errors
-          awk '/^FAILED: .*sdump/{f=1} f && !/^(FAILED: )?out\/soong\/\.intermediates[^ ]*sdump *$/' l.txt | grep -v '^FAILED: ' | head -14 | cut -c1-260 | note first
-          { grep -E '^(error|[^ ]+: error|.*fatal error)|not found|No such file' l.txt | sort | uniq -c | sort -rn | head -12 || true; } | note kinds
-          tail -n 45 l.txt | note tail
+          curl -sSL -H "Authorization: Bearer $GH_TOKEN" https://api.github.com/repos/${{ github.repository }}/actions/jobs/161197825278/logs | cut -c30-330 > l.txt
+          note() { local m; m=$(head -c 3500); m=${m//'%'/'%25'}; echo "::notice title=$1::${m//$'\n'/'%0A'}"; }
+          { grep -B4 -A12 -E 'out.tar.zst|Pack out|^tar|zstd:' l.txt | tail -30 || true; } | note pack
+          { grep -A10 -m1 'FAILED: out/target/product/vsoc_x86_64_only/product/etc/build-manifest' l.txt || true; } | note manifest
