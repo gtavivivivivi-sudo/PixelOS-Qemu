@@ -1,0 +1,224 @@
+[3400/173917] //external/abseil-cpp:absl_base_strerror clang++ absl/base/internal/strerror.cc
+[3401/173917] //external/abseil-cpp:absl_base_strerror clang++ absl/base/internal/strerror.cc
+[3402/173917] //external/abseil-cpp:absl_base_strerror clang++ absl/base/internal/strerror.cc
+[3403/173917] //external/abseil-cpp:absl_base_strerror clang++ absl/base/internal/strerror.cc
+[3404/173917] //external/abseil-cpp:absl_base_strerror clang++ absl/base/internal/strerror.cc [apex10000]
+[3405/173917] //external/abseil-cpp:absl_base_strerror clang++ absl/base/internal/strerror.cc
+[3406/173917] //external/abseil-cpp:absl_base_strerror clang++ absl/base/internal/strerror.cc [apex10000]
+[3407/173917] //external/abseil-cpp:absl_base_strerror clang++ absl/base/internal/strerror.cc [apex33]
+[3408/173917] //external/abseil-cpp:absl_base_strerror_hdrs license metadata
+[3409/173917] //external/abseil-cpp:absl_base_strerror license metadata [linux_glibc]
+[3410/173917] //external/abseil-cpp:absl_base_strerror clang++ absl/base/internal/strerror.cc [apex31]
+[3411/173917] //external/abseil-cpp:absl_base_strerror clang++ absl/base/internal/strerror.cc [apex36]
+[3412/173917] //external/abseil-cpp:absl_base_strerror clang++ absl/base/internal/strerror.cc [apex31]
+[3413/173917] //external/abseil-cpp:absl_base_strerror clang++ absl/base/internal/strerror.cc
+[3414/173917] //external/abseil-cpp:absl_base_strerror clang++ absl/base/internal/strerror.cc [apex37]
+[3415/173917] //external/abseil-cpp:absl_base_strerror_notls clang++ absl/base/internal/strerror.cc
+[3416/173917] //external/abseil-cpp:absl_base_strerror_notls clang++ absl/base/internal/strerror.cc
+[3417/173917] //external/abseil-cpp:absl_base_strerror_notls clang++ absl/base/internal/strerror.cc [apex10000]
+[3418/173917] //external/abseil-cpp:absl_base_throw_delegate clang++ absl/base/throw_delegate.cc
+[3419/173917] //external/abseil-cpp:absl_base_throw_delegate clang++ absl/base/throw_delegate.cc [apex10000]
+[3420/173917] //external/abseil-cpp:absl_base_throw_delegate clang++ absl/base/throw_delegate.cc
+[3421/173917] //external/abseil-cpp:absl_base_throw_delegate clang++ absl/base/throw_delegate.cc
+[3422/173917] //external/abseil-cpp:absl_base_throw_delegate clang++ absl/base/throw_delegate.cc
+[3423/173917] //external/abseil-cpp:absl_base_throw_delegate clang++ absl/base/throw_delegate.cc
+[3424/173917] //external/abseil-cpp:absl_base_throw_delegate clang++ absl/base/throw_delegate.cc [apex10000]
+[3425/173917] //external/abseil-cpp:absl_base_throw_delegate clang++ absl/base/throw_delegate.cc [apex31]
+[3426/173917] //external/abseil-cpp:absl_base_throw_delegate_hdrs license metadata
+[3427/173917] //external/abseil-cpp:absl_base_throw_delegate license metadata [linux_glibc]
+[3428/173917] //external/abseil-cpp:absl_base_throw_delegate clang++ absl/base/throw_delegate.cc [apex36]
+[3429/173917] //external/abseil-cpp:absl_base_throw_delegate clang++ absl/base/throw_delegate.cc [apex33]
+[3430/173917] //external/abseil-cpp:absl_base_throw_delegate clang++ absl/base/throw_delegate.cc [apex37]
+[3431/173917] //external/abseil-cpp:absl_base_tracing_internal clang++ absl/base/internal/tracing.cc
+[3432/173917] //external/abseil-cpp:absl_base_tracing_internal clang++ absl/base/internal/tracing.cc
+[3433/173917] //external/abseil-cpp:absl_base_tracing_internal clang++ absl/base/internal/tracing.cc
+[3434/173917] //external/abseil-cpp:absl_base_throw_delegate clang++ absl/base/throw_delegate.cc
+[3435/173917] //external/abseil-cpp:absl_base_tracing_internal clang++ absl/base/internal/tracing.cc [apex10000]
+[3436/173917] //external/abseil-cpp:absl_base_tracing_internal clang++ absl/base/internal/tracing.cc
+[3437/173917] //external/abseil-cpp:absl_base_tracing_internal clang++ absl/base/internal/tracing.cc
+[3438/173917] //external/abseil-cpp:absl_base_tracing_internal clang++ absl/base/internal/tracing.cc [apex10000]
+[3439/173917] //external/abseil-cpp:absl_base_tracing_internal clang++ absl/base/internal/tracing.cc [apex31]
+[3440/173917] //external/abseil-cpp:absl_base_tracing_internal clang++ absl/base/internal/tracing.cc [apex33]
+[3441/173917] //external/abseil-cpp:absl_base_tracing_internal clang++ absl/base/internal/tracing.cc [apex36]
+[3442/173917] //external/abseil-cpp:absl_base_tracing_internal clang++ absl/base/internal/tracing.cc [apex37]
+[3443/173917] //external/abseil-cpp:absl_base_tracing_internal clang++ absl/base/internal/tracing.cc
+[3444/173917] //external/abseil-cpp:absl_base_tracing_internal_hdrs license metadata
+[3445/173917] //external/abseil-cpp:absl_base_tracing_internal clang++ absl/base/internal/tracing.cc [apex31]
+[3446/173917] //external/abseil-cpp:absl_base_tracing_internal license metadata [linux_glibc]
+[3447/173917] //external/abseil-cpp:absl_base_tracing_internal_notls clang++ absl/base/internal/tracing.cc
+[3448/173917] //external/abseil-cpp:absl_base_tracing_internal_notls clang++ absl/base/internal/tracing.cc
+[3449/173917] //external/abseil-cpp:absl_cleanup_cleanup_internal_hdrs license metadata
+[3450/173917] //external/abseil-cpp:absl_cleanup_hdrs license metadata
+[3451/173917] //external/abseil-cpp:absl_container_btree_hdrs license metadata
+[3452/173917] //external/abseil-cpp:absl_container_common_hdrs license metadata
+[3453/173917] //external/abseil-cpp:absl_container_common_policy_traits_hdrs license metadata
+[3454/173917] //external/abseil-cpp:absl_container_compressed_tuple_hdrs license metadata
+[3455/173917] //external/abseil-cpp:absl_base_tracing_internal_notls clang++ absl/base/internal/tracing.cc [apex10000]
+[3456/173917] //external/abseil-cpp:absl_container_container_memory_hdrs license metadata
+[3457/173917] //external/abseil-cpp:absl_container_fixed_array_hdrs license metadata
+[3458/173917] //external/abseil-cpp:absl_container_flat_hash_map_hdrs license metadata
+[3459/173917] //external/abseil-cpp:absl_container_flat_hash_set_hdrs license metadata
+[3460/173917] //external/abseil-cpp:absl_container_hash_container_defaults_hdrs license metadata
+----GREP----
+42247:[38283/173803] //external/rust/android-crates-io/crates/awaitable-error:libawaitable_error raw libawaitable_error.rlib.soong_deps [apex10000_p]
+42248-[38284/173803] //frameworks/base:libbackstage_power_flags_rust raw libbackstage_power_flags_rust.dylib.so.soong_deps
+42249-[38285/173803] //prebuilts/vndk/v31/x86_64:libbacktrace.vndk.31.x86_64 license metadata
+42250-[38286/173803] //frameworks/base:libbackstage_power_flags_rust rust_aconfig_library
+--
+78073:[72336/173803] //external/rust/android-crates-io/crates/openssh-sftp-error:libopenssh_sftp_error raw libopenssh_sftp_error.rlib.soong_deps [apex10000_p]
+78074-[72337/173803] //external/rust/android-crates-io/crates/openssh-sftp-protocol:libopenssh_sftp_protocol raw libopenssh_sftp_protocol.rlib.soong_deps [apex10000_p]
+78075:[72338/173803] //external/rust/android-crates-io/crates/openssh-sftp-protocol-error:libopenssh_sftp_protocol_error raw libopenssh_sftp_protocol_error.rlib.soong_deps [apex10000_p]
+78076-[72339/173803] //external/rust/crates/openssl:libopenssl raw libopenssl.rlib.soong_deps [apex10000]
+78077-[72340/173803] //external/rust/crates/openssl:libopenssl raw libopenssl.dylib.so.soong_deps
+78078-[72341/173803] //external/rust/crates/openssl:libopenssl raw libopenssl.rlib.soong_deps
+----TAIL----
+out/soong/.intermediates/frameworks/base/libplatformprotos/android_x86_64_silvermont_static_cfi/gen/proto/frameworks/proto_logging/stats/enums/telephony/enums.pb.h:66:8: note: 'CallSetupDurationEnum' has been explicitly marked deprecated here
+   66 | enum [[deprecated]] CallSetupDurationEnum : int;
+      |        ^
+out/soong/.intermediates/frameworks/base/libplatformprotos/android_x86_64_silvermont_static_cfi/gen/proto/frameworks/proto_logging/stats/enums/telephony/enums.pb.h:350:18: warning: 'CallSetupDurationEnum' is deprecated [-Wdeprecated-declarations]
+  350 | inline constexpr CallSetupDurationEnum CallSetupDurationEnum_MIN =
+      |                  ^
+out/soong/.intermediates/frameworks/base/libplatformprotos/android_x86_64_silvermont_static_cfi/gen/proto/frameworks/proto_logging/stats/enums/telephony/enums.pb.h:66:8: note: 'CallSetupDurationEnum' has been explicitly marked deprecated here
+   66 | enum [[deprecated]] CallSetupDurationEnum : int;
+      |        ^
+out/soong/.intermediates/frameworks/base/libplatformprotos/android_x86_64_silvermont_static_cfi/gen/proto/frameworks/proto_logging/stats/enums/telephony/enums.pb.h:353:17: warning: 'CallSetupDurationEnum' is deprecated [-Wdeprecated-declarations]
+  353 |     static_cast<CallSetupDurationEnum>(9);
+      |                 ^
+out/soong/.intermediates/frameworks/base/libplatformprotos/android_x86_64_silvermont_static_cfi/gen/proto/frameworks/proto_logging/stats/enums/telephony/enums.pb.h:66:8: note: 'CallSetupDurationEnum' has been explicitly marked deprecated here
+   66 | enum [[deprecated]] CallSetupDurationEnum : int;
+      |        ^
+out/soong/.intermediates/frameworks/base/libplatformprotos/android_x86_64_silvermont_static_cfi/gen/proto/frameworks/proto_logging/stats/enums/telephony/enums.pb.h:352:18: warning: 'CallSetupDurationEnum' is deprecated [-Wdeprecated-declarations]
+  352 | inline constexpr CallSetupDurationEnum CallSetupDurationEnum_MAX =
+      |                  ^
+out/soong/.intermediates/frameworks/base/libplatformprotos/android_x86_64_silvermont_static_cfi/gen/proto/frameworks/proto_logging/stats/enums/telephony/enums.pb.h:66:8: note: 'CallSetupDurationEnum' has been explicitly marked deprecated here
+   66 | enum [[deprecated]] CallSetupDurationEnum : int;
+      |        ^
+out/soong/.intermediates/frameworks/base/libplatformprotos/android_x86_64_silvermont_static_cfi/gen/proto/frameworks/proto_logging/stats/enums/telephony/enums.pb.h:358:49: warning: 'CallSetupDurationEnum' is deprecated [-Wdeprecated-declarations]
+  358 | const ::std::string& CallSetupDurationEnum_Name(CallSetupDurationEnum value);
+      |                                                 ^
+out/soong/.intermediates/frameworks/base/libplatformprotos/android_x86_64_silvermont_static_cfi/gen/proto/frameworks/proto_logging/stats/enums/telephony/enums.pb.h:66:8: note: 'CallSetupDurationEnum' has been explicitly marked deprecated here
+   66 | enum [[deprecated]] CallSetupDurationEnum : int;
+      |        ^
+out/soong/.intermediates/frameworks/base/libplatformprotos/android_x86_64_silvermont_static_cfi/gen/proto/frameworks/proto_logging/stats/enums/telephony/enums.pb.h:361:35: warning: 'CallSetupDurationEnum' is deprecated [-Wdeprecated-declarations]
+  361 |   static_assert(::std::is_same<T, CallSetupDurationEnum>::value ||
+      |                                   ^
+out/soong/.intermediates/frameworks/base/libplatformprotos/android_x86_64_silvermont_static_cfi/gen/proto/frameworks/proto_logging/stats/enums/telephony/enums.pb.h:66:8: note: 'CallSetupDurationEnum' has been explicitly marked deprecated here
+   66 | enum [[deprecated]] CallSetupDurationEnum : int;
+      |        ^
+out/soong/.intermediates/frameworks/base/libplatformprotos/android_x86_64_silvermont_static_cfi/gen/proto/frameworks/proto_logging/stats/enums/telephony/enums.pb.h:364:49: warning: 'CallSetupDurationEnum' is deprecated [-Wdeprecated-declarations]
+  364 |   return CallSetupDurationEnum_Name(static_cast<CallSetupDurationEnum>(value));
+      |                                                 ^
+out/soong/.intermediates/frameworks/base/libplatformprotos/android_x86_64_silvermont_static_cfi/gen/proto/frameworks/proto_logging/stats/enums/telephony/enums.pb.h:66:8: note: 'CallSetupDurationEnum' has been explicitly marked deprecated here
+   66 | enum [[deprecated]] CallSetupDurationEnum : int;
+      |        ^
+out/soong/.intermediates/frameworks/base/libplatformprotos/android_x86_64_silvermont_static_cfi/gen/proto/frameworks/proto_logging/stats/enums/telephony/enums.pb.h:367:31: warning: 'CallSetupDurationEnum' is deprecated [-Wdeprecated-declarations]
+  367 |     ::absl::string_view name, CallSetupDurationEnum* PROTOBUF_NONNULL value);
+      |                               ^
+out/soong/.intermediates/frameworks/base/libplatformprotos/android_x86_64_silvermont_static_cfi/gen/proto/frameworks/proto_logging/stats/enums/telephony/enums.pb.h:66:8: note: 'CallSetupDurationEnum' has been explicitly marked deprecated here
+   66 | enum [[deprecated]] CallSetupDurationEnum : int;
+      |        ^
+8 warnings generated.
+[75369/173803] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/os/cpufreq.pb.cc
+[75370/173803] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/os/data.pb.cc
+[75371/173803] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/os/cpuinfo.pb.cc
+[75372/173803] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/os/header.pb.cc
+[75373/173803] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/os/message.pb.cc
+[75374/173803] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/os/kernelwake.pb.cc
+[75375/173803] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/os/looper.pb.cc
+[75376/173803] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/os/messagequeue.pb.cc
+[75377/173803] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/os/metadata.pb.cc
+[75378/173803] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/os/patternmatcher.pb.cc
+[75379/173803] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/os/persistablebundle.pb.cc
+[75380/173803] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/os/pagetypeinfo.pb.cc
+[75381/173803] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/os/powermanager.pb.cc
+[75382/173803] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/os/procrank.pb.cc
+[75383/173803] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/os/incident.pb.cc
+In file included from out/soong/.intermediates/frameworks/base/libplatformprotos/android_x86_64_silvermont_static_cfi/gen/proto/frameworks/base/core/proto/android/os/incident.pb.cc:6:
+In file included from out/soong/.intermediates/frameworks/base/libplatformprotos/android_x86_64_silvermont_static_cfi/gen/proto/frameworks/base/core/proto/android/os/incident.pb.h:56:
+In file included from out/soong/.intermediates/frameworks/base/libplatformprotos/android_x86_64_silvermont_static_cfi/gen/proto/frameworks/base/core/proto/android/service/batterystats.pb.h:30:
+In file included from out/soong/.intermediates/frameworks/base/libplatformprotos/android_x86_64_silvermont_static_cfi/gen/proto/frameworks/base/core/proto/android/os/batterystats.pb.h:34:
+out/soong/.intermediates/frameworks/base/libplatformprotos/android_x86_64_silvermont_static_cfi/gen/proto/frameworks/proto_logging/stats/enums/telephony/enums.pb.h:351:17: warning: 'CallSetupDurationEnum' is deprecated [-Wdeprecated-declarations]
+  351 |     static_cast<CallSetupDurationEnum>(0);
+      |                 ^
+out/soong/.intermediates/frameworks/base/libplatformprotos/android_x86_64_silvermont_static_cfi/gen/proto/frameworks/proto_logging/stats/enums/telephony/enums.pb.h:66:8: note: 'CallSetupDurationEnum' has been explicitly marked deprecated here
+   66 | enum [[deprecated]] CallSetupDurationEnum : int;
+      |        ^
+out/soong/.intermediates/frameworks/base/libplatformprotos/android_x86_64_silvermont_static_cfi/gen/proto/frameworks/proto_logging/stats/enums/telephony/enums.pb.h:350:18: warning: 'CallSetupDurationEnum' is deprecated [-Wdeprecated-declarations]
+  350 | inline constexpr CallSetupDurationEnum CallSetupDurationEnum_MIN =
+      |                  ^
+out/soong/.intermediates/frameworks/base/libplatformprotos/android_x86_64_silvermont_static_cfi/gen/proto/frameworks/proto_logging/stats/enums/telephony/enums.pb.h:66:8: note: 'CallSetupDurationEnum' has been explicitly marked deprecated here
+   66 | enum [[deprecated]] CallSetupDurationEnum : int;
+      |        ^
+out/soong/.intermediates/frameworks/base/libplatformprotos/android_x86_64_silvermont_static_cfi/gen/proto/frameworks/proto_logging/stats/enums/telephony/enums.pb.h:353:17: warning: 'CallSetupDurationEnum' is deprecated [-Wdeprecated-declarations]
+  353 |     static_cast<CallSetupDurationEnum>(9);
+      |                 ^
+out/soong/.intermediates/frameworks/base/libplatformprotos/android_x86_64_silvermont_static_cfi/gen/proto/frameworks/proto_logging/stats/enums/telephony/enums.pb.h:66:8: note: 'CallSetupDurationEnum' has been explicitly marked deprecated here
+   66 | enum [[deprecated]] CallSetupDurationEnum : int;
+      |        ^
+out/soong/.intermediates/frameworks/base/libplatformprotos/android_x86_64_silvermont_static_cfi/gen/proto/frameworks/proto_logging/stats/enums/telephony/enums.pb.h:352:18: warning: 'CallSetupDurationEnum' is deprecated [-Wdeprecated-declarations]
+  352 | inline constexpr CallSetupDurationEnum CallSetupDurationEnum_MAX =
+      |                  ^
+out/soong/.intermediates/frameworks/base/libplatformprotos/android_x86_64_silvermont_static_cfi/gen/proto/frameworks/proto_logging/stats/enums/telephony/enums.pb.h:66:8: note: 'CallSetupDurationEnum' has been explicitly marked deprecated here
+   66 | enum [[deprecated]] CallSetupDurationEnum : int;
+      |        ^
+out/soong/.intermediates/frameworks/base/libplatformprotos/android_x86_64_silvermont_static_cfi/gen/proto/frameworks/proto_logging/stats/enums/telephony/enums.pb.h:358:49: warning: 'CallSetupDurationEnum' is deprecated [-Wdeprecated-declarations]
+  358 | const ::std::string& CallSetupDurationEnum_Name(CallSetupDurationEnum value);
+      |                                                 ^
+out/soong/.intermediates/frameworks/base/libplatformprotos/android_x86_64_silvermont_static_cfi/gen/proto/frameworks/proto_logging/stats/enums/telephony/enums.pb.h:66:8: note: 'CallSetupDurationEnum' has been explicitly marked deprecated here
+   66 | enum [[deprecated]] CallSetupDurationEnum : int;
+      |        ^
+out/soong/.intermediates/frameworks/base/libplatformprotos/android_x86_64_silvermont_static_cfi/gen/proto/frameworks/proto_logging/stats/enums/telephony/enums.pb.h:361:35: warning: 'CallSetupDurationEnum' is deprecated [-Wdeprecated-declarations]
+  361 |   static_assert(::std::is_same<T, CallSetupDurationEnum>::value ||
+      |                                   ^
+out/soong/.intermediates/frameworks/base/libplatformprotos/android_x86_64_silvermont_static_cfi/gen/proto/frameworks/proto_logging/stats/enums/telephony/enums.pb.h:66:8: note: 'CallSetupDurationEnum' has been explicitly marked deprecated here
+   66 | enum [[deprecated]] CallSetupDurationEnum : int;
+      |        ^
+out/soong/.intermediates/frameworks/base/libplatformprotos/android_x86_64_silvermont_static_cfi/gen/proto/frameworks/proto_logging/stats/enums/telephony/enums.pb.h:364:49: warning: 'CallSetupDurationEnum' is deprecated [-Wdeprecated-declarations]
+  364 |   return CallSetupDurationEnum_Name(static_cast<CallSetupDurationEnum>(value));
+      |                                                 ^
+out/soong/.intermediates/frameworks/base/libplatformprotos/android_x86_64_silvermont_static_cfi/gen/proto/frameworks/proto_logging/stats/enums/telephony/enums.pb.h:66:8: note: 'CallSetupDurationEnum' has been explicitly marked deprecated here
+   66 | enum [[deprecated]] CallSetupDurationEnum : int;
+      |        ^
+out/soong/.intermediates/frameworks/base/libplatformprotos/android_x86_64_silvermont_static_cfi/gen/proto/frameworks/proto_logging/stats/enums/telephony/enums.pb.h:367:31: warning: 'CallSetupDurationEnum' is deprecated [-Wdeprecated-declarations]
+  367 |     ::absl::string_view name, CallSetupDurationEnum* PROTOBUF_NONNULL value);
+      |                               ^
+out/soong/.intermediates/frameworks/base/libplatformprotos/android_x86_64_silvermont_static_cfi/gen/proto/frameworks/proto_logging/stats/enums/telephony/enums.pb.h:66:8: note: 'CallSetupDurationEnum' has been explicitly marked deprecated here
+   66 | enum [[deprecated]] CallSetupDurationEnum : int;
+      |        ^
+8 warnings generated.
+[75384/173803] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/os/tombstone.pb.cc
+[75385/173803] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/os/ps.pb.cc
+[75386/173803] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/os/statsdata.pb.cc
+[75387/173803] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/os/worksource.pb.cc
+[75388/173803] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/os/system_properties.pb.cc
+[75389/173803] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/providers/settings/common.pb.cc
+[75390/173803] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/providers/settings/config.pb.cc
+[75391/173803] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/providers/settings/generation.pb.cc
+[75392/173803] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/providers/settings.pb.cc
+[75393/173803] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/accessibility.pb.cc
+[75394/173803] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/providers/settings/system.pb.cc
+[75395/173803] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/accessibilitytrace.pb.cc
+[75396/173803] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/providers/settings/global.pb.cc
+[75397/173803] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/providers/settings/secure.pb.cc
+[75398/173803] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/apphibernationservice.pb.cc
+[75399/173803] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/animationadapter.pb.cc
+[75400/173803] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/background_install_control.pb.cc
+[75401/173803] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/appstatetracker.pb.cc
+[75402/173803] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/blobstoremanagerservice.pb.cc
+[75403/173803] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/biometrics.pb.cc
+[75404/173803] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/activitymanagerservice.pb.cc
+[75405/173803] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/computer_control_cross_device_payload.pb.cc
+[75406/173803] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/cross_device_authenticated_payload.pb.cc
+[75407/173803] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/fingerprint.pb.cc
+[75408/173803] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/face.pb.cc
+[75409/173803] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/intentresolver.pb.cc
+[75410/173803] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/notificationhistory.pb.cc
+[75411/173803] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/peopleservice.pb.cc
+[75412/173803] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/powerstatsservice.pb.cc
+[75413/173803] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/statlogger.pb.cc
+[75414/173803] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/surfaceanimator.pb.cc
+[75415/173803] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/jobscheduler.pb.cc
+[75416/173803] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/powermanagerservice.pb.cc
+[75417/173803] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/syncstorageengine.pb.cc
+[75418/173803] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/usagestatsservice.pb.cc
+ninja: build stopped: interrupted by user.
