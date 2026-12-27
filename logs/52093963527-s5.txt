@@ -1,0 +1,213 @@
+[3536/193323] //external/abseil-cpp:absl_base_strerror clang++ absl/base/internal/strerror.cc [apex10000]
+[3537/193323] //external/abseil-cpp:absl_base_strerror clang++ absl/base/internal/strerror.cc
+[3538/193323] //external/abseil-cpp:absl_base_strerror clang++ absl/base/internal/strerror.cc
+[3539/193323] //external/abseil-cpp:absl_base_strerror clang++ absl/base/internal/strerror.cc
+[3540/193323] //external/abseil-cpp:absl_base_strerror clang++ absl/base/internal/strerror.cc
+[3541/193323] //external/abseil-cpp:absl_base_strerror clang++ absl/base/internal/strerror.cc
+[3542/193323] //external/abseil-cpp:absl_base_strerror clang++ absl/base/internal/strerror.cc [apex10000]
+[3543/193323] //external/abseil-cpp:absl_base_strerror clang++ absl/base/internal/strerror.cc [apex33]
+[3544/193323] //external/abseil-cpp:absl_base_strerror clang++ absl/base/internal/strerror.cc [apex31]
+[3545/193323] //external/abseil-cpp:absl_base_strerror_hdrs license metadata
+[3546/193323] //external/abseil-cpp:absl_base_strerror license metadata [linux_glibc]
+[3547/193323] //external/abseil-cpp:absl_base_strerror clang++ absl/base/internal/strerror.cc [apex37]
+[3548/193323] //external/abseil-cpp:absl_base_strerror clang++ absl/base/internal/strerror.cc
+[3549/193323] //external/abseil-cpp:absl_base_strerror clang++ absl/base/internal/strerror.cc [apex36]
+[3550/193323] //external/abseil-cpp:absl_base_strerror clang++ absl/base/internal/strerror.cc [apex31]
+[3551/193323] //external/abseil-cpp:absl_base_strerror clang++ absl/base/internal/strerror.cc [linux_glibc]
+[3552/193323] //external/abseil-cpp:absl_base_strerror_notls clang++ absl/base/internal/strerror.cc
+[3553/193323] //external/abseil-cpp:absl_base_strerror_notls clang++ absl/base/internal/strerror.cc
+[3554/193323] //external/abseil-cpp:absl_base_strerror_notls clang++ absl/base/internal/strerror.cc [apex10000]
+[3555/193323] //external/abseil-cpp:absl_base_strerror_notls clang++ absl/base/internal/strerror.cc [linux_glibc]
+[3556/193323] //external/abseil-cpp:absl_base_throw_delegate clang++ absl/base/throw_delegate.cc
+[3557/193323] //external/abseil-cpp:absl_base_throw_delegate clang++ absl/base/throw_delegate.cc
+[3558/193323] //external/abseil-cpp:absl_base_throw_delegate clang++ absl/base/throw_delegate.cc
+[3559/193323] //external/abseil-cpp:absl_base_throw_delegate clang++ absl/base/throw_delegate.cc [apex10000]
+[3560/193323] //external/abseil-cpp:absl_base_throw_delegate clang++ absl/base/throw_delegate.cc
+[3561/193323] //external/abseil-cpp:absl_base_throw_delegate clang++ absl/base/throw_delegate.cc
+[3562/193323] //external/abseil-cpp:absl_base_throw_delegate clang++ absl/base/throw_delegate.cc [apex10000]
+[3563/193323] //external/abseil-cpp:absl_base_throw_delegate clang++ absl/base/throw_delegate.cc [apex33]
+[3564/193323] //external/abseil-cpp:absl_base_throw_delegate clang++ absl/base/throw_delegate.cc [apex31]
+[3565/193323] //external/abseil-cpp:absl_base_throw_delegate_hdrs license metadata
+[3566/193323] //external/abseil-cpp:absl_base_throw_delegate license metadata [linux_glibc]
+[3567/193323] //external/abseil-cpp:absl_base_throw_delegate clang++ absl/base/throw_delegate.cc [apex36]
+[3568/193323] //external/abseil-cpp:absl_base_throw_delegate clang++ absl/base/throw_delegate.cc [apex37]
+[3569/193323] //external/abseil-cpp:absl_base_throw_delegate clang++ absl/base/throw_delegate.cc
+[3570/193323] //external/abseil-cpp:absl_base_throw_delegate clang++ absl/base/throw_delegate.cc [apex31]
+[3571/193323] //external/abseil-cpp:absl_base_tracing_internal clang++ absl/base/internal/tracing.cc
+[3572/193323] //external/abseil-cpp:absl_base_throw_delegate_notls clang++ absl/base/throw_delegate.cc
+[3573/193323] //external/abseil-cpp:absl_base_tracing_internal clang++ absl/base/internal/tracing.cc
+[3574/193323] //external/abseil-cpp:absl_base_tracing_internal clang++ absl/base/internal/tracing.cc
+[3575/193323] //external/abseil-cpp:absl_base_tracing_internal clang++ absl/base/internal/tracing.cc [apex10000]
+[3576/193323] //external/abseil-cpp:absl_base_tracing_internal clang++ absl/base/internal/tracing.cc
+[3577/193323] //external/abseil-cpp:absl_base_tracing_internal clang++ absl/base/internal/tracing.cc
+[3578/193323] //external/abseil-cpp:absl_base_tracing_internal clang++ absl/base/internal/tracing.cc [apex10000]
+[3579/193323] //external/abseil-cpp:absl_base_tracing_internal clang++ absl/base/internal/tracing.cc [apex31]
+[3580/193323] //external/abseil-cpp:absl_base_tracing_internal clang++ absl/base/internal/tracing.cc [apex33]
+[3581/193323] //external/abseil-cpp:absl_base_tracing_internal clang++ absl/base/internal/tracing.cc [apex36]
+[3582/193323] //external/abseil-cpp:absl_base_tracing_internal clang++ absl/base/internal/tracing.cc [apex37]
+[3583/193323] //external/abseil-cpp:absl_base_tracing_internal clang++ absl/base/internal/tracing.cc
+[3584/193323] //external/abseil-cpp:absl_base_tracing_internal clang++ absl/base/internal/tracing.cc [apex31]
+[3585/193323] //external/abseil-cpp:absl_base_tracing_internal_hdrs license metadata
+[3586/193323] //external/abseil-cpp:absl_base_tracing_internal license metadata [linux_glibc]
+[3587/193323] //external/abseil-cpp:absl_base_tracing_internal_notls clang++ absl/base/internal/tracing.cc
+[3588/193323] //external/abseil-cpp:absl_base_tracing_internal clang++ absl/base/internal/tracing.cc [linux_glibc]
+[3589/193323] //external/abseil-cpp:absl_base_throw_delegate clang++ absl/base/throw_delegate.cc [linux_glibc]
+[3590/193323] //external/abseil-cpp:absl_base_tracing_internal_notls clang++ absl/base/internal/tracing.cc
+[3591/193323] //external/abseil-cpp:absl_cleanup_cleanup_internal_hdrs license metadata
+[3592/193323] //external/abseil-cpp:absl_cleanup_hdrs license metadata
+[3593/193323] //external/abseil-cpp:absl_container_btree_hdrs license metadata
+[3594/193323] //external/abseil-cpp:absl_base_tracing_internal_notls clang++ absl/base/internal/tracing.cc [apex10000]
+[3595/193323] //external/abseil-cpp:absl_container_common_hdrs license metadata
+[3596/193323] //external/abseil-cpp:absl_container_compressed_tuple_hdrs license metadata
+----GREP----
+----TAIL----
+[14188/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendDtmbGuardInterval.aidl
+[14189/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendDtmbModulation.aidl
+[14190/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendDtmbTimeInterleaveMode.aidl
+[14191/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendDtmbSettings.aidl
+[14192/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendDvbcBandwidth.aidl
+[14193/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendDtmbTransmissionMode.aidl
+[14194/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendDvbcAnnex.aidl
+[14195/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendDvbcCapabilities.aidl
+[14196/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendDvbcOuterFec.aidl
+[14197/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendDvbcModulation.aidl
+[14198/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendDvbsCapabilities.aidl
+[14199/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendDvbcSettings.aidl
+[14200/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendDvbsCodeRate.aidl
+[14201/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendDvbsModulation.aidl
+[14202/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendDvbsRolloff.aidl
+[14203/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendDvbsPilot.aidl
+[14204/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendDvbsScanType.aidl
+[14205/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendDvbsStandard.aidl
+[14206/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendDvbsVcmMode.aidl
+[14207/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendDvbsSettings.aidl
+[14208/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendDvbtCoderate.aidl
+[14209/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendDvbtBandwidth.aidl
+[14210/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendDvbtCapabilities.aidl
+[14211/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendDvbtConstellation.aidl
+[14212/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendDvbtHierarchy.aidl
+[14213/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendDvbtGuardInterval.aidl
+[14214/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendDvbtPlpMode.aidl
+[14215/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendDvbtSettings.aidl
+[14216/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendDvbtStandard.aidl
+[14217/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendDvbtTransmissionMode.aidl
+[14218/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendGuardInterval.aidl
+[14219/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendEventType.aidl
+[14220/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendInterleaveMode.aidl
+[14221/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendInnerFec.aidl
+[14222/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendInfo.aidl
+[14223/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendIptvCapabilities.aidl
+[14224/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendIptvSettings.aidl
+[14225/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendIptvSettingsFec.aidl
+[14226/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendIptvSettingsFecType.aidl
+[14227/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendIptvSettingsProtocol.aidl
+[14228/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendIptvSettingsIgmp.aidl
+[14229/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendIsdbs3Capabilities.aidl
+[14230/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendIsdbs3Coderate.aidl
+[14231/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendIsdbs3Rolloff.aidl
+[14232/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendIsdbs3Modulation.aidl
+[14233/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendIsdbs3Settings.aidl
+[14234/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendIsdbsCapabilities.aidl
+[14235/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendIsdbsCoderate.aidl
+[14236/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendIsdbsRolloff.aidl
+[14237/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendIsdbsModulation.aidl
+[14238/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendIsdbsStreamIdType.aidl
+[14239/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendIsdbtBandwidth.aidl
+[14240/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendIsdbsSettings.aidl
+[14241/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendIsdbtCapabilities.aidl
+[14242/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendIsdbtGuardInterval.aidl
+[14243/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendIsdbtCoderate.aidl
+[14244/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendIsdbtLayerSettings.aidl
+[14245/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendIsdbtMode.aidl
+[14246/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendIsdbtModulation.aidl
+[14247/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendIsdbtTimeInterleaveMode.aidl
+[14248/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendIsdbtPartialReceptionFlag.aidl
+[14249/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendIsdbtSettings.aidl
+[14250/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendModulation.aidl
+[14251/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendModulationStatus.aidl
+[14252/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendRollOff.aidl
+[14253/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendScanAtsc3PlpInfo.aidl
+[14254/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendScanMessage.aidl
+[14255/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendScanMessageStandard.aidl
+[14256/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendScanMessageType.aidl
+[14257/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendScanType.aidl
+[14258/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendSpectralInversion.aidl
+[14259/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendStatusAtsc3PlpInfo.aidl
+[14260/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendStandardExt.aidl
+[14261/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendSettings.aidl
+[14262/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendStatusReadiness.aidl
+[14263/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendStatus.aidl
+[14264/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendStatusType.aidl
+[14265/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendType.aidl
+[14266/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/FrontendTransmissionMode.aidl
+[14267/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/IDescrambler.aidl
+[14268/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/IDvrCallback.aidl
+[14269/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/IDemux.aidl
+[14270/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/IFilterCallback.aidl
+[14271/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/IDvr.aidl
+[14272/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/IFilter.aidl
+[14273/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/IFrontendCallback.aidl
+[14274/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/IFrontend.aidl
+[14275/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/ILnb.aidl
+[14276/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/ILnbCallback.aidl
+[14277/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/ITimeFilter.aidl
+[14278/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/ITuner.aidl
+[14279/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/LnbEventType.aidl
+[14280/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/LnbPosition.aidl
+[14281/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/LnbVoltage.aidl
+[14282/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/PlaybackSettings.aidl
+[14283/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/PlaybackStatus.aidl
+[14284/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/LnbTone.aidl
+[14285/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/RecordSettings.aidl
+[14286/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/RecordStatus.aidl
+[14287/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/Result.aidl
+[14288/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/ScramblingStatus.aidl
+[14289/193323] AIDL ndk hardware/interfaces/tv/tuner/aidl/aidl_api/android.hardware.tv.tuner/3/android/hardware/tv/tuner/VideoStreamType.aidl
+[14290/193323] HIDL inheritance hierarchy: android.hardware.tv.tuner@1.0::IDvrCallback => 'out/soong/.intermediates/hardware/interfaces/tv/tuner/1.0/android.hardware.tv.tuner@1.0-inheritance-hierarchy/gen/IDvrCallback_inheritance_hierarchy.json'
+[14291/193323] HIDL inheritance hierarchy: android.hardware.tv.tuner@1.0::IDvr => 'out/soong/.intermediates/hardware/interfaces/tv/tuner/1.0/android.hardware.tv.tuner@1.0-inheritance-hierarchy/gen/IDvr_inheritance_hierarchy.json'
+[14292/193323] HIDL inheritance hierarchy: android.hardware.tv.tuner@1.0::IDemux => 'out/soong/.intermediates/hardware/interfaces/tv/tuner/1.0/android.hardware.tv.tuner@1.0-inheritance-hierarchy/gen/IDemux_inheritance_hierarchy.json'
+[14293/193323] //hardware/interfaces/tv/tuner/aidl:android.hardware.tv.tuner-V3-ndk clang++ android/hardware/tv/tuner/AudioPreselectionRenderingIndicationType.cpp
+[14294/193323] HIDL inheritance hierarchy: android.hardware.tv.tuner@1.0::IFilter => 'out/soong/.intermediates/hardware/interfaces/tv/tuner/1.0/android.hardware.tv.tuner@1.0-inheritance-hierarchy/gen/IFilter_inheritance_hierarchy.json'
+[14295/193323] HIDL inheritance hierarchy: android.hardware.tv.tuner@1.0::IDescrambler => 'out/soong/.intermediates/hardware/interfaces/tv/tuner/1.0/android.hardware.tv.tuner@1.0-inheritance-hierarchy/gen/IDescrambler_inheritance_hierarchy.json'
+[14296/193323] //hardware/interfaces/tv/tuner/aidl:android.hardware.tv.tuner-V3-ndk clang++ android/hardware/tv/tuner/AudioStreamType.cpp
+[14297/193323] //hardware/interfaces/tv/tuner/aidl:android.hardware.tv.tuner-V3-ndk clang++ android/hardware/tv/tuner/Constant.cpp
+[14298/193323] //hardware/interfaces/tv/tuner/aidl:android.hardware.tv.tuner-V3-ndk clang++ android/hardware/tv/tuner/Constant64Bit.cpp
+[14299/193323] //hardware/interfaces/tv/tuner/aidl:android.hardware.tv.tuner-V3-ndk clang++ android/hardware/tv/tuner/DataFormat.cpp
+[14300/193323] //hardware/interfaces/tv/tuner/aidl:android.hardware.tv.tuner-V3-ndk clang++ android/hardware/tv/tuner/AudioExtraMetaData.cpp
+[14301/193323] //hardware/interfaces/tv/tuner/aidl:android.hardware.tv.tuner-V3-ndk clang++ android/hardware/tv/tuner/AudioPreselectionLabel.cpp
+[14302/193323] //hardware/interfaces/tv/tuner/aidl:android.hardware.tv.tuner-V3-ndk clang++ android/hardware/tv/tuner/AudioPresentation.cpp
+[14303/193323] //hardware/interfaces/tv/tuner/aidl:android.hardware.tv.tuner-V3-ndk clang++ android/hardware/tv/tuner/DemuxAlpFilterType.cpp
+[14304/193323] //hardware/interfaces/tv/tuner/aidl:android.hardware.tv.tuner-V3-ndk clang++ android/hardware/tv/tuner/DemuxAlpLengthType.cpp
+[14305/193323] //hardware/interfaces/tv/tuner/aidl:android.hardware.tv.tuner-V3-ndk clang++ android/hardware/tv/tuner/AudioPreselection.cpp
+[14306/193323] //hardware/interfaces/tv/tuner/aidl:android.hardware.tv.tuner-V3-ndk clang++ android/hardware/tv/tuner/DemuxAlpFilterSettings.cpp
+[14307/193323] //hardware/interfaces/tv/tuner/aidl:android.hardware.tv.tuner-V3-ndk clang++ android/hardware/tv/tuner/AvStreamType.cpp
+[14308/193323] //hardware/interfaces/tv/tuner/aidl:android.hardware.tv.tuner-V3-ndk clang++ android/hardware/tv/tuner/DemuxAlpFilterSettingsFilterSettings.cpp
+[14309/193323] //hardware/interfaces/tv/tuner/aidl:android.hardware.tv.tuner-V3-ndk clang++ android/hardware/tv/tuner/DemuxCapabilities.cpp
+[14310/193323] //hardware/interfaces/tv/tuner/aidl:android.hardware.tv.tuner-V3-ndk clang++ android/hardware/tv/tuner/DemuxFilterMainType.cpp
+[14311/193323] //hardware/interfaces/tv/tuner/aidl:android.hardware.tv.tuner-V3-ndk clang++ android/hardware/tv/tuner/DemuxFilterAvSettings.cpp
+[14312/193323] //hardware/interfaces/tv/tuner/aidl:android.hardware.tv.tuner-V3-ndk clang++ android/hardware/tv/tuner/DemuxFilterDownloadEvent.cpp
+[14313/193323] //hardware/interfaces/tv/tuner/aidl:android.hardware.tv.tuner-V3-ndk clang++ android/hardware/tv/tuner/DemuxFilterDownloadSettings.cpp
+[14314/193323] //hardware/interfaces/tv/tuner/aidl:android.hardware.tv.tuner-V3-ndk clang++ android/hardware/tv/tuner/DemuxFilterIpPayloadEvent.cpp
+[14315/193323] //hardware/interfaces/tv/tuner/aidl:android.hardware.tv.tuner-V3-ndk clang++ android/hardware/tv/tuner/DemuxFilterMonitorEventType.cpp
+[14316/193323] //hardware/interfaces/tv/tuner/aidl:android.hardware.tv.tuner-V3-ndk clang++ android/hardware/tv/tuner/DemuxFilterEvent.cpp
+[14317/193323] //hardware/interfaces/tv/tuner/aidl:android.hardware.tv.tuner-V3-ndk clang++ android/hardware/tv/tuner/DemuxFilterMmtpRecordEvent.cpp
+[14318/193323] //hardware/interfaces/tv/tuner/aidl:android.hardware.tv.tuner-V3-ndk clang++ android/hardware/tv/tuner/DemuxFilterMediaEvent.cpp
+[14319/193323] //hardware/interfaces/tv/tuner/aidl:android.hardware.tv.tuner-V3-ndk clang++ android/hardware/tv/tuner/DemuxFilterMonitorEvent.cpp
+[14320/193323] //hardware/interfaces/tv/tuner/aidl:android.hardware.tv.tuner-V3-ndk clang++ android/hardware/tv/tuner/DemuxFilterMediaEventExtraMetaData.cpp
+[14321/193323] //hardware/interfaces/tv/tuner/aidl:android.hardware.tv.tuner-V3-ndk clang++ android/hardware/tv/tuner/DemuxFilterPesDataSettings.cpp
+[14322/193323] //hardware/interfaces/tv/tuner/aidl:android.hardware.tv.tuner-V3-ndk clang++ android/hardware/tv/tuner/DemuxFilterPesEvent.cpp
+[14323/193323] //hardware/interfaces/tv/tuner/aidl:android.hardware.tv.tuner-V3-ndk clang++ android/hardware/tv/tuner/DemuxFilterRecordSettings.cpp
+[14324/193323] //hardware/interfaces/tv/tuner/aidl:android.hardware.tv.tuner-V3-ndk clang++ android/hardware/tv/tuner/DemuxFilterScIndexMask.cpp
+[14325/193323] //hardware/interfaces/tv/tuner/aidl:android.hardware.tv.tuner-V3-ndk clang++ android/hardware/tv/tuner/DemuxFilterSectionBits.cpp
+[14326/193323] //hardware/interfaces/tv/tuner/aidl:android.hardware.tv.tuner-V3-ndk clang++ android/hardware/tv/tuner/DemuxFilterStatus.cpp
+[14327/193323] //hardware/interfaces/tv/tuner/aidl:android.hardware.tv.tuner-V3-ndk clang++ android/hardware/tv/tuner/DemuxFilterSectionSettings.cpp
+[14328/193323] //hardware/interfaces/tv/tuner/aidl:android.hardware.tv.tuner-V3-ndk clang++ android/hardware/tv/tuner/DemuxFilterSectionEvent.cpp
+[14329/193323] //hardware/interfaces/tv/tuner/aidl:android.hardware.tv.tuner-V3-ndk clang++ android/hardware/tv/tuner/DemuxFilterSectionSettingsCondition.cpp
+[14330/193323] //hardware/interfaces/tv/tuner/aidl:android.hardware.tv.tuner-V3-ndk clang++ android/hardware/tv/tuner/DemuxFilterSectionSettingsConditionTableInfo.cpp
+[14331/193323] //hardware/interfaces/tv/tuner/aidl:android.hardware.tv.tuner-V3-ndk clang++ android/hardware/tv/tuner/DemuxFilterTemiEvent.cpp
+[14332/193323] //hardware/interfaces/tv/tuner/aidl:android.hardware.tv.tuner-V3-ndk clang++ android/hardware/tv/tuner/DemuxFilterTsRecordEvent.cpp
+[14333/193323] //hardware/interfaces/tv/tuner/aidl:android.hardware.tv.tuner-V3-ndk clang++ android/hardware/tv/tuner/DemuxFilterSettings.cpp
+[14334/193323] //hardware/interfaces/tv/tuner/aidl:android.hardware.tv.tuner-V3-ndk clang++ android/hardware/tv/tuner/DemuxFilterSubType.cpp
+[14335/193323] //hardware/interfaces/tv/tuner/aidl:android.hardware.tv.tuner-V3-ndk clang++ android/hardware/tv/tuner/DemuxFilterType.cpp
+[14336/193323] //hardware/interfaces/tv/tuner/aidl:android.hardware.tv.tuner-V3-ndk clang++ android/hardware/tv/tuner/DemuxIpFilterType.cpp
+[14337/193323] //hardware/interfaces/tv/tuner/aidl:android.hardware.tv.tuner-V3-ndk clang++ android/hardware/tv/tuner/DemuxInfo.cpp
