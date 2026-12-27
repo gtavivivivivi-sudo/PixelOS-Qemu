@@ -1,0 +1,217 @@
+[1879/10904] //external/error_prone:error_prone_core protoc [linux_glibc common]
+[1880/10904] //packages/modules/Connectivity/framework:framework-connectivity-javastream-protos protoc [common]
+[1881/10904] //packages/modules/Connectivity/framework:framework-connectivity-javastream-protos protoc [common apex31]
+[1882/10904] //external/dagger2:dagger2-android-annotation-stubs javac [linux_glibc common]
+warning: [options] location of system modules is not set in conjunction with -source 21
+  not setting the location of system modules may lead to class files that cannot run on JDK 21
+    --release 21 is recommended instead of -source 21 -target 21 because it sets the location of system modules automatically
+1 warning
+[1883/10904] out/host/linux-x86/bin/zip2zip -i out/soong/.intermediates/external/dagger2/dagger2-android-annotation-stubs/linux_glibc_common/javac/dagger2-android-annotation-stubs.jar -o out/soong/.intermediates/external/dagger2/dagger2-android-annotation-stubs/linux_glibc_common/local-javac-header/dagger2-android-annotation-stubs.jar -x 'META-INF/services/**/*'
+[1884/10904] //packages/apps/Settings/src/com/android/settings/fuelgauge/protos:fuelgauge-protos-lite raw repackaging.txt [common]
+[1885/10904] //packages/apps/Settings:device-state-schema ResourceProcessorBusyBox [common]
+[1886/10904] //frameworks/base/libs/WindowManager/Shell/protolog:gen-wmshell.protolog.pb raw genrule.sbox.textproto [common]
+[1887/10904] //prebuilts/tools/common/m2:guava-listenablefuture-prebuilt-jar combine prebuilt implementation jars [common]
+[1888/10904] //packages/apps/Settings/src/com/android/settings/fuelgauge/protos:fuelgauge-protos-lite protoc [common]
+[1889/10904] //frameworks/base/proto:framework-protos protoc [common]
+[1890/10904] //frameworks/libs/systemui/iconloaderlib:iconloader raw overlay.list [common]
+[1891/10904] //frameworks/libs/systemui/iconloaderlib:iconloader raw repackaging.txt [common]
+[1892/10904] //frameworks/libs/systemui/iconloaderlib:iconloader raw strict_deps.rsp [common]
+[1893/10904] //frameworks/libs/systemui/iconloaderlib:iconloader raw strict_deps.exemptions.rsp [common]
+[1894/10904] //frameworks/libs/systemui/iconloaderlib:iconloader fix manifest [common]
+[1895/10904] //frameworks/libs/systemui/iconloaderlib:iconloader_base raw overlay.list [common]
+[1896/10904] //frameworks/base/proto/tracing:frameworks-base-tracing-winscope-lite-java-protos protoc 1 [linux_glibc common]
+[1897/10904] //frameworks/libs/systemui/iconloaderlib:iconloader_base raw repackaging.txt [common]
+[1898/10904] //frameworks/libs/systemui/iconloaderlib:iconloader_base raw strict_deps.rsp [common]
+[1899/10904] //frameworks/libs/systemui/iconloaderlib:iconloader_base raw strict_deps.exemptions.rsp [common]
+[1900/10904] //frameworks/libs/systemui/iconloaderlib:iconloader_base raw classpath.rsp [common]
+[1901/10904] //frameworks/libs/systemui/iconloaderlib:iconloader_base raw strict_deps.rsp [common]
+[1902/10904] //frameworks/libs/systemui/iconloaderlib:iconloader_base raw strict_deps.exemptions.rsp [common]
+[1903/10904] //prebuilts/tools/common/m2:jetbrains-annotations combine local prebuilt implementation jars [linux_glibc common]
+[1904/10904] //frameworks/base/packages/SystemUI/utils/kairos:kairos raw repackaging.txt [common]
+[1905/10904] //frameworks/base/packages/SystemUI/utils/kairos:kairos raw classpath.rsp [common]
+[1906/10904] //frameworks/base/packages/SystemUI/utils/kairos:kairos raw strict_deps.rsp [common]
+[1907/10904] //frameworks/base/packages/SystemUI/utils/kairos:kairos raw strict_deps.exemptions.rsp [common]
+[1908/10904] //external/keyattestation:keyattestation raw classpath.rsp [common]
+[1909/10904] //packages/apps/Settings/aconfig:keyboard_flags_lib raw repackaging.txt [common]
+[1910/10904] //frameworks/libs/systemui/iconloaderlib:iconloader_base fix manifest [common]
+[1911/10904] //external/kotlinc:kotlin-annotations combine prebuilt implementation jars [linux_glibc common]
+[1912/10904] PATH=prebuilts/jdk/jdk25/linux-x86/bin:$PATH out/host/linux-x86/bin/extract-r8-rules --rules-output out/soong/.intermediates/prebuilts/tools/common/m2/guava-listenablefuture-prebuilt-jar/android_common/proguard_flags --include-origin-comments out/soong/.intermediates/prebuilts/tools/common/m2/guava-listenablefuture-prebuilt-jar/android_common/combined/guava-listenablefuture-prebuilt-jar.jar
+[1913/10904] //prebuilts/tools/common/m2:kotlin-build-tools-api combine local prebuilt implementation jars [linux_glibc common]
+[1914/10904] //prebuilts/tools/common/m2:kotlin-build-tools-impl combine local prebuilt implementation jars [linux_glibc common]
+[1915/10904] //prebuilts/tools/common/m2:kotlin-compiler-runner combine local prebuilt implementation jars [linux_glibc common]
+[1916/10904] //external/kotlin-compose-compiler:kotlin-compose-compiler-hosted combine local prebuilt implementation jars [linux_glibc common]
+[1917/10904] //prebuilts/tools/common/m2:kotlin-daemon-client combine local prebuilt implementation jars [linux_glibc common]
+[1918/10904] //build/soong/cmd/kotlinc_incremental:kotlin-incremental-common raw classpath.rsp [linux_glibc common]
+[1919/10904] //build/soong/cmd/kotlinc_incremental:kotlin-ksp-client-lib raw classpath.rsp [linux_glibc common]
+[1920/10904] //external/kotlinc:kotlin-parcelize-compiler-plugin-lib combine local prebuilt implementation jars [linux_glibc common]
+[1921/10904] //external/kotlinc:kotlin-parcelize-runtime combine local prebuilt implementation jars [common]
+[1922/10904] //external/kotlinc:kotlin-parcelize-runtime combine prebuilt implementation jars [common]
+[1923/10904] PATH=prebuilts/jdk/jdk25/linux-x86/bin:$PATH out/host/linux-x86/bin/extract-r8-rules --rules-output out/soong/.intermediates/external/kotlinc/kotlin-annotations/linux_glibc_common/proguard_flags --include-origin-comments out/soong/.intermediates/external/kotlinc/kotlin-annotations/linux_glibc_common/combined/kotlin-annotations.jar
+[1924/10904] //external/kotlinc:kotlin-serialize-compiler-plugin-lib combine local prebuilt implementation jars [linux_glibc common]
+[1925/10904] //external/kotlinc:kotlin-stdlib combine prebuilt implementation jars [linux_glibc common]
+[1926/10904] PATH=prebuilts/jdk/jdk25/linux-x86/bin:$PATH out/host/linux-x86/bin/extract-r8-rules --rules-output out/soong/.intermediates/external/kotlinc/kotlin-annotations/android_common/proguard_flags --include-origin-comments out/soong/.intermediates/external/kotlinc/kotlin-annotations/android_common/combined/kotlin-annotations.jar
+[1927/10904] //external/kotlinc:kotlin-stdlib-jdk7 combine prebuilt implementation jars [linux_glibc common]
+[1928/10904] PATH=prebuilts/jdk/jdk25/linux-x86/bin:$PATH out/host/linux-x86/bin/extract-r8-rules --rules-output out/soong/.intermediates/external/kotlinc/kotlin-parcelize-runtime/android_common/proguard_flags --include-origin-comments out/soong/.intermediates/external/kotlinc/kotlin-parcelize-runtime/android_common/combined/kotlin-parcelize-runtime.jar
+[1929/10904] //external/kotlinc:kotlin-stdlib-jdk8 combine prebuilt implementation jars [common]
+[1930/10904] //external/jakarta.inject:jakarta.inject javac [linux_glibc common]
+warning: [options] location of system modules is not set in conjunction with -source 21
+  not setting the location of system modules may lead to class files that cannot run on JDK 21
+    --release 21 is recommended instead of -source 21 -target 21 because it sets the location of system modules automatically
+1 warning
+[1931/10904] out/host/linux-x86/bin/zip2zip -i out/soong/.intermediates/external/jakarta.inject/jakarta.inject/linux_glibc_common/javac/jakarta.inject.jar -o out/soong/.intermediates/external/jakarta.inject/jakarta.inject/linux_glibc_common/local-javac-header/jakarta.inject.jar -x 'META-INF/services/**/*'
+----GREP----
+28143:frameworks/base/packages/SystemUI/src/com/android/systemui/temporarydisplay/TemporaryViewDisplayController.kt:89:43: warning: 'static field TYPE_SYSTEM_ERROR: Int' is deprecated. Deprecated in Java.
+28144-        type = WindowManager.LayoutParams.TYPE_SYSTEM_ERROR
+28145-                                          ^^^^^^^^^^^^^^^^^
+28146-frameworks/base/packages/SystemUI/src/com/android/systemui/temporarydisplay/TemporaryViewDisplayController.kt:217:45: warning: 'val isScreenOn: Boolean' is deprecated. Deprecated in Java.
+----TAIL----
+frameworks/base/packages/SystemUI/src/com/android/systemui/window/ui/BlurChoreographer.kt:194:21: warning: 'fun legacyInstantForGroup(groupName: String, trackName: String, i: Int): Unit' is deprecated. Use instantForGroup with compile-time constant track names instead.
+        TrackTracer.legacyInstantForGroup(traceTag, "preparedBlurRadius", newBlurRadius)
+                    ^^^^^^^^^^^^^^^^^^^^^
+frameworks/base/packages/SystemUI/src/com/android/systemui/window/ui/viewmodel/WindowRootViewModel.kt:93:32: warning: 'val blurRadiusRequestedByShade: StateFlow<Float>' is deprecated. Will be removed once DepthControllerCleanup flag is launched.
+                blurInteractor.blurRadiusRequestedByShade.logIfPossible("ShadeBlur"),
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+frameworks/base/packages/SystemUI/src/com/android/systemui/window/ui/viewmodel/WindowRootViewModel.kt:97:51: warning: 'val blurScaleRequestedByShade: StateFlow<Float>' is deprecated. Will be removed once DepthControllerCleanup flag is launched.
+    private val _blurScale = merge(blurInteractor.blurScaleRequestedByShade, glanceableHubBlurScale)
+                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^
+frameworks/base/packages/SystemUI/src/com/android/systemui/window/ui/viewmodel/WindowRootViewModel.kt:135:44: warning: 'val isKeyguardShowing: StateFlow<Boolean>' is deprecated. Use KeyguardTransitionInteractor + KeyguardState.
+                        keyguardInteractor.isKeyguardShowing,
+                                           ^^^^^^^^^^^^^^^^^
+frameworks/base/packages/SystemUI/src/com/android/systemui/window/ui/viewmodel/WindowRootViewModel.kt:136:40: warning: 'val isTrackingShadeMotion: StateFlow<Boolean>' is deprecated. Will be removed once DepthControllerCleanup flag is launched.
+                        blurInteractor.isTrackingShadeMotion,
+                                       ^^^^^^^^^^^^^^^^^^^^^
+frameworks/base/packages/SystemUI/src/com/android/systemui/window/ui/viewmodel/WindowRootViewModel.kt:167:24: warning: 'fun onBlurApplied(appliedBlurRadius: Int): Unit' is deprecated. Will be removed once DepthControllerCleanup flag is launched.
+        blurInteractor.onBlurApplied(blurRadius)
+                       ^^^^^^^^^^^^^
+[7826/7894] //frameworks/base/packages/SystemUI:SystemUI-core turbine [common]
+[7827/7894] //frameworks/base/packages/SystemUI/pods/apps/apppicker/quickaffordances:com.android.systemui.apps.apppicker.quickaffordances_main ksp annotation processing [common]
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by ksp.com.intellij.util.containers.Unsafe (file:/aosp/out/host/linux-x86/framework/kotlin-ksp-client.jar)
+WARNING: Please consider reporting this to the maintainers of class ksp.com.intellij.util.containers.Unsafe
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[7828/7894] //frameworks/base/packages/SystemUI/pods/auth/biometrics/fingerprint/udfps:com.android.systemui.auth.biometrics.fingerprint.udfps_main ksp annotation processing [common]
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by ksp.com.intellij.util.containers.Unsafe (file:/aosp/out/host/linux-x86/framework/kotlin-ksp-client.jar)
+WARNING: Please consider reporting this to the maintainers of class ksp.com.intellij.util.containers.Unsafe
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[7829/7894] //frameworks/base/packages/SystemUI/pods/auth/biometrics/prompt/ui:com.android.systemui.auth.biometrics.prompt.ui_main ksp annotation processing [common]
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by ksp.com.intellij.util.containers.Unsafe (file:/aosp/out/host/linux-x86/framework/kotlin-ksp-client.jar)
+WARNING: Please consider reporting this to the maintainers of class ksp.com.intellij.util.containers.Unsafe
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[7830/7894] //frameworks/base/packages/SystemUI:SystemUI-core jarjar [common]
+[7831/7894] //frameworks/base/packages/SystemUI/pods/auth/biometrics/fingerprint/udfps:com.android.systemui.auth.biometrics.fingerprint.udfps_main kotlinc [common]
+warning: argument -Xannotation-default-target is passed multiple times. Only the last value will be used: param-property
+frameworks/base/packages/SystemUI/pods/auth/biometrics/fingerprint/udfps/src/main/interactor/DeviceEntryUdfpsInteractorImpl.kt:55:57: warning: this declaration needs opt-in. Its usage should be marked with '@kotlinx.coroutines.ExperimentalCoroutinesApi' or '@OptIn(kotlinx.coroutines.ExperimentalCoroutinesApi::class)'
+    override val isListeningForUdfps = isUdfpsSupported.flatMapLatest { isUdfps ->
+                                                        ^^^^^^^^^^^^^
+frameworks/base/packages/SystemUI/pods/auth/biometrics/fingerprint/udfps/src/main/interactor/DeviceEntryUdfpsInteractorImpl.kt:67:74: warning: this declaration needs opt-in. Its usage should be marked with '@kotlinx.coroutines.ExperimentalCoroutinesApi' or '@OptIn(kotlinx.coroutines.ExperimentalCoroutinesApi::class)'
+    override val udfpsLocation: Flow<SensorLocation?> = isUdfpsSupported.flatMapLatest {
+                                                                         ^^^^^^^^^^^^^
+[7832/7894] //frameworks/base/packages/SystemUI/pods/auth/biometrics/fingerprint/udfps:com.android.systemui.auth.biometrics.fingerprint.udfps_main jarjar [common]
+[7833/7894] //frameworks/base/packages/SystemUI/pods/auth/biometrics/prompt/ui:com.android.systemui.auth.biometrics.prompt.ui_main kotlinc [common]
+warning: argument -Xannotation-default-target is passed multiple times. Only the last value will be used: param-property
+frameworks/base/packages/SystemUI/pods/auth/biometrics/prompt/ui/src/main/com/android/systemui/biometrics/prompt/ui/PhoneAuthControllerUiManager.kt:42:34: warning: 'class Config : Any' is deprecated. Legacy config class.
+        config: AuthControllerUi.Config,
+                                 ^^^^^^
+frameworks/base/packages/SystemUI/pods/auth/biometrics/prompt/ui/src/main/com/android/systemui/biometrics/prompt/ui/PhoneAuthControllerUiManager.kt:53:34: warning: 'class Config : Any' is deprecated. Legacy config class.
+        config: AuthControllerUi.Config,
+                                 ^^^^^^
+[7834/7894] //frameworks/base/packages/SystemUI/pods/auth/biometrics/prompt/ui:com.android.systemui.auth.biometrics.prompt.ui_main jarjar [common]
+[7835/7894] //frameworks/base/packages/SystemUI/pods/auth/biometrics/fingerprint/udfps:com.android.systemui.auth.biometrics.fingerprint.udfps_main turbine [common]
+[7836/7894] //frameworks/base/packages/SystemUI/pods/auth/biometrics/prompt/ui:com.android.systemui.auth.biometrics.prompt.ui_main turbine [common]
+[7837/7894] //frameworks/base/packages/SystemUI/pods/auth/biometrics/fingerprint/udfps:com.android.systemui.auth.biometrics.fingerprint.udfps_main javac [common]
+[7838/7894] //frameworks/base/packages/SystemUI/pods/apps/apppicker/quickaffordances:com.android.systemui.apps.apppicker.quickaffordances_main kotlinc [common]
+warning: argument -Xannotation-default-target is passed multiple times. Only the last value will be used: param-property
+[7839/7894] //frameworks/base/packages/SystemUI/pods/auth/biometrics/fingerprint/udfps:com.android.systemui.auth.biometrics.fingerprint.udfps_main jarjar [common]
+[7840/7894] //frameworks/base/packages/SystemUI/pods/apps/apppicker/quickaffordances:com.android.systemui.apps.apppicker.quickaffordances_main jarjar [common]
+[7841/7894] //frameworks/base/packages/SystemUI/pods/auth/biometrics/prompt/ui:com.android.systemui.auth.biometrics.prompt.ui_main javac [common]
+[7842/7894] //frameworks/base/packages/SystemUI/pods/auth/biometrics/prompt/ui:com.android.systemui.auth.biometrics.prompt.ui_main jarjar [common]
+[7843/7894] //frameworks/base/packages/SystemUI/pods/apps/apppicker/quickaffordances:com.android.systemui.apps.apppicker.quickaffordances_main turbine [common]
+[7844/7894] //frameworks/base/packages/SystemUI/pods/apps/apppicker/quickaffordances:com.android.systemui.apps.apppicker.quickaffordances_main javac [common]
+[7845/7894] //frameworks/base/packages/SystemUI/pods/apps/apppicker/quickaffordances:com.android.systemui.apps.apppicker.quickaffordances_main jarjar [common]
+[7846/7894] //frameworks/base/packages/SystemUI/pods/auth/biometrics/fingerprint/udfps:com.android.systemui.auth.biometrics.fingerprint.udfps_dagger ksp annotation processing [common]
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by ksp.com.intellij.util.containers.Unsafe (file:/aosp/out/host/linux-x86/framework/kotlin-ksp-client.jar)
+WARNING: Please consider reporting this to the maintainers of class ksp.com.intellij.util.containers.Unsafe
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[7847/7894] //frameworks/base/packages/SystemUI/pods/auth/biometrics/prompt/ui:com.android.systemui.auth.biometrics.prompt.ui_dagger ksp annotation processing [common]
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by ksp.com.intellij.util.containers.Unsafe (file:/aosp/out/host/linux-x86/framework/kotlin-ksp-client.jar)
+WARNING: Please consider reporting this to the maintainers of class ksp.com.intellij.util.containers.Unsafe
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[7848/7894] //frameworks/base/packages/SystemUI/pods/apps/apppicker/quickaffordances:com.android.systemui.apps.apppicker.quickaffordances_dagger ksp annotation processing [common]
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by ksp.com.intellij.util.containers.Unsafe (file:/aosp/out/host/linux-x86/framework/kotlin-ksp-client.jar)
+WARNING: Please consider reporting this to the maintainers of class ksp.com.intellij.util.containers.Unsafe
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[7849/7894] //frameworks/base/packages/SystemUI:SystemUI-core javac [common]
+[7850/7894] //frameworks/base/packages/SystemUI/pods/auth/biometrics/fingerprint/udfps:com.android.systemui.auth.biometrics.fingerprint.udfps_dagger kotlinc [common]
+warning: argument -Xannotation-default-target is passed multiple times. Only the last value will be used: param-property
+[7851/7894] //frameworks/base/packages/SystemUI/pods/auth/biometrics/fingerprint/udfps:com.android.systemui.auth.biometrics.fingerprint.udfps_dagger javac [common]
+[7852/7894] //frameworks/base/packages/SystemUI/pods/auth/biometrics/fingerprint/udfps:com.android.systemui.auth.biometrics.fingerprint.udfps_dagger jarjar [common]
+[7853/7894] //frameworks/base/packages/SystemUI/pods/auth/biometrics/prompt/ui:com.android.systemui.auth.biometrics.prompt.ui_dagger kotlinc [common]
+warning: argument -Xannotation-default-target is passed multiple times. Only the last value will be used: param-property
+[7854/7894] //frameworks/base/packages/SystemUI/pods/auth/biometrics/fingerprint/udfps:com.android.systemui.auth.biometrics.fingerprint.udfps_dagger jarjar [common]
+[7855/7894] //frameworks/base/packages/SystemUI/pods/auth/biometrics/prompt/ui:com.android.systemui.auth.biometrics.prompt.ui_dagger javac [common]
+[7856/7894] //frameworks/base/packages/SystemUI/pods/auth/biometrics/prompt/ui:com.android.systemui.auth.biometrics.prompt.ui_dagger jarjar [common]
+[7857/7894] //frameworks/base/packages/SystemUI/pods/auth/biometrics/prompt/ui:com.android.systemui.auth.biometrics.prompt.ui_dagger jarjar [common]
+[7858/7894] //frameworks/base/packages/SystemUI/pods/auth/biometrics/fingerprint/udfps:com.android.systemui.auth.biometrics.fingerprint.udfps_dagger turbine [common]
+[7859/7894] //frameworks/base/packages/SystemUI/pods/auth/biometrics/prompt/ui:com.android.systemui.auth.biometrics.prompt.ui_dagger turbine [common]
+[7860/7894] //frameworks/base/packages/SystemUI/pods/bundle/legacy:com.android.systemui.bundle.legacy_dagger turbine apt [common]
+[7861/7894] //frameworks/base/packages/SystemUI:SystemUI-core jarjar [common]
+[7862/7894] //frameworks/base/packages/SystemUI/pods/apps/apppicker/quickaffordances:com.android.systemui.apps.apppicker.quickaffordances_dagger kotlinc [common]
+warning: argument -Xannotation-default-target is passed multiple times. Only the last value will be used: param-property
+[7863/7894] //frameworks/base/packages/SystemUI/pods/apps/apppicker/quickaffordances:com.android.systemui.apps.apppicker.quickaffordances_dagger javac [common]
+[7864/7894] //frameworks/base/packages/SystemUI/pods/bundle/legacy:com.android.systemui.bundle.legacy_dagger turbine [common]
+[7865/7894] //frameworks/base/packages/SystemUI/pods/apps/apppicker/quickaffordances:com.android.systemui.apps.apppicker.quickaffordances_dagger jarjar [common]
+[7866/7894] //frameworks/base/packages/SystemUI/pods/apps/apppicker/quickaffordances:com.android.systemui.apps.apppicker.quickaffordances_dagger jarjar [common]
+[7867/7894] //frameworks/base/packages/SystemUI/pods/apps/apppicker/quickaffordances:com.android.systemui.apps.apppicker.quickaffordances_dagger turbine [common]
+[7868/7894] //frameworks/base/packages/SystemUI/pods/bundle/legacy:com.android.systemui.bundle.legacy_dagger javac [common]
+[7869/7894] //frameworks/base/packages/SystemUI/pods/bundle/legacy:com.android.systemui.bundle.legacy_dagger jarjar [common]
+[7870/7894] //frameworks/base/packages/SystemUI/pods/bundle/phone:com.android.systemui.bundle.phone_dagger turbine apt [common]
+[7871/7894] //frameworks/base/packages/SystemUI/pods/bundle/phone:com.android.systemui.bundle.phone_dagger turbine [common]
+[7872/7894] //frameworks/base/packages/SystemUI/pods/bundle/phone:com.android.systemui.bundle.phone_dagger javac [common]
+[7873/7894] //frameworks/base/packages/SystemUI/pods/bundle/phone:com.android.systemui.bundle.phone_dagger jarjar [common]
+[7874/7894] //frameworks/base/packages/SystemUI:SystemUI-application ksp annotation processing [common]
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by ksp.com.intellij.util.containers.Unsafe (file:/aosp/out/host/linux-x86/framework/kotlin-ksp-client.jar)
+WARNING: Please consider reporting this to the maintainers of class ksp.com.intellij.util.containers.Unsafe
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by org.sqlite.SQLiteJDBCLoader in an unnamed module (file:/aosp/out/soong/.intermediates/prebuilts/sdk/current/androidx/androidx.room_room-compiler-plugin/linux_glibc_common/combined/androidx.room_room-compiler-plugin.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+[7875/7894] //frameworks/base/packages/SystemUI:SystemUI-application kotlinc [common]
+[7876/7894] //frameworks/base/packages/SystemUI:SystemUI-application jarjar [common]
+[7877/7894] //frameworks/base/packages/SystemUI:SystemUI-application javac [common]
+[7878/7894] //frameworks/base/packages/SystemUI:SystemUI-application jarjar [common]
+[7879/7894] //frameworks/base/packages/SystemUI:SystemUI for resources [common]
+[7880/7894] Copy: out/target/common/obj/APPS/SystemUI_intermediates/classes.jar
+[7881/7894] //frameworks/base/packages/SystemUI:SystemUI r8 [common]
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::arrayBaseOffset has been called by com.android.tools.r8.com.google.protobuf.UnsafeUtil$MemoryAccessor (file:/aosp/out/host/linux-x86/framework/r8.jar)
+WARNING: Please consider reporting this to the maintainers of class com.android.tools.r8.com.google.protobuf.UnsafeUtil$MemoryAccessor
+WARNING: sun.misc.Unsafe::arrayBaseOffset will be removed in a future release
+Warning in ./out/soong/.intermediates/frameworks/base/packages/SystemUI/SystemUI/android_common/withres/SystemUI.jar:android/app/admin/flags/Flags.class:
+Type android.app.admin.flags.Flags is defined by both the program: ./out/soong/.intermediates/frameworks/base/packages/SystemUI/SystemUI/android_common/withres/SystemUI.jar:android/app/admin/flags/Flags.class and the library: out/soong/.intermediates/frameworks/base/framework/android_common/turbine-combined/framework.jar:android/app/admin/flags/Flags.class
+Warning in ./out/soong/.intermediates/frameworks/base/packages/SystemUI/SystemUI/android_common/withres/SystemUI.jar:android/gui/BorderSettings.class:
+Type android.gui.BorderSettings is defined by both the program: ./out/soong/.intermediates/frameworks/base/packages/SystemUI/SystemUI/android_common/withres/SystemUI.jar:android/gui/BorderSettings.class and the library: out/soong/.intermediates/frameworks/base/framework/android_common/repackaged-jarjar/turbine/framework.jar:android/gui/BorderSettings.class
+Warning in ./out/soong/.intermediates/frameworks/base/packages/SystemUI/SystemUI/android_common/withres/SystemUI.jar:android/gui/BoxShadowSettings$BoxShadowParams.class:
+Type android.gui.BoxShadowSettings$BoxShadowParams is defined by both the program: ./out/soong/.intermediates/frameworks/base/packages/SystemUI/SystemUI/android_common/withres/SystemUI.jar:android/gui/BoxShadowSettings$BoxShadowParams.class and the library: out/soong/.intermediates/frameworks/base/framework/android_common/repackaged-jarjar/turbine/framework.jar:android/gui/BoxShadowSettings$BoxShadowParams.class
+Warning in ./out/soong/.intermediates/frameworks/base/packages/SystemUI/SystemUI/android_common/withres/SystemUI.jar:android/gui/BoxShadowSettings.class:
+Type android.gui.BoxShadowSettings is defined by both the program: ./out/soong/.intermediates/frameworks/base/packages/SystemUI/SystemUI/android_common/withres/SystemUI.jar:android/gui/BoxShadowSettings.class and the library: out/soong/.intermediates/frameworks/base/framework/android_common/repackaged-jarjar/turbine/framework.jar:android/gui/BoxShadowSettings.class
+[7882/7894] verify depfile
+[7883/7894] //frameworks/base/packages/SystemUI:SystemUI align [common]
+[7884/7894] //frameworks/base/packages/SystemUI:SystemUI for dex resources [common]
+[7885/7894] //frameworks/base/packages/SystemUI:SystemUI align [common]
+[7886/7894] //frameworks/base/packages/SystemUI:SystemUI convert to binary [common]
+[7887/7894] out/host/linux-x86/bin/merge_zips -s out/soong/.intermediates/frameworks/base/packages/SystemUI/SystemUI/android_common/SystemUI-unsigned.apk out/soong/.intermediates/frameworks/base/packages/SystemUI/SystemUI/android_common/dex-withres-aligned/SystemUI.jar out/soong/.intermediates/frameworks/base/packages/SystemUI/SystemUI/android_common/package-res.apk.binary.out.apk
+[7888/7894] //frameworks/base/packages/SystemUI:SystemUI signapk [common]
+[7889/7894] Install: out/target/product/vsoc_x86_64_only/system_ext/priv-app/SystemUI/SystemUI.apk
+[7890/7894] Copy: out/target/product/vsoc_x86_64_only/obj/APPS/SystemUI_intermediates/package.apk
+[7891/7894] //frameworks/base/packages/SystemUI:SystemUI dexpreopt [common]
+[7892/7894] Install: out/target/product/vsoc_x86_64_only/system_other/system_ext/priv-app/SystemUI/oat/x86_64/SystemUI.vdex
+[7893/7894] Install: out/target/product/vsoc_x86_64_only/system_other/system_ext/priv-app/SystemUI/oat/x86_64/SystemUI.odex
+[7894/7894] Install: out/target/product/vsoc_x86_64_only/symbols/dexopt/system_other/system_ext/priv-app/SystemUI/oat/x86_64/SystemUI.symbols.odex
