@@ -1,0 +1,252 @@
+21:44:22 Build sandboxing disabled due to nsjail error.
+device/darker/cf/AndroidProducts.mk was modified, regenerating...
+vendor/custom/config/common.mk:5: warning: "TARGET_SCREEN_WIDTH is undefined, assuming 1080p"
+device/google/cuttlefish/vsoc_x86_64_only/BoardConfig.mk was modified, regenerating...
+vendor/custom/config/common.mk:5: warning: "TARGET_SCREEN_WIDTH is undefined, assuming 1080p"
+Trying dependencies-only mode on a non-existing device tree?
+21:44:27 Build sandboxing disabled due to nsjail error.
+out/soong/release-config.preconfig/args-custom_cf.txt was modified, regenerating...
+vendor/custom/config/common.mk:5: warning: "TARGET_SCREEN_WIDTH is undefined, assuming 1080p"
+device/google/cuttlefish/vsoc_x86_64_only/BoardConfig.mk was modified, regenerating...
+vendor/custom/config/common.mk:5: warning: "TARGET_SCREEN_WIDTH is undefined, assuming 1080p"
+
+============================================
+PLATFORM_VERSION_CODENAME=REL
+PLATFORM_VERSION=17
+CUSTOM_VERSION=cf-17.2
+PRODUCT_SOURCE_ROOT_DIRS=-kernel/platform -prebuilts/misc/protobuf_vendorcompat
+TARGET_PRODUCT=custom_cf
+TARGET_BUILD_VARIANT=userdebug
+TARGET_ARCH=x86_64
+TARGET_ARCH_VARIANT=silvermont
+HOST_OS=linux
+HOST_OS_EXTRA=Linux-7.0.0-1020-azure-x86_64-Ubuntu-24.04.5-LTS
+HOST_CROSS_OS=windows
+BUILD_ID=CP4A.261205.010
+OUT_DIR=out
+WITH_GMS=true
+PRODUCT_SOONG_NAMESPACES=device/google/cuttlefish/shared/telephony/satellite device/google/cuttlefish/apex/com.google.cf.rild device/google/cuttlefish/shared/sensors/multihal device/generic/goldfish device/google/cuttlefish/guest/services/wifi/regdb vendor/google_devices/common/proprietary/confirmatioui_hal hardware/google/camera/devices/EmulatedCamera vendor/google/camera/common/g3_shared vendor/google/camera/google_3a/libs_v4/g3ABase vendor/google/camera/google_3a/libs_v4/gABC/native_coverage vendor/google/camera/google_3a/libs_v4/gAF vendor/google/camera/google_3a/libs_v4/gafd vendor/google
+SOONG_ONLY=false
+SOONG_SISO_RACING=true
+SOONG_INCREMENTAL_ANALYSIS=true
+============================================
+21:44:30 ************************************************************
+21:44:30 You are building on a machine with 15.6GB of RAM
+21:44:30 
+21:44:30 The minimum required amount of free memory is around 16GB,
+21:44:30 and even with that, some configurations may not work.
+21:44:30 
+21:44:30 If you run into segfaults or other errors, try reducing your
+21:44:30 -j value.
+21:44:30 ************************************************************
+Starting CIPD proxy server...
+21:44:30 Build sandboxing disabled due to nsjail error.
+out/soong/release-config.preconfig/args-custom_cf.txt was modified, regenerating...
+21:44:30 cipd: [P28467 21:44:30.932 cmd_proxy.go:154 W] Failed to initialize authenticated client: interactive login is required
+21:44:30 cipd: [P28467 21:44:30.932 cmd_proxy.go:155 W] Starting proxy in anonymous mode. Package fetches requiring authentication will fail.
+vendor/custom/config/common.mk:5: warning: "TARGET_SCREEN_WIDTH is undefined, assuming 1080p"
+Running product configuration...
+device/darker/cf/custom_cf.mk was modified, regenerating...
+vendor/custom/config/common.mk:5: warning: "TARGET_SCREEN_WIDTH is undefined, assuming 1080p"
+============================================
+PLATFORM_VERSION_CODENAME=REL
+PLATFORM_VERSION=17
+CUSTOM_VERSION=cf-17.2
+PRODUCT_SOURCE_ROOT_DIRS=-kernel/platform -prebuilts/misc/protobuf_vendorcompat
+TARGET_PRODUCT=custom_cf
+TARGET_BUILD_VARIANT=userdebug
+TARGET_ARCH=x86_64
+TARGET_ARCH_VARIANT=silvermont
+HOST_OS=linux
+HOST_OS_EXTRA=Linux-7.0.0-1020-azure-x86_64-Ubuntu-24.04.5-LTS
+----GREP----
+956:[  0% 2/5093] //external/rust/android-crates-io/crates/thiserror:libthiserror raw libthiserror.rlib.soong_deps
+957-[  0% 3/5093] write out/soong/.intermediates/external/pogreb/pogreb/linux_glibc_x86_64/pogreb.a.importcfg.without_stdlib
+958-[  0% 4/5093] write out/soong/.intermediates/external/pogreb/pogreb-fs/linux_glibc_x86_64/go_package_metadata.json
+959-[  0% 5/5093] //external/rust/android-crates-io/crates/serde:libserde raw libserde.rlib.soong_deps
+--
+1712:[ 14% 758/5090] //external/rust/android-crates-io/crates/thiserror:copy_thiserror_build_out raw genrule.sbox.textproto
+1713-[ 14% 759/5090] compile out/soong/.intermediates/build/soong/cmd/merge_zips/merge_zips/linux_glibc_x86_64/merge_zips.a
+1714-[ 14% 760/5090] write out/soong/.intermediates/build/soong/cmd/strip/soong_strip/linux_glibc_x86_64/go_package_metadata.json
+1715-[ 14% 761/5090] //prebuilts/build-tools:prebuilt_py3-launcher-autorun prebuilt[linux_glibc]
+--
+1749:[ 15% 795/5088] //external/rust/android-crates-io/crates/thiserror:copy_thiserror_build_out generate private.rs
+1750-[ 15% 796/5088] //external/rust/android-crates-io/crates/serde_core:libserde_core cp out[linux_glibc]
+1751-[ 15% 797/5088] //prebuilts/build-tools:py3-stdlib-prebuilt python library archive[linux_glibc]
+1752-[ 15% 798/5088] //external/rust/android-crates-io/crates/serde:libserde raw libserde.rlib.soong_deps[linux_glibc]
+--
+1759:[ 15% 805/5088] //external/rust/android-crates-io/crates/thiserror:libthiserror raw libthiserror.rlib.soong_deps[linux_glibc]
+1760-[ 15% 806/5088] //external/abseil-cpp:absl_base_core_headers static link absl_base_core_headers.a[linux_glibc]
+1761-[ 15% 807/5088] //external/rust/android-crates-io/crates/equivalent:libequivalent raw libequivalent.rlib.soong_deps[linux_glibc]
+1762-[ 15% 808/5088] //external/rust/android-crates-io/crates/serde_core:libserde_core cp out
+--
+1764:[ 15% 810/5088] //external/rust/android-crates-io/crates/thiserror:libthiserror cp out[linux_glibc]
+1765-[ 15% 811/5088] //external/rust/android-crates-io/crates/serde:libserde cp out[linux_glibc]
+1766-[ 15% 812/5088] link out/soong/.intermediates/build/soong/cmd/strip/soong_strip/linux_glibc_x86_64/soong_strip
+1767-[ 15% 813/5088] //external/rust/android-crates-io/crates/zerofrom:libzerofrom raw libzerofrom.rlib.soong_deps
+--
+2216:[ 25% 1262/5018] //external/rust/android-crates-io/crates/thiserror:libthiserror rustc src/lib.rs[linux_glibc]
+2217-[ 25% 1263/5018] //external/rust/android-crates-io/crates/zerovec-derive:libzerovec_derive rustc src/lib.rs[linux_glibc]
+2218-[ 25% 1264/5018] //external/rust/android-crates-io/crates/protobuf-support:libprotobuf_support rustc src/lib.rs[linux_glibc]
+2219-[ 25% 1265/5018] //external/protobuf:libprotoc clang++ src/google/protobuf/json/internal/writer.cc[linux_glibc]
+--
+2733:[ 35% 1779/5016] //external/rust/android-crates-io/crates/thiserror:libthiserror cp out
+2734-[ 35% 1780/5016] //external/rust/cxx:libcxxbridge05 clang++ src/cxx.cc[linux_glibc]
+2735-[ 35% 1781/5016] //external/rust/android-crates-io/crates/icu_casemap:libicu_casemap raw libicu_casemap.rlib.soong_deps
+2736-[ 35% 1782/5016] //system/libbase:libbase clang++ parsenetaddress.cpp
+--
+2784:[ 36% 1830/5014] //external/rust/android-crates-io/crates/thiserror:libthiserror rustc src/lib.rs
+2785-[ 36% 1831/5014] //bionic/linker:ld-android strip ld-android.so
+2786-[ 36% 1832/5014] //prebuilts/rust-toolchain/linux-x86:libcore.rust_sysroot rustc 1.96.0/lib/rustlib/src/rust/library/core/src/lib.rs[apex10000]
+2787-[ 36% 1833/5014] //bionic/tools:generate-version-script embedded python archive[linux_glibc]
+----TAIL----
+FAILED: out/target/product/vsoc_x86_64_only/symbols/apex/com.android.uprobestats/lib64/libbase.so
+prebuilts/build-tools/path/linux-x86/rm -f out/target/product/vsoc_x86_64_only/symbols/apex/com.android.uprobestats/lib64/libbase.so && prebuilts/build-tools/path/linux-x86/cp  out/soong/.intermediates/system/libbase/libbase/android_x86_64_silvermont_shared_apex36/unstripped/libbase.so out/target/product/vsoc_x86_64_only/symbols/apex/com.android.uprobestats/lib64/libbase.so
+stderr:
+cp: out/target/product/vsoc_x86_64_only/symbols/apex/com.android.uprobestats/lib64/libbase.so: No such file or directory
+[ 94% 4708/4987] host cross Prebuilt: host_cross_libcutils_64 (out/host/windows-x86/obj64/SHARED_LIBRARIES/libcutils_intermediates/libcutils.dll)
+[ 94% 4709/4987] host cross Prebuilt: host_cross_libcutils (out/host/windows-x86/obj/SHARED_LIBRARIES/libcutils_intermediates/libcutils.dll)
+[ 94% 4710/4987] //frameworks/native/libs/binder:libbinder generate toc libbinder.so[linux_glibc x86]
+[ 94% 4711/4987] cp out/target/product/vsoc_x86_64_only/symbols/apex/com.android.configinfrastructure/lib64/libbase.so
+FAILED: out/target/product/vsoc_x86_64_only/symbols/apex/com.android.configinfrastructure/lib64/libbase.so
+prebuilts/build-tools/path/linux-x86/rm -f out/target/product/vsoc_x86_64_only/symbols/apex/com.android.configinfrastructure/lib64/libbase.so && prebuilts/build-tools/path/linux-x86/cp  out/soong/.intermediates/system/libbase/libbase/android_x86_64_silvermont_shared_apex34/unstripped/libbase.so out/target/product/vsoc_x86_64_only/symbols/apex/com.android.configinfrastructure/lib64/libbase.so
+stderr:
+cp: out/target/product/vsoc_x86_64_only/symbols/apex/com.android.configinfrastructure/lib64/libbase.so: No such file or directory
+[ 94% 4712/4987] cp out/target/product/vsoc_x86_64_only/symbols/apex/com.android.tethering/lib64/libutils.so
+FAILED: out/target/product/vsoc_x86_64_only/symbols/apex/com.android.tethering/lib64/libutils.so
+prebuilts/build-tools/path/linux-x86/rm -f out/target/product/vsoc_x86_64_only/symbols/apex/com.android.tethering/lib64/libutils.so && prebuilts/build-tools/path/linux-x86/cp  out/soong/.intermediates/system/core/libutils/libutils/android_x86_64_silvermont_shared_apex31/unstripped/libutils.so out/target/product/vsoc_x86_64_only/symbols/apex/com.android.tethering/lib64/libutils.so
+stderr:
+cp: out/target/product/vsoc_x86_64_only/symbols/apex/com.android.tethering/lib64/libutils.so: No such file or directory
+[ 94% 4713/4987] //frameworks/native/libs/binder:libbinder generate toc libbinder.so[linux_glibc]
+[ 94% 4714/4987] Install: out/target/product/vsoc_x86_64_only/system/etc/libnfc-nci.conf
+[ 94% 4715/4987] host cross Prebuilt: host_cross_libbase_64 (out/host/windows-x86/obj64/SHARED_LIBRARIES/libbase_intermediates/libbase.dll)
+[ 94% 4716/4987] cp out/target/product/vsoc_x86_64_only/symbols/apex/com.android.npumanager/lib64/libbase.so
+FAILED: out/target/product/vsoc_x86_64_only/symbols/apex/com.android.npumanager/lib64/libbase.so
+prebuilts/build-tools/path/linux-x86/rm -f out/target/product/vsoc_x86_64_only/symbols/apex/com.android.npumanager/lib64/libbase.so && prebuilts/build-tools/path/linux-x86/cp  out/soong/.intermediates/system/libbase/libbase/android_x86_64_silvermont_shared_apex36/unstripped/libbase.so out/target/product/vsoc_x86_64_only/symbols/apex/com.android.npumanager/lib64/libbase.so
+stderr:
+cp: out/target/product/vsoc_x86_64_only/symbols/apex/com.android.npumanager/lib64/libbase.so: No such file or directory
+[ 94% 4717/4987] //system/core/libcutils:libcutils copy libcutils.so[apex34]
+[ 94% 4718/4987] cp out/host/windows-x86/symbols/lib64/libcutils.dll
+[ 94% 4719/4987] Install: out/host/linux-x86/lib/libutils.so
+[ 94% 4720/4987] host Prebuilt: libutils (out/host/linux-x86/obj/SHARED_LIBRARIES/libutils_intermediates/libutils.so)
+[ 94% 4721/4987] cp out/host/linux-x86/symbols/lib/libbase.so
+[ 94% 4722/4987] //system/core/libutils:libutils static link libutils.a
+[ 94% 4723/4987] //system/logging/liblog:liblog static link liblog.a[windows]
+[ 94% 4724/4987] out/host/linux-x86/bin/symbols_map -elf out/host/windows-x86/symbols/lib64/libutils.dll -write_if_changed out/host/windows-x86/obj/PACKAGING/elf_symbol_mapping_intermediates/lib64/libutils.dll.textproto
+[ 94% 4725/4987] Install: out/target/product/vsoc_x86_64_only/apex/com.android.configinfrastructure/lib64/libcutils.so
+[ 94% 4726/4986] out/host/linux-x86/bin/symbols_map -elf out/host/windows-x86/symbols/lib64/libcutils.dll -write_if_changed out/host/windows-x86/obj/PACKAGING/elf_symbol_mapping_intermediates/lib64/libcutils.dll.textproto
+[ 94% 4727/4986] Install: out/target/product/vsoc_x86_64_only/apex/com.android.nfcservices/lib64/libutils.so
+[ 94% 4728/4985] out/host/linux-x86/bin/symbols_map -elf out/host/linux-x86/symbols/lib/libbase.so -write_if_changed out/host/linux-x86/obj/PACKAGING/elf_symbol_mapping_intermediates/lib/libbase.so.textproto
+[ 94% 4729/4985] Copy: out/host/linux-x86/obj/SHARED_LIBRARIES/libutils_intermediates/libutils.so.toc
+[ 94% 4730/4984] out/host/linux-x86/bin/symbols_map -elf out/host/linux-x86/symbols/lib64/libutils.so -write_if_changed out/host/linux-x86/obj/PACKAGING/elf_symbol_mapping_intermediates/lib64/libutils.so.textproto
+[ 94% 4731/4984] out/host/linux-x86/bin/symbols_map -elf out/host/linux-x86/symbols/lib64/libbase.so -write_if_changed out/host/linux-x86/obj/PACKAGING/elf_symbol_mapping_intermediates/lib64/libbase.so.textproto
+[ 94% 4732/4983] Install: out/host/linux-x86/lib/libbinder.so
+[ 94% 4733/4983] host cross Prebuilt: host_cross_liblog (out/host/windows-x86/obj/STATIC_LIBRARIES/liblog_intermediates/liblog.a)
+[ 95% 4734/4982] //system/core/libutils:libutils generate toc libutils.dll[windows]
+[ 95% 4735/4982] out/host/linux-x86/bin/symbols_map -elf out/host/windows-x86/symbols/lib64/libbase.dll -write_if_changed out/host/windows-x86/obj/PACKAGING/elf_symbol_mapping_intermediates/lib64/libbase.dll.textproto
+[ 95% 4736/4982] out/host/linux-x86/bin/symbols_map -elf out/host/linux-x86/symbols/lib64/libbinder.so -write_if_changed out/host/linux-x86/obj/PACKAGING/elf_symbol_mapping_intermediates/lib64/libbinder.so.textproto
+[ 95% 4737/4981] target Prebuilt: libutils (out/target/product/vsoc_x86_64_only/obj/STATIC_LIBRARIES/libutils_intermediates/libutils.a)
+[ 95% 4738/4980] out/host/linux-x86/bin/symbols_map -elf out/host/linux-x86/symbols/lib/libbinder.so -write_if_changed out/host/linux-x86/obj/PACKAGING/elf_symbol_mapping_intermediates/lib/libbinder.so.textproto
+[ 95% 4739/4980] out/host/linux-x86/bin/symbols_map -elf out/host/linux-x86/symbols/lib64/libcutils.so -write_if_changed out/host/linux-x86/obj/PACKAGING/elf_symbol_mapping_intermediates/lib64/libcutils.so.textproto
+[ 95% 4740/4979] out/host/linux-x86/bin/symbols_map -elf out/host/windows-x86/symbols/lib/libcutils.dll -write_if_changed out/host/windows-x86/obj/PACKAGING/elf_symbol_mapping_intermediates/lib/libcutils.dll.textproto
+[ 95% 4741/4978] out/host/linux-x86/bin/symbols_map -elf out/host/linux-x86/symbols/lib/libcutils.so -write_if_changed out/host/linux-x86/obj/PACKAGING/elf_symbol_mapping_intermediates/lib/libcutils.so.textproto
+[ 95% 4742/4978] out/host/linux-x86/bin/symbols_map -elf out/host/linux-x86/symbols/lib/liblog.so -write_if_changed out/host/linux-x86/obj/PACKAGING/elf_symbol_mapping_intermediates/lib/liblog.so.textproto
+[ 95% 4743/4976] target Prebuilt: liblog (out/target/product/vsoc_x86_64_only/obj/STATIC_LIBRARIES/liblog_intermediates/liblog.a)
+[ 95% 4744/4975] Copy: out/host/windows-x86/obj/SHARED_LIBRARIES/libutils_intermediates/libutils.dll.toc
+[ 95% 4745/4975] out/host/linux-x86/bin/symbols_map -elf out/host/windows-x86/symbols/lib/libbase.dll -write_if_changed out/host/windows-x86/obj/PACKAGING/elf_symbol_mapping_intermediates/lib/libbase.dll.textproto
+[ 95% 4746/4975] out/host/linux-x86/bin/symbols_map -elf out/host/linux-x86/symbols/lib64/liblog.so -write_if_changed out/host/linux-x86/obj/PACKAGING/elf_symbol_mapping_intermediates/lib64/liblog.so.textproto
+[ 95% 4747/4974] out/host/linux-x86/bin/symbols_map -elf out/host/windows-x86/symbols/lib/liblog.dll -write_if_changed out/host/windows-x86/obj/PACKAGING/elf_symbol_mapping_intermediates/lib/liblog.dll.textproto
+[ 95% 4748/4973] Install: out/target/product/vsoc_x86_64_only/apex/com.android.adbd/lib64/libcutils.so
+[ 95% 4749/4972] Install: out/target/product/vsoc_x86_64_only/apex/com.android.uprobestats/lib64/libbase.so
+[ 95% 4750/4972] Install: out/target/product/vsoc_x86_64_only/apex/com.android.uwb/lib64/libbase.so
+[ 95% 4751/4972] host Prebuilt: libbase_32 (out/host/linux-x86/obj32/STATIC_LIBRARIES/libbase_intermediates/libbase.a)
+[ 95% 4752/4972] verify not a symlink: prebuilts/build-tools/linux-x86/bin/py3-launcher-autorun64
+[ 95% 4753/4972] host Prebuilt: libbase (out/host/linux-x86/obj/STATIC_LIBRARIES/libbase_intermediates/libbase.a)
+[ 95% 4754/4972] Install: out/target/product/vsoc_x86_64_only/apex/com.android.art/lib64/libbase.so
+[ 95% 4755/4972] Install: out/target/product/vsoc_x86_64_only/apex/com.android.art.testing/lib64/libbase.so
+[ 95% 4756/4972] Install: out/target/product/vsoc_x86_64_only/apex/com.android.uwb/lib64/libcutils.so
+[ 95% 4757/4972] Install: out/target/product/vsoc_x86_64_only/apex/com.android.adbd/lib64/libbase.so
+[ 95% 4758/4972] Copy: out/target/product/vsoc_x86_64_only/obj/SHARED_LIBRARIES/libc_intermediates/libc.so.toc
+[ 95% 4759/4972] host cross Prebuilt: host_cross_libutils (out/host/windows-x86/obj/STATIC_LIBRARIES/libutils_intermediates/libutils.a)
+[ 95% 4760/4972] Copy: out/host/linux-x86/obj32/SHARED_LIBRARIES/libutils_intermediates/libutils.so.toc
+[ 95% 4761/4972] Install: out/host/linux-x86/lib64/libbinder.so
+[ 95% 4762/4972] host cross Prebuilt: host_cross_libcutils (out/host/windows-x86/obj/STATIC_LIBRARIES/libcutils_intermediates/libcutils.a)
+[ 95% 4763/4972] host Prebuilt: libcutils_32 (out/host/linux-x86/obj32/STATIC_LIBRARIES/libcutils_intermediates/libcutils.a)
+[ 95% 4764/4972] Copy: out/host/linux-x86/obj32/SHARED_LIBRARIES/libbase_intermediates/libbase.so.toc
+[ 95% 4765/4972] Install: out/target/product/vsoc_x86_64_only/apex/com.android.media/lib64/libutils.so
+[ 95% 4766/4971] Install: out/target/product/vsoc_x86_64_only/apex/com.android.media.swcodec/lib64/libutils.so
+[ 95% 4767/4971] out/host/linux-x86/bin/symbols_map -elf out/host/windows-x86/symbols/lib/libutils.dll -write_if_changed out/host/windows-x86/obj/PACKAGING/elf_symbol_mapping_intermediates/lib/libutils.dll.textproto
+[ 95% 4768/4971] host Prebuilt: libbinder_32 (out/host/linux-x86/obj32/STATIC_LIBRARIES/libbinder_intermediates/libbinder.a)
+[ 95% 4769/4970] Install: out/target/product/vsoc_x86_64_only/apex/com.android.tethering/lib64/libutils.so
+[ 95% 4770/4970] Install: out/host/windows-x86/lib/libutils.dll
+[ 95% 4771/4970] out/host/linux-x86/bin/symbols_map -elf out/host/windows-x86/symbols/lib64/liblog.dll -write_if_changed out/host/windows-x86/obj/PACKAGING/elf_symbol_mapping_intermediates/lib64/liblog.dll.textproto
+[ 96% 4772/4969] Copy: out/host/windows-x86/obj64/SHARED_LIBRARIES/libcutils_intermediates/libcutils.dll.toc
+[ 96% 4773/4968] Install: out/target/product/vsoc_x86_64_only/apex/com.android.media/lib64/libcutils.so
+[ 96% 4774/4968] Install: out/target/product/vsoc_x86_64_only/apex/com.android.configinfrastructure/lib64/libbase.so
+[ 96% 4775/4968] Install: out/target/product/vsoc_x86_64_only/apex/com.android.wifi/lib64/libbase.so
+[ 96% 4776/4968] Copy: out/host/windows-x86/obj/SHARED_LIBRARIES/libcutils_intermediates/libcutils.dll.toc
+[ 96% 4777/4968] Install: out/target/product/vsoc_x86_64_only/apex/com.android.uprobestats/lib64/libcutils.so
+[ 96% 4778/4967] verify not a symlink: prebuilts/build-tools/linux-x86/bin/py3-launcher64
+[ 96% 4779/4967] Install: out/target/product/vsoc_x86_64_only/apex/com.android.media.swcodec/lib64/libcutils.so
+[ 96% 4780/4967] Install: out/host/windows-x86/lib64/libutils.dll
+[ 96% 4781/4967] Install: out/target/product/vsoc_x86_64_only/apex/com.android.art.debug/lib64/libbase.so
+[ 96% 4782/4967] Install: out/target/product/vsoc_x86_64_only/apex/com.android.wifi/lib64/libcutils.so
+[ 96% 4783/4967] Copy: out/host/linux-x86/obj32/SHARED_LIBRARIES/liblog_intermediates/liblog.so.toc
+[ 96% 4784/4967] Copy: out/host/windows-x86/obj/SHARED_LIBRARIES/liblog_intermediates/liblog.dll.toc
+[ 96% 4785/4967] host Prebuilt: libcutils (out/host/linux-x86/obj/STATIC_LIBRARIES/libcutils_intermediates/libcutils.a)
+[ 96% 4786/4966] host Prebuilt: liblog (out/host/linux-x86/obj/STATIC_LIBRARIES/liblog_intermediates/liblog.a)
+[ 96% 4787/4966] Install: out/target/product/vsoc_x86_64_only/apex/com.android.npumanager/lib64/libbase.so
+[ 96% 4788/4966] //system/librustutils/no_std:liblibc_alloc_rust clippy libc_alloc.rs[apex10000]
+[ 96% 4789/4966] Install: out/target/product/vsoc_x86_64_only/apex/com.android.npumanager/lib64/libcutils.so
+[ 96% 4790/4966] //build/make/tools/aconfig/convert_finalized_flags:convert_finalized_flags clippy src/main.rs[linux_glibc]
+[ 96% 4791/4966] //system/librustutils/no_std:libbionic_panic_abort clippy panic_abort.rs
+[ 96% 4792/4966] Install: out/target/product/vsoc_x86_64_only/apex/com.android.media/lib64/libbase.so
+[ 96% 4793/4966] Copy: out/host/linux-x86/obj/SHARED_LIBRARIES/liblog_intermediates/liblog.so.toc
+[ 96% 4794/4966] Install: out/target/product/vsoc_x86_64_only/apex/com.android.runtime/lib64/bionic/libc.so
+[ 96% 4795/4965] host Prebuilt: libutils_32 (out/host/linux-x86/obj32/STATIC_LIBRARIES/libutils_intermediates/libutils.a)
+[ 96% 4796/4965] Install: out/target/product/vsoc_x86_64_only/apex/com.android.wifi/lib64/libutils.so
+[ 96% 4797/4965] host cross Prebuilt: host_cross_libbase (out/host/windows-x86/obj/STATIC_LIBRARIES/libbase_intermediates/libbase.a)
+[ 96% 4798/4965] host cross Prebuilt: host_cross_liblog_64 (out/host/windows-x86/obj64/STATIC_LIBRARIES/liblog_intermediates/liblog.a)
+[ 96% 4799/4965] Copy: out/host/linux-x86/obj/SHARED_LIBRARIES/libbinder_intermediates/libbinder.so.toc
+[ 96% 4800/4965] out/host/linux-x86/bin/symbols_map -elf out/host/linux-x86/symbols/lib/libutils.so -write_if_changed out/host/linux-x86/obj/PACKAGING/elf_symbol_mapping_intermediates/lib/libutils.so.textproto
+[ 96% 4801/4965] Copy: out/host/linux-x86/obj32/SHARED_LIBRARIES/libbinder_intermediates/libbinder.so.toc
+[ 96% 4802/4962] Copy: out/host/linux-x86/obj32/SHARED_LIBRARIES/libcutils_intermediates/libcutils.so.toc
+[ 96% 4803/4962] Install: out/target/product/vsoc_x86_64_only/apex/com.android.tethering/lib64/libcutils.so
+[ 96% 4804/4961] host Prebuilt: liblog_32 (out/host/linux-x86/obj32/STATIC_LIBRARIES/liblog_intermediates/liblog.a)
+[ 96% 4805/4961] //build/make/tools/aconfig/convert_finalized_flags:libconvert_finalized_flags clippy src/lib.rs[linux_glibc]
+[ 96% 4806/4960] target Prebuilt: libbase (out/target/product/vsoc_x86_64_only/obj/STATIC_LIBRARIES/libbase_intermediates/libbase.a)
+[ 96% 4807/4960] Copy: out/host/linux-x86/obj/SHARED_LIBRARIES/libbase_intermediates/libbase.so.toc
+[ 96% 4808/4960] //system/apex/libs/libapexsupport:libapexsupport.ffi clippy src/lib.rs
+[ 96% 4809/4959] host cross Prebuilt: host_cross_libbase_64 (out/host/windows-x86/obj64/STATIC_LIBRARIES/libbase_intermediates/libbase.a)
+[ 96% 4810/4959] Install: out/target/product/vsoc_x86_64_only/apex/com.android.media.swcodec/lib64/libbase.so
+[ 97% 4811/4959] host cross Prebuilt: host_cross_libcutils_64 (out/host/windows-x86/obj64/STATIC_LIBRARIES/libcutils_intermediates/libcutils.a)
+[ 97% 4812/4959] Copy: out/host/windows-x86/obj64/SHARED_LIBRARIES/libutils_intermediates/libutils.dll.toc
+[ 97% 4813/4958] host Prebuilt: libutils (out/host/linux-x86/obj/STATIC_LIBRARIES/libutils_intermediates/libutils.a)
+[ 97% 4814/4957] //system/librustutils/no_std:libbionic_panic_abort clippy panic_abort.rs[apex10000]
+[ 97% 4815/4957] Install: out/target/product/vsoc_x86_64_only/apex/com.android.nfcservices/lib64/libcutils.so
+[ 97% 4816/4957] target Prebuilt: libcutils (out/target/product/vsoc_x86_64_only/obj/STATIC_LIBRARIES/libcutils_intermediates/libcutils.a)
+[ 97% 4817/4957] //system/librustutils/no_std:liblibc_alloc_rust clippy libc_alloc.rs
+[ 97% 4818/4957] target Prebuilt: libc (out/target/product/vsoc_x86_64_only/obj/STATIC_LIBRARIES/libc_intermediates/libc.a)
+[ 97% 4819/4957] Copy: out/host/windows-x86/obj/SHARED_LIBRARIES/libbase_intermediates/libbase.dll.toc
+[ 97% 4820/4956] //build/make/tools/aconfig/aconfig_protos:libaconfig_protos clippy src/lib.rs[linux_glibc]
+[ 97% 4821/4955] Copy: out/host/linux-x86/obj/SHARED_LIBRARIES/libcutils_intermediates/libcutils.so.toc
+[ 97% 4822/4955] Copy: out/host/windows-x86/obj64/SHARED_LIBRARIES/libbase_intermediates/libbase.dll.toc
+[ 97% 4823/4954] host cross Prebuilt: host_cross_libutils_64 (out/host/windows-x86/obj64/STATIC_LIBRARIES/libutils_intermediates/libutils.a)
+[ 97% 4824/4953] Install: out/target/product/vsoc_x86_64_only/system/lib64/libbinder.so
+[ 97% 4825/4952] Copy: out/host/windows-x86/obj64/SHARED_LIBRARIES/liblog_intermediates/liblog.dll.toc
+[ 97% 4826/4952] host Prebuilt: libbinder (out/host/linux-x86/obj/STATIC_LIBRARIES/libbinder_intermediates/libbinder.a)
+[ 97% 4827/4951] Install: out/target/product/vsoc_x86_64_only/apex/com.android.nfcservices/lib64/libbase.so
+[ 97% 4828/4950] Install: out/target/product/vsoc_x86_64_only/apex/com.android.tethering/lib64/libbase.so
+[ 97% 4829/4950] //bionic/libc:libicu4x_bionic clippy bionic/icu4x.rs[apex10000]
+[ 97% 4830/4950] //bionic/libc:libicu4x_bionic clippy bionic/icu4x.rs
+[ 97% 4831/4950] //build/make/tools/aconfig/aconfig:aconfig clippy src/main.rs[linux_glibc]
+[ 97% 4832/4950] //build/make/tools/aconfig/aconfig_storage_file:libaconfig_storage_file clippy src/lib.rs[linux_glibc]
+FAILED: ninja: 
+16m30.20s Build Failure: 4831 done, 34 failed, 118 remaining - 4.88/s
+ cannot make progress due to previous 34 errors: exit=1
+
+warning: ninja: see ./out/siso_output for full command line and output
+ or ./out/siso.INFO
+use ./out/siso_failed_commands.sh to re-run failed commands
+
+00:13:29 ninja failed with: exit status 1
