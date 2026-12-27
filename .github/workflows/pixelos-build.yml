@@ -59,10 +59,13 @@ jobs:
         timeout 5h repo sync -c -j8 --no-tags --no-clone-bundle --optimized-fetch --fail-fast 2>&1 | tee /tmp/sync.log 2>&1 | tee /tmp/sync.log
     - name: Drop git metadata
       run: |
+        (cd /aosp && repo manifest -o /tmp/manifest.xml)
         rm -rf /aosp/.repo
         find /aosp -name .git -prune -exec rm -rf {} +
         df -h /aosp
         echo "::notice title=after_drop::$(df -h /aosp | tail -1)"
+        mkdir -p /aosp/.repo/repo && cp /tmp/manifest.xml /aosp/.repo/saved.xml
+        printf '%s\n' 'print(open(".repo/saved.xml").read())' > /aosp/.repo/repo/repo
     - name: Prepare tree
       shell: bash
       run: |
@@ -152,8 +155,12 @@ jobs:
       if: ${{ !cancelled() && steps.build.outputs.done != 'true' }}
       run: |
         cd /aosp 2>/dev/null && [ -d out ] || exit 0
-        sudo swapoff /aosp/swap 2>/dev/null; sudo rm -f /aosp/swap
-        tar -I "zstd -T0 -3" -cf out.tar.zst out && rm -rf out && ls -lh out.tar.zst
+        sudo swapoff /aosp/swap 2>/dev/null || true
+        sudo rm -f /aosp/swap
+        df -h /aosp
+        tar -I "zstd -T0 -3" -cf out.tar.zst out
+        rm -rf out
+        ls -lh out.tar.zst
     - uses: actions/upload-artifact@v4
       if: ${{ !cancelled() && steps.build.outputs.done != 'true' }}
       with:
@@ -221,10 +228,13 @@ jobs:
         timeout 5h repo sync -c -j8 --no-tags --no-clone-bundle --optimized-fetch --fail-fast 2>&1 | tee /tmp/sync.log 2>&1 | tee /tmp/sync.log
     - name: Drop git metadata
       run: |
+        (cd /aosp && repo manifest -o /tmp/manifest.xml)
         rm -rf /aosp/.repo
         find /aosp -name .git -prune -exec rm -rf {} +
         df -h /aosp
         echo "::notice title=after_drop::$(df -h /aosp | tail -1)"
+        mkdir -p /aosp/.repo/repo && cp /tmp/manifest.xml /aosp/.repo/saved.xml
+        printf '%s\n' 'print(open(".repo/saved.xml").read())' > /aosp/.repo/repo/repo
     - name: Prepare tree
       shell: bash
       run: |
@@ -314,8 +324,12 @@ jobs:
       if: ${{ !cancelled() && steps.build.outputs.done != 'true' }}
       run: |
         cd /aosp 2>/dev/null && [ -d out ] || exit 0
-        sudo swapoff /aosp/swap 2>/dev/null; sudo rm -f /aosp/swap
-        tar -I "zstd -T0 -3" -cf out.tar.zst out && rm -rf out && ls -lh out.tar.zst
+        sudo swapoff /aosp/swap 2>/dev/null || true
+        sudo rm -f /aosp/swap
+        df -h /aosp
+        tar -I "zstd -T0 -3" -cf out.tar.zst out
+        rm -rf out
+        ls -lh out.tar.zst
     - uses: actions/upload-artifact@v4
       if: ${{ !cancelled() && steps.build.outputs.done != 'true' }}
       with:
@@ -385,10 +399,13 @@ jobs:
         timeout 5h repo sync -c -j8 --no-tags --no-clone-bundle --optimized-fetch --fail-fast 2>&1 | tee /tmp/sync.log 2>&1 | tee /tmp/sync.log
     - name: Drop git metadata
       run: |
+        (cd /aosp && repo manifest -o /tmp/manifest.xml)
         rm -rf /aosp/.repo
         find /aosp -name .git -prune -exec rm -rf {} +
         df -h /aosp
         echo "::notice title=after_drop::$(df -h /aosp | tail -1)"
+        mkdir -p /aosp/.repo/repo && cp /tmp/manifest.xml /aosp/.repo/saved.xml
+        printf '%s\n' 'print(open(".repo/saved.xml").read())' > /aosp/.repo/repo/repo
     - name: Prepare tree
       shell: bash
       run: |
@@ -478,8 +495,12 @@ jobs:
       if: ${{ !cancelled() && steps.build.outputs.done != 'true' }}
       run: |
         cd /aosp 2>/dev/null && [ -d out ] || exit 0
-        sudo swapoff /aosp/swap 2>/dev/null; sudo rm -f /aosp/swap
-        tar -I "zstd -T0 -3" -cf out.tar.zst out && rm -rf out && ls -lh out.tar.zst
+        sudo swapoff /aosp/swap 2>/dev/null || true
+        sudo rm -f /aosp/swap
+        df -h /aosp
+        tar -I "zstd -T0 -3" -cf out.tar.zst out
+        rm -rf out
+        ls -lh out.tar.zst
     - uses: actions/upload-artifact@v4
       if: ${{ !cancelled() && steps.build.outputs.done != 'true' }}
       with:
@@ -549,10 +570,13 @@ jobs:
         timeout 5h repo sync -c -j8 --no-tags --no-clone-bundle --optimized-fetch --fail-fast 2>&1 | tee /tmp/sync.log 2>&1 | tee /tmp/sync.log
     - name: Drop git metadata
       run: |
+        (cd /aosp && repo manifest -o /tmp/manifest.xml)
         rm -rf /aosp/.repo
         find /aosp -name .git -prune -exec rm -rf {} +
         df -h /aosp
         echo "::notice title=after_drop::$(df -h /aosp | tail -1)"
+        mkdir -p /aosp/.repo/repo && cp /tmp/manifest.xml /aosp/.repo/saved.xml
+        printf '%s\n' 'print(open(".repo/saved.xml").read())' > /aosp/.repo/repo/repo
     - name: Prepare tree
       shell: bash
       run: |
@@ -642,8 +666,12 @@ jobs:
       if: ${{ !cancelled() && steps.build.outputs.done != 'true' }}
       run: |
         cd /aosp 2>/dev/null && [ -d out ] || exit 0
-        sudo swapoff /aosp/swap 2>/dev/null; sudo rm -f /aosp/swap
-        tar -I "zstd -T0 -3" -cf out.tar.zst out && rm -rf out && ls -lh out.tar.zst
+        sudo swapoff /aosp/swap 2>/dev/null || true
+        sudo rm -f /aosp/swap
+        df -h /aosp
+        tar -I "zstd -T0 -3" -cf out.tar.zst out
+        rm -rf out
+        ls -lh out.tar.zst
     - uses: actions/upload-artifact@v4
       if: ${{ !cancelled() && steps.build.outputs.done != 'true' }}
       with:
