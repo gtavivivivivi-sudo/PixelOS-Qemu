@@ -1,0 +1,242 @@
+[23/4875] //external/abseil-cpp:absl_base_strerror_hdrs raw genrule.sbox.textproto
+[24/4875] //external/abseil-cpp:absl_base_throw_delegate_hdrs raw genrule.sbox.textproto
+[25/4875] //external/abseil-cpp:absl_base_tracing_internal_hdrs raw genrule.sbox.textproto
+[26/4875] //external/abseil-cpp:absl_cleanup_cleanup_internal_hdrs raw genrule.sbox.textproto
+[27/4875] //external/abseil-cpp:absl_container_btree_hdrs raw genrule.sbox.textproto
+[28/4875] //external/abseil-cpp:absl_cleanup_hdrs raw genrule.sbox.textproto
+[29/4875] //external/abseil-cpp:absl_base_config static link absl_base_config.a [linux_glibc]
+[30/4875] //external/abseil-cpp:absl_container_common_hdrs raw genrule.sbox.textproto
+[31/4875] //external/abseil-cpp:absl_base_spinlock_wait_hdrs raw genrule.sbox.textproto
+[32/4875] //external/abseil-cpp:absl_base_raw_logging_internal_hdrs raw genrule.sbox.textproto
+[33/4875] //external/abseil-cpp:absl_container_common_policy_traits_hdrs raw genrule.sbox.textproto
+[34/4875] //external/abseil-cpp:absl_container_compressed_tuple_hdrs raw genrule.sbox.textproto
+[35/4875] //external/abseil-cpp:absl_container_container_memory_hdrs raw genrule.sbox.textproto
+[36/4875] //external/abseil-cpp:absl_container_fixed_array_hdrs raw genrule.sbox.textproto
+[37/4875] //external/abseil-cpp:absl_container_flat_hash_map_hdrs raw genrule.sbox.textproto
+[38/4875] //external/abseil-cpp:absl_base_nullability static link absl_base_nullability.a [linux_glibc]
+[39/4875] //external/abseil-cpp:absl_base_core_headers static link absl_base_core_headers.a [linux_glibc]
+[40/4875] //external/abseil-cpp:absl_container_flat_hash_set_hdrs raw genrule.sbox.textproto
+[41/4875] //external/abseil-cpp:absl_container_hash_container_defaults_hdrs raw genrule.sbox.textproto
+[42/4875] //external/abseil-cpp:absl_container_hash_function_defaults_hdrs raw genrule.sbox.textproto
+[43/4875] //external/abseil-cpp:absl_base_no_destructor static link absl_base_no_destructor.a [linux_glibc]
+[44/4875] //external/abseil-cpp:absl_base_atomic_hook static link absl_base_atomic_hook.a [linux_glibc]
+[45/4875] //external/abseil-cpp:absl_base_hardening static link absl_base_hardening.a [linux_glibc]
+[46/4875] //external/abseil-cpp:absl_algorithm static link absl_algorithm.a [linux_glibc]
+[47/4875] //external/abseil-cpp:absl_container_hash_policy_traits_hdrs raw genrule.sbox.textproto
+[48/4875] //external/abseil-cpp:absl_container_hashtable_control_bytes_hdrs raw genrule.sbox.textproto
+[49/4875] //external/abseil-cpp:absl_base_dynamic_annotations static link absl_base_dynamic_annotations.a [linux_glibc]
+[50/4875] //external/abseil-cpp:absl_base_nullability_traits_internal static link absl_base_nullability_traits_internal.a [linux_glibc]
+[51/4875] //external/abseil-cpp:absl_container_hashtable_debug_hooks static link absl_container_hashtable_debug_hooks.a [linux_glibc]
+[52/4875] //external/abseil-cpp:absl_base_prefetch static link absl_base_prefetch.a [linux_glibc]
+[53/4875] //external/abseil-cpp:absl_container_hashtable_debug_hooks_hdrs raw genrule.sbox.textproto
+[54/4875] //external/abseil-cpp:absl_container_inlined_vector_hdrs raw genrule.sbox.textproto
+[55/4875] //external/abseil-cpp:absl_container_hashtablez_sampler_hdrs raw genrule.sbox.textproto
+[56/4875] //external/abseil-cpp:absl_base_errno_saver static link absl_base_errno_saver.a [linux_glibc]
+[57/4875] //external/abseil-cpp:absl_container_inlined_vector_internal_hdrs raw genrule.sbox.textproto
+[58/4875] //external/abseil-cpp:absl_container_layout_hdrs raw genrule.sbox.textproto
+[59/4875] //external/abseil-cpp:absl_container_raw_hash_map_hdrs raw genrule.sbox.textproto
+[60/4875] //external/abseil-cpp:absl_container_raw_hash_set_hdrs raw genrule.sbox.textproto
+[61/4875] //external/abseil-cpp:absl_container_raw_hash_set_resize_impl_hdrs raw genrule.sbox.textproto
+[62/4875] //external/abseil-cpp:absl_crc_crc_internal_hdrs raw genrule.sbox.textproto
+[63/4875] //external/abseil-cpp:absl_container_raw_hash_set_resize_impl static link absl_container_raw_hash_set_resize_impl.a [linux_glibc]
+[64/4875] //external/abseil-cpp:absl_crc_cpu_detect_hdrs raw genrule.sbox.textproto
+[65/4875] //external/abseil-cpp:absl_crc_crc32c_hdrs raw genrule.sbox.textproto
+[66/4875] //external/abseil-cpp:absl_crc_crc_cord_state_hdrs raw genrule.sbox.textproto
+[67/4875] //external/abseil-cpp:absl_crc_non_temporal_arm_intrinsics static link absl_crc_non_temporal_arm_intrinsics.a [linux_glibc]
+[68/4875] //external/abseil-cpp:absl_crc_non_temporal_memcpy_hdrs raw genrule.sbox.textproto
+[69/4875] //external/abseil-cpp:absl_crc_non_temporal_arm_intrinsics_hdrs raw genrule.sbox.textproto
+[70/4875] //external/abseil-cpp:absl_debugging_bounded_utf8_length_sequence_hdrs raw genrule.sbox.textproto
+[71/4875] //external/abseil-cpp:absl_debugging_debugging_internal_hdrs raw genrule.sbox.textproto
+[72/4875] //external/abseil-cpp:absl_debugging_decode_rust_punycode_hdrs raw genrule.sbox.textproto
+[73/4875] //external/abseil-cpp:absl_debugging_demangle_internal_hdrs raw genrule.sbox.textproto
+[74/4875] //external/abseil-cpp:absl_crc_non_temporal_memcpy static link absl_crc_non_temporal_memcpy.a [linux_glibc]
+[75/4875] //external/abseil-cpp:absl_debugging_demangle_rust_hdrs raw genrule.sbox.textproto
+[76/4875] //external/abseil-cpp:absl_debugging_examine_stack_hdrs raw genrule.sbox.textproto
+[77/4875] //external/abseil-cpp:absl_debugging_leak_check_hdrs raw genrule.sbox.textproto
+[78/4875] //external/abseil-cpp:absl_debugging_stacktrace_hdrs raw genrule.sbox.textproto
+[79/4875] //external/abseil-cpp:absl_debugging_symbolize_hdrs raw genrule.sbox.textproto
+[80/4875] //external/abseil-cpp:absl_debugging_utf8_for_code_point_hdrs raw genrule.sbox.textproto
+[81/4875] //external/abseil-cpp:absl_functional_any_invocable_hdrs raw genrule.sbox.textproto
+[82/4875] //external/abseil-cpp:absl_hash_city_hdrs raw genrule.sbox.textproto
+[83/4875] //external/abseil-cpp:absl_functional_function_ref_hdrs raw genrule.sbox.textproto
+----GREP----
+211:[211/4875] //external/rust/android-crates-io/crates/thiserror:copy_thiserror_build_out raw genrule.sbox.textproto
+212-[212/4875] write out/soong/.intermediates/build/soong/cmd/cp_if_changed/cp_if_changed/linux_glibc_x86_64/go_package_metadata.json
+213-[213/4875] write out/soong/.intermediates/build/blueprint/pool/blueprint-pool/linux_glibc_x86_64/go_package_metadata.json
+214-[214/4875] write out/soong/.intermediates/build/soong/cmd/cp_if_changed/cp_if_changed/linux_glibc_x86_64/cp_if_changed.importcfg.without_stdlib
+--
+2399:[2399/4875] //external/rust/android-crates-io/crates/thiserror:libthiserror raw libthiserror.rlib.soong_deps
+2400-[2400/4875] //external/rust/android-crates-io/crates/thiserror-impl:libthiserror_impl raw libthiserror_impl.so.soong_deps [linux_glibc]
+2401:[2401/4875] //external/rust/android-crates-io/crates/thiserror:libthiserror raw libthiserror.rlib.soong_deps [linux_glibc]
+2402-[2402/4875] //external/rust/android-crates-io/crates/tinystr:libtinystr raw libtinystr.rlib.soong_deps
+2403-[2403/4875] //bionic/libc/system_properties:libsystemproperties clang++ contexts_serialized.cpp [apex10000]
+2404-[2404/4875] //external/rust/android-crates-io/crates/tinystr:libtinystr raw libtinystr.rlib.soong_deps [apex10000]
+--
+3184:[3184/4875] //external/rust/android-crates-io/crates/thiserror:copy_thiserror_build_out generate private.rs
+3185-[3185/4875] //external/abseil-cpp:absl_time clang++ absl/time/civil_time.cc [linux_glibc]
+3186-[3186/4875] //system/tools/aidl:libaidl-common gen yacc [linux_glibc]
+3187-[3187/4875] //external/abseil-cpp:absl_time clang++ absl/time/format.cc [linux_glibc]
+--
+3548:[3548/4875] //external/rust/android-crates-io/crates/thiserror:libthiserror cp out
+3549:[3549/4875] //external/rust/android-crates-io/crates/thiserror:libthiserror cp out [linux_glibc]
+3550-[3550/4875] //external/rust/android-crates-io/crates/serde_core:libserde_core rustc src/lib.rs
+3551-[3551/4875] //external/rust/android-crates-io/crates/serde_core:libserde_core rustc src/lib.rs [apex10000]
+3552-[3552/4875] //external/rust/android-crates-io/crates/serde_core:libserde_core rustc src/lib.rs [linux_glibc]
+--
+3568:[3568/4875] //external/rust/android-crates-io/crates/thiserror:libthiserror rustc src/lib.rs
+3569-[3569/4875] //external/rust/android-crates-io/crates/protobuf-support:libprotobuf_support rustc src/lib.rs
+3570:[3570/4875] //external/rust/android-crates-io/crates/thiserror:libthiserror rustc src/lib.rs [linux_glibc]
+3571-[3571/4875] //external/rust/android-crates-io/crates/protobuf-support:libprotobuf_support rustc src/lib.rs [linux_glibc]
+3572-[3572/4875] concatenate files to out/soong/.intermediates/build/soong/cmd/strip/soong_strip/linux_glibc_x86_64/soong_strip.importcfg
+3573-[3573/4875] link out/soong/.intermediates/build/soong/cmd/strip/soong_strip/linux_glibc_x86_64/soong_strip
+----TAIL----
+[4726/4875] //frameworks/native/libs/binder:libbinder clang++ MemoryBase.cpp
+[4727/4875] //frameworks/native/libs/binder:libbinder clang++ MemoryDealer.cpp
+[4728/4875] //frameworks/native/libs/binder:libbinder clang++ LazyServiceRegistrar.cpp
+[4729/4875] //frameworks/native/libs/binder:libbinder clang++ MemoryHeapBase.cpp
+[4730/4875] //frameworks/native/libs/binder:libbinder clang++ BufferedTextOutput.cpp [linux_glibc]
+[4731/4875] //frameworks/native/libs/binder:libbinder clang++ ParcelableHolder.cpp
+[4732/4875] //frameworks/native/libs/binder:libbinder clang++ IPCThreadState.cpp [linux_glibc]
+[4733/4875] //frameworks/native/libs/binder:libbinder clang++ BackendUnifiedServiceManager.cpp [linux_glibc]
+[4734/4875] //frameworks/native/libs/binder:libbinder clang++ IServiceManagerFFI.cpp [linux_glibc]
+[4735/4875] //frameworks/native/libs/binder:libbinder clang++ ProcessState.cpp [linux_glibc]
+[4736/4875] //frameworks/native/libs/binder:libbinder clang++ Static.cpp [linux_glibc]
+[4737/4875] //frameworks/native/libs/binder:libbinder clang++ IServiceManager.cpp [linux_glibc]
+[4738/4875] //frameworks/native/libs/binder:libbinder clang++ android/os/IClientCallback.cpp [linux_glibc]
+[4739/4875] //frameworks/native/libs/binder:libbinder clang++ android/os/ConnectionInfo.cpp [linux_glibc]
+[4740/4875] //frameworks/native/libs/binder:libbinder clang++ android/os/IServiceCallback.cpp [linux_glibc]
+[4741/4875] //frameworks/native/libs/binder:libbinder clang++ android/os/Service.cpp [linux_glibc]
+[4742/4875] //frameworks/native/libs/binder:libbinder clang++ android/os/IServiceManager.cpp [linux_glibc]
+[4743/4875] //frameworks/native/libs/binder:libbinder clang++ android/os/ServiceWithMetadata.cpp [linux_glibc]
+[4744/4875] //frameworks/native/libs/binder:libbinder clang++ android/os/ServiceDebugInfo.cpp [linux_glibc]
+[4745/4875] //frameworks/native/libs/binder:libbinder clang++ IPermissionController.cpp [linux_glibc]
+[4746/4875] //frameworks/native/libs/binder:libbinder clang++ android/os/IAccessor.cpp [linux_glibc]
+[4747/4875] //frameworks/native/libs/binder:libbinder clang++ PermissionController.cpp [linux_glibc]
+[4748/4875] //frameworks/native/libs/binder:libbinder clang++ PermissionCache.cpp [linux_glibc]
+[4749/4875] //frameworks/native/libs/binder:libbinder clang++ observer/BinderObserver.cpp [linux_glibc]
+[4750/4875] //frameworks/native/libs/binder:libbinder clang++ observer/BinderObserverConfig.cpp [linux_glibc]
+[4751/4875] //frameworks/native/libs/binder:libbinder clang++ android/os/binder/BinderCallsStats.cpp [linux_glibc]
+[4752/4875] //frameworks/native/libs/binder:libbinder clang++ android/os/binder/IBinderStatsConsumerService.cpp [linux_glibc]
+[4753/4875] //frameworks/native/libs/binder:libbinder clang++ android/os/binder/DroppedBinderStats.cpp [linux_glibc]
+[4754/4875] //frameworks/native/libs/binder:libbinder clang++ android/os/binder/BinderSpamStats.cpp [linux_glibc]
+[4755/4875] //frameworks/native/libs/binder:libbinder clang++ observer/BinderStatsPusher.cpp [linux_glibc]
+[4756/4875] //frameworks/native/libs/binder:libbinder clang++ android/os/binder/SingleSecondBinderStats.cpp [linux_glibc]
+[4757/4875] //frameworks/native/libs/binder:libbinder clang++ OS_android.cpp [linux_glibc]
+[4758/4875] //frameworks/native/libs/binder:libbinder clang++ OS_unix_base.cpp [linux_glibc]
+[4759/4875] //frameworks/native/libs/binder:libbinder link libbinder.so
+[4760/4875] //frameworks/native/libs/binder:libbinder strip libbinder.so
+[4761/4875] //frameworks/native/libs/binder:libbinder generate toc libbinder.so
+[4762/4875] //frameworks/native/libs/binder:libbinder copy libbinder.so
+[4763/4875] Install: out/target/product/vsoc_x86_64_only/system/lib64/libbinder.so
+[4764/4875] cp out/target/product/vsoc_x86_64_only/symbols/system/lib64/libbinder.so
+[4765/4875] target Prebuilt: libbinder (out/target/product/vsoc_x86_64_only/obj/SHARED_LIBRARIES/libbinder_intermediates/libbinder.so)
+[4766/4875] Copy: out/target/product/vsoc_x86_64_only/obj/SHARED_LIBRARIES/libbinder_intermediates/libbinder.so.toc
+[4767/4875] out/host/linux-x86/bin/symbols_map -elf out/target/product/vsoc_x86_64_only/symbols/system/lib64/libbinder.so -write_if_changed out/target/product/vsoc_x86_64_only/obj/PACKAGING/elf_symbol_mapping_intermediates/system/lib64/libbinder.so.textproto
+[4768/4875] //frameworks/native/libs/binder:libbinder clang++ android/app/privatecompute/IPccSandboxManagerNative.cpp [linux_glibc]
+[4769/4875] //frameworks/native/libs/binder:libbinder clang++ Binder.cpp [linux_glibc]
+[4770/4875] //frameworks/native/libs/binder:libbinder clang++ Debug.cpp [linux_glibc]
+[4771/4875] //frameworks/native/libs/binder:libbinder clang++ BpBinder.cpp [linux_glibc]
+[4772/4875] //frameworks/native/libs/binder:libbinder clang++ PersistableBundle.cpp [linux_glibc]
+[4773/4875] //frameworks/native/libs/binder:libbinder clang++ IInterface.cpp [linux_glibc]
+[4774/4875] //frameworks/native/libs/binder:libbinder clang++ IResultReceiver.cpp [linux_glibc]
+[4775/4875] //frameworks/native/libs/binder:libbinder clang++ JavaBBinderBase.cpp [linux_glibc]
+[4776/4875] //frameworks/native/libs/binder:libbinder clang++ FdTrigger.cpp [linux_glibc]
+[4777/4875] //frameworks/native/libs/binder:libbinder clang++ ParcelFileDescriptor.cpp [linux_glibc]
+[4778/4875] //frameworks/native/libs/binder:libbinder clang++ RecordedTransaction.cpp [linux_glibc]
+[4779/4875] //frameworks/native/libs/binder:libbinder clang++ RpcTransportRaw.cpp [linux_glibc]
+[4780/4875] //frameworks/native/libs/binder:libbinder clang++ RpcServer.cpp [linux_glibc]
+[4781/4875] //frameworks/native/libs/binder:libbinder clang++ Stability.cpp [linux_glibc]
+[4782/4875] //frameworks/native/libs/binder:libbinder clang++ RpcSession.cpp [linux_glibc]
+[4783/4875] //frameworks/native/libs/binder:libbinder clang++ RpcState.cpp [linux_glibc]
+[4784/4875] //frameworks/native/libs/binder:libbinder clang++ file.cpp [linux_glibc]
+[4785/4875] //frameworks/native/libs/binder:libbinder clang++ Status.cpp [linux_glibc]
+[4786/4875] //frameworks/native/libs/binder:libbinder clang++ TextOutput.cpp [linux_glibc]
+[4787/4875] //frameworks/native/libs/binder:libbinder clang++ Utils.cpp [linux_glibc]
+[4788/4875] //frameworks/native/libs/binder:libbinder clang++ IShellCallback.cpp [linux_glibc]
+[4789/4875] //frameworks/native/libs/binder:libbinder clang++ IMemory.cpp [linux_glibc]
+[4790/4875] //frameworks/native/libs/binder:libbinder clang++ Parcel.cpp [linux_glibc]
+[4791/4875] //frameworks/native/libs/binder:libbinder clang++ MemoryBase.cpp [linux_glibc]
+[4792/4875] //frameworks/native/libs/binder:libbinder clang++ MemoryDealer.cpp [linux_glibc]
+[4793/4875] //frameworks/native/libs/binder:libbinder clang++ MemoryHeapBase.cpp [linux_glibc]
+[4794/4875] //frameworks/native/libs/binder:libbinder clang++ LazyServiceRegistrar.cpp [linux_glibc]
+[4795/4875] //frameworks/native/libs/binder:libbinder clang++ ParcelableHolder.cpp [linux_glibc]
+[4796/4875] //frameworks/native/libs/binder:libbinder clang++ UtilsHost.cpp [linux_glibc]
+[4797/4875] //frameworks/native/libs/binder:libbinder clang++ ServiceManagerHost.cpp [linux_glibc]
+[4798/4875] //frameworks/native/libs/binder:libbinder clang++ BufferedTextOutput.cpp [linux_glibc x86]
+[4799/4875] //frameworks/native/libs/binder:libbinder static link libbinder.a [linux_glibc]
+[4800/4875] host Prebuilt: libbinder (out/host/linux-x86/obj/STATIC_LIBRARIES/libbinder_intermediates/libbinder.a)
+[4801/4875] //frameworks/native/libs/binder:libbinder link libbinder.so [linux_glibc]
+[4802/4875] //frameworks/native/libs/binder:libbinder generate toc libbinder.so [linux_glibc]
+[4803/4875] //frameworks/native/libs/binder:libbinder copy libbinder.so [linux_glibc]
+[4804/4875] Install: out/host/linux-x86/lib64/libbinder.so
+[4805/4875] host Prebuilt: libbinder (out/host/linux-x86/obj/SHARED_LIBRARIES/libbinder_intermediates/libbinder.so)
+[4806/4875] Copy: out/host/linux-x86/obj/SHARED_LIBRARIES/libbinder_intermediates/libbinder.so.toc
+[4807/4875] cp out/host/linux-x86/symbols/lib64/libbinder.so
+[4808/4875] out/host/linux-x86/bin/symbols_map -elf out/host/linux-x86/symbols/lib64/libbinder.so -write_if_changed out/host/linux-x86/obj/PACKAGING/elf_symbol_mapping_intermediates/lib64/libbinder.so.textproto
+[4809/4875] //frameworks/native/libs/binder:libbinder clang++ IPCThreadState.cpp [linux_glibc x86]
+[4810/4875] //frameworks/native/libs/binder:libbinder clang++ IServiceManagerFFI.cpp [linux_glibc x86]
+[4811/4875] //frameworks/native/libs/binder:libbinder clang++ BackendUnifiedServiceManager.cpp [linux_glibc x86]
+[4812/4875] //frameworks/native/libs/binder:libbinder clang++ Static.cpp [linux_glibc x86]
+[4813/4875] //frameworks/native/libs/binder:libbinder clang++ ProcessState.cpp [linux_glibc x86]
+[4814/4875] //frameworks/native/libs/binder:libbinder clang++ android/os/ConnectionInfo.cpp [linux_glibc x86]
+[4815/4875] //frameworks/native/libs/binder:libbinder clang++ android/os/IClientCallback.cpp [linux_glibc x86]
+[4816/4875] //frameworks/native/libs/binder:libbinder clang++ IServiceManager.cpp [linux_glibc x86]
+[4817/4875] //frameworks/native/libs/binder:libbinder clang++ android/os/IServiceCallback.cpp [linux_glibc x86]
+[4818/4875] //frameworks/native/libs/binder:libbinder clang++ android/os/Service.cpp [linux_glibc x86]
+[4819/4875] //frameworks/native/libs/binder:libbinder clang++ android/os/IServiceManager.cpp [linux_glibc x86]
+[4820/4875] //frameworks/native/libs/binder:libbinder clang++ android/os/ServiceWithMetadata.cpp [linux_glibc x86]
+[4821/4875] //frameworks/native/libs/binder:libbinder clang++ IPermissionController.cpp [linux_glibc x86]
+[4822/4875] //frameworks/native/libs/binder:libbinder clang++ android/os/ServiceDebugInfo.cpp [linux_glibc x86]
+[4823/4875] //frameworks/native/libs/binder:libbinder clang++ android/os/IAccessor.cpp [linux_glibc x86]
+[4824/4875] //frameworks/native/libs/binder:libbinder clang++ PermissionController.cpp [linux_glibc x86]
+[4825/4875] //frameworks/native/libs/binder:libbinder clang++ PermissionCache.cpp [linux_glibc x86]
+[4826/4875] //frameworks/native/libs/binder:libbinder clang++ observer/BinderObserverConfig.cpp [linux_glibc x86]
+[4827/4875] //frameworks/native/libs/binder:libbinder clang++ android/os/binder/BinderCallsStats.cpp [linux_glibc x86]
+[4828/4875] //frameworks/native/libs/binder:libbinder clang++ android/os/binder/DroppedBinderStats.cpp [linux_glibc x86]
+[4829/4875] //frameworks/native/libs/binder:libbinder clang++ android/os/binder/IBinderStatsConsumerService.cpp [linux_glibc x86]
+[4830/4875] //frameworks/native/libs/binder:libbinder clang++ observer/BinderStatsPusher.cpp [linux_glibc x86]
+[4831/4875] //frameworks/native/libs/binder:libbinder clang++ observer/BinderObserver.cpp [linux_glibc x86]
+[4832/4875] //frameworks/native/libs/binder:libbinder clang++ android/os/binder/BinderSpamStats.cpp [linux_glibc x86]
+[4833/4875] //frameworks/native/libs/binder:libbinder clang++ OS_android.cpp [linux_glibc x86]
+[4834/4875] //frameworks/native/libs/binder:libbinder clang++ OS_unix_base.cpp [linux_glibc x86]
+[4835/4875] //frameworks/native/libs/binder:libbinder clang++ android/os/binder/SingleSecondBinderStats.cpp [linux_glibc x86]
+[4836/4875] //frameworks/native/libs/binder:libbinder clang++ android/app/privatecompute/IPccSandboxManagerNative.cpp [linux_glibc x86]
+[4837/4875] //frameworks/native/libs/binder:libbinder clang++ Debug.cpp [linux_glibc x86]
+[4838/4875] //frameworks/native/libs/binder:libbinder clang++ Binder.cpp [linux_glibc x86]
+[4839/4875] //frameworks/native/libs/binder:libbinder clang++ IInterface.cpp [linux_glibc x86]
+[4840/4875] //frameworks/native/libs/binder:libbinder clang++ BpBinder.cpp [linux_glibc x86]
+[4841/4875] //frameworks/native/libs/binder:libbinder clang++ FdTrigger.cpp [linux_glibc x86]
+[4842/4875] //frameworks/native/libs/binder:libbinder clang++ JavaBBinderBase.cpp [linux_glibc x86]
+[4843/4875] //frameworks/native/libs/binder:libbinder clang++ IResultReceiver.cpp [linux_glibc x86]
+[4844/4875] //frameworks/native/libs/binder:libbinder clang++ PersistableBundle.cpp [linux_glibc x86]
+[4845/4875] //frameworks/native/libs/binder:libbinder clang++ ParcelFileDescriptor.cpp [linux_glibc x86]
+[4846/4875] //frameworks/native/libs/binder:libbinder clang++ RecordedTransaction.cpp [linux_glibc x86]
+[4847/4875] //frameworks/native/libs/binder:libbinder clang++ RpcTransportRaw.cpp [linux_glibc x86]
+[4848/4875] //frameworks/native/libs/binder:libbinder clang++ RpcSession.cpp [linux_glibc x86]
+[4849/4875] //frameworks/native/libs/binder:libbinder clang++ RpcState.cpp [linux_glibc x86]
+[4850/4875] //frameworks/native/libs/binder:libbinder clang++ Stability.cpp [linux_glibc x86]
+[4851/4875] //frameworks/native/libs/binder:libbinder clang++ file.cpp [linux_glibc x86]
+[4852/4875] //frameworks/native/libs/binder:libbinder clang++ RpcServer.cpp [linux_glibc x86]
+[4853/4875] //frameworks/native/libs/binder:libbinder clang++ Status.cpp [linux_glibc x86]
+[4854/4875] //frameworks/native/libs/binder:libbinder clang++ TextOutput.cpp [linux_glibc x86]
+[4855/4875] //frameworks/native/libs/binder:libbinder clang++ Utils.cpp [linux_glibc x86]
+[4856/4875] //frameworks/native/libs/binder:libbinder clang++ IMemory.cpp [linux_glibc x86]
+[4857/4875] //frameworks/native/libs/binder:libbinder clang++ IShellCallback.cpp [linux_glibc x86]
+[4858/4875] //frameworks/native/libs/binder:libbinder clang++ Parcel.cpp [linux_glibc x86]
+[4859/4875] //frameworks/native/libs/binder:libbinder clang++ MemoryBase.cpp [linux_glibc x86]
+[4860/4875] //frameworks/native/libs/binder:libbinder clang++ MemoryDealer.cpp [linux_glibc x86]
+[4861/4875] //frameworks/native/libs/binder:libbinder clang++ LazyServiceRegistrar.cpp [linux_glibc x86]
+[4862/4875] //frameworks/native/libs/binder:libbinder clang++ MemoryHeapBase.cpp [linux_glibc x86]
+[4863/4875] //frameworks/native/libs/binder:libbinder clang++ ParcelableHolder.cpp [linux_glibc x86]
+[4864/4875] //frameworks/native/libs/binder:libbinder clang++ UtilsHost.cpp [linux_glibc x86]
+[4865/4875] //frameworks/native/libs/binder:libbinder clang++ ServiceManagerHost.cpp [linux_glibc x86]
+[4866/4875] //frameworks/native/libs/binder:libbinder static link libbinder.a [linux_glibc x86]
+[4867/4875] host Prebuilt: libbinder_32 (out/host/linux-x86/obj32/STATIC_LIBRARIES/libbinder_intermediates/libbinder.a)
+[4868/4875] //frameworks/native/libs/binder:libbinder link libbinder.so [linux_glibc x86]
+[4869/4875] //frameworks/native/libs/binder:libbinder copy libbinder.so [linux_glibc x86]
+[4870/4875] cp out/host/linux-x86/symbols/lib/libbinder.so
+[4871/4875] out/host/linux-x86/bin/symbols_map -elf out/host/linux-x86/symbols/lib/libbinder.so -write_if_changed out/host/linux-x86/obj/PACKAGING/elf_symbol_mapping_intermediates/lib/libbinder.so.textproto
+[4872/4875] Install: out/host/linux-x86/lib/libbinder.so
+[4873/4875] host Prebuilt: libbinder_32 (out/host/linux-x86/obj32/SHARED_LIBRARIES/libbinder_intermediates/libbinder.so)
+[4874/4875] //frameworks/native/libs/binder:libbinder generate toc libbinder.so [linux_glibc x86]
+[4875/4875] Copy: out/host/linux-x86/obj32/SHARED_LIBRARIES/libbinder_intermediates/libbinder.so.toc
