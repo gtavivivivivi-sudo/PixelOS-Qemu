@@ -5,7 +5,7 @@ S = '/tmp/sim'; A = S + '/aosp'; shutil.rmtree(S, ignore_errors=True)
 def write(p, t, x=False):
     os.makedirs(os.path.dirname(p), exist_ok=True); open(p, 'w').write(t)
     if x: os.chmod(p, 0o755)
-stubs = {'sudo': '[ "$1" = -u ] && shift 2\n"$@"', 'swapoff': 'exit 4', 'swapon': ':', 'btrfs': ':', 'systemctl': ':', 'pkill': ':',
+stubs = {'sudo': 'while :; do case "$1" in -u) shift 2;; -H) shift;; *) break;; esac; done\n"$@"', 'swapoff': 'exit 4', 'swapon': ':', 'btrfs': ':', 'systemctl': ':', 'pkill': ':',
          'dmesg': ':', 'journalctl': ':', 'sleep': 'exec /bin/sleep 1', 'df': 'printf "Avail\\n50G\\n"',
          'systemd-run': 'while [ "$1" != sudo ]; do shift; done\n"$@"',
          'gh': 'case "$*" in *"/zip"*) cat %s/saved.zip;; *) echo 1;; esac' % S}
