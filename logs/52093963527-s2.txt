@@ -1,0 +1,91 @@
+----GREP----
+----TAIL----
+openjdk version "25" 2025-09-16
+OpenJDK Runtime Environment Android_PDK (build 25+-15202453)
+OpenJDK 64-Bit Server VM Android_PDK (build 25+-15202453, mixed mode, sharing)
+[1/86] out/host/linux-x86/bin/symbols_map -elf out/host/windows-x86/symbols/lib64/libbase.dll -write_if_changed out/host/windows-x86/obj/PACKAGING/elf_symbol_mapping_intermediates/lib64/libbase.dll.textproto
+[2/86] //build/make/tools/aconfig/aconfig_storage_file:libaconfig_storage_protos protoc [linux_glibc]
+[3/86] //system/apex/proto:libapex_manifest_rs protoc
+[4/86] out/host/linux-x86/bin/symbols_map -elf out/host/windows-x86/symbols/lib/libbase.dll -write_if_changed out/host/windows-x86/obj/PACKAGING/elf_symbol_mapping_intermediates/lib/libbase.dll.textproto
+[5/86] out/host/linux-x86/bin/symbols_map -elf out/host/linux-x86/symbols/lib/libbase.so -write_if_changed out/host/linux-x86/obj/PACKAGING/elf_symbol_mapping_intermediates/lib/libbase.so.textproto
+[6/86] //build/make/tools/aconfig/aconfig_protos:libaconfig_rust_proto protoc [linux_glibc]
+[7/86] out/host/linux-x86/bin/symbols_map -elf out/host/linux-x86/symbols/lib64/libbase.so -write_if_changed out/host/linux-x86/obj/PACKAGING/elf_symbol_mapping_intermediates/lib64/libbase.so.textproto
+[8/86] out/host/linux-x86/bin/symbols_map -elf out/host/linux-x86/symbols/lib64/libcutils.so -write_if_changed out/host/linux-x86/obj/PACKAGING/elf_symbol_mapping_intermediates/lib64/libcutils.so.textproto
+[9/86] out/host/linux-x86/bin/symbols_map -elf out/host/windows-x86/symbols/lib64/libcutils.dll -write_if_changed out/host/windows-x86/obj/PACKAGING/elf_symbol_mapping_intermediates/lib64/libcutils.dll.textproto
+[10/86] out/host/linux-x86/bin/symbols_map -elf out/host/linux-x86/symbols/lib/libcutils.so -write_if_changed out/host/linux-x86/obj/PACKAGING/elf_symbol_mapping_intermediates/lib/libcutils.so.textproto
+[11/86] out/host/linux-x86/bin/symbols_map -elf out/host/windows-x86/symbols/lib/libcutils.dll -write_if_changed out/host/windows-x86/obj/PACKAGING/elf_symbol_mapping_intermediates/lib/libcutils.dll.textproto
+[12/86] out/host/linux-x86/bin/symbols_map -elf out/host/windows-x86/symbols/lib64/liblog.dll -write_if_changed out/host/windows-x86/obj/PACKAGING/elf_symbol_mapping_intermediates/lib64/liblog.dll.textproto
+[13/86] out/host/linux-x86/bin/symbols_map -elf out/host/linux-x86/symbols/lib64/liblog.so -write_if_changed out/host/linux-x86/obj/PACKAGING/elf_symbol_mapping_intermediates/lib64/liblog.so.textproto
+[14/86] out/host/linux-x86/bin/symbols_map -elf out/host/linux-x86/symbols/lib/liblog.so -write_if_changed out/host/linux-x86/obj/PACKAGING/elf_symbol_mapping_intermediates/lib/liblog.so.textproto
+[15/86] out/host/linux-x86/bin/symbols_map -elf out/host/windows-x86/symbols/lib/liblog.dll -write_if_changed out/host/windows-x86/obj/PACKAGING/elf_symbol_mapping_intermediates/lib/liblog.dll.textproto
+[16/86] out/host/linux-x86/bin/symbols_map -elf out/host/windows-x86/symbols/lib64/libutils.dll -write_if_changed out/host/windows-x86/obj/PACKAGING/elf_symbol_mapping_intermediates/lib64/libutils.dll.textproto
+[17/86] out/host/linux-x86/bin/symbols_map -elf out/host/windows-x86/symbols/lib/libutils.dll -write_if_changed out/host/windows-x86/obj/PACKAGING/elf_symbol_mapping_intermediates/lib/libutils.dll.textproto
+[18/86] out/host/linux-x86/bin/symbols_map -elf out/host/linux-x86/symbols/lib/libutils.so -write_if_changed out/host/linux-x86/obj/PACKAGING/elf_symbol_mapping_intermediates/lib/libutils.so.textproto
+[19/86] out/host/linux-x86/bin/symbols_map -elf out/host/linux-x86/symbols/lib64/libutils.so -write_if_changed out/host/linux-x86/obj/PACKAGING/elf_symbol_mapping_intermediates/lib64/libutils.so.textproto
+[20/86] //system/apex/proto:libapex_manifest_rs rustc mod_apex_manifest.rs
+[21/86] //system/apex/libs/libapexsupport:libapexsupport.ffi clippy src/lib.rs
+[22/86] //build/make/tools/aconfig/aconfig_storage_file:libaconfig_storage_protos rustc mod_aconfig_storage_protos.rs [linux_glibc]
+[23/86] //system/apex/libs/libapexsupport:libapexsupport.ffi rustc src/lib.rs
+[24/86] //build/make/tools/aconfig/aconfig_storage_file:libaconfig_storage_file clippy src/lib.rs [linux_glibc]
+[25/86] //build/make/tools/aconfig/aconfig_storage_file:libaconfig_storage_file rustc src/lib.rs [linux_glibc]
+[26/86] //build/make/tools/aconfig/aconfig_protos:libaconfig_rust_proto rustc mod_aconfig_rust_proto.rs [linux_glibc]
+[27/86] //build/make/tools/aconfig/aconfig_protos:libaconfig_protos clippy src/lib.rs [linux_glibc]
+[28/86] //build/make/tools/aconfig/aconfig_protos:libaconfig_protos rustc src/lib.rs [linux_glibc]
+[29/86] //build/make/tools/aconfig/aconfig:aconfig clippy src/main.rs [linux_glibc]
+[30/86] //system/apex/libs/libapexsupport:libapexsupport rustc generated_rust_staticlib/librustlibs.rs
+[31/86] //system/apex/libs/libapexsupport:libapexsupport link libapexsupport.so
+[32/86] //system/apex/libs/libapexsupport:libapexsupport strip libapexsupport.so
+[33/86] //system/apex/libs/libapexsupport:libapexsupport generate toc libapexsupport.so
+[34/86] //system/apex/libs/libapexsupport:libapexsupport copy libapexsupport.so
+[35/86] Install: out/target/product/vsoc_x86_64_only/system/lib64/libapexsupport.so
+[36/86] //build/make/tools/aconfig/aconfig:aconfig rustc src/main.rs [linux_glibc]
+[37/86] Install: out/host/linux-x86/bin/aconfig
+[38/86] //frameworks/native/libs/binder:android.os.binder.flags-aconfig aconfig_declarations
+[39/86] //frameworks/native/libs/binder:android.os.binder.flags-aconfig-cc cc_aconfig_library
+[40/86] //frameworks/native/libs/binder:android.os.binder.flags-aconfig-cc cc_aconfig_library [linux_glibc]
+[41/86] //frameworks/native/libs/binder:android.os.binder.flags-aconfig-cc cc_aconfig_library [linux_glibc x86]
+[42/86] //frameworks/native/libs/binder:android.os.binder.flags-aconfig-cc clang++ android_os_binder_flags.cc [linux_glibc x86]
+[43/86] //frameworks/native/libs/binder:android.os.binder.flags-aconfig-cc clang++ android_os_binder_flags.cc
+[44/86] //frameworks/native/libs/binder:android.os.binder.flags-aconfig-cc clang++ android_os_binder_flags.cc [linux_glibc]
+[45/86] //frameworks/native/libs/binder:android.os.binder.flags-aconfig-cc static link android.os.binder.flags-aconfig-cc.a [linux_glibc x86]
+[46/86] //frameworks/native/libs/binder:android.os.binder.flags-aconfig-cc static link android.os.binder.flags-aconfig-cc.a
+[47/86] //frameworks/native/libs/binder:android.os.binder.flags-aconfig-cc static link android.os.binder.flags-aconfig-cc.a [linux_glibc]
+[48/86] //frameworks/native/libs/binder:libbinder clang++ PermissionCache.cpp
+[49/86] //frameworks/native/libs/binder:libbinder clang++ observer/BinderObserver.cpp
+[50/86] //frameworks/native/libs/binder:libbinder clang++ observer/BinderStatsPusher.cpp
+[51/86] //frameworks/native/libs/binder:libbinder clang++ IPCThreadState.cpp [linux_glibc]
+[52/86] //frameworks/native/libs/binder:libbinder clang++ observer/BinderObserver.cpp [linux_glibc]
+[53/86] //frameworks/native/libs/binder:libbinder clang++ IPCThreadState.cpp
+[54/86] //frameworks/native/libs/binder:libbinder clang++ observer/BinderStatsPusher.cpp [linux_glibc]
+[55/86] //frameworks/native/libs/binder:libbinder static link libbinder.a [linux_glibc]
+[56/86] host Prebuilt: libbinder (out/host/linux-x86/obj/STATIC_LIBRARIES/libbinder_intermediates/libbinder.a)
+[57/86] //frameworks/native/libs/binder:libbinder link libbinder.so [linux_glibc]
+[58/86] //frameworks/native/libs/binder:libbinder copy libbinder.so [linux_glibc]
+[59/86] //frameworks/native/libs/binder:libbinder generate toc libbinder.so [linux_glibc]
+[60/86] Install: out/host/linux-x86/lib64/libbinder.so
+[61/86] host Prebuilt: libbinder (out/host/linux-x86/obj/SHARED_LIBRARIES/libbinder_intermediates/libbinder.so)
+[62/86] cp out/host/linux-x86/symbols/lib64/libbinder.so
+[63/86] Copy: out/host/linux-x86/obj/SHARED_LIBRARIES/libbinder_intermediates/libbinder.so.toc
+[64/86] out/host/linux-x86/bin/symbols_map -elf out/host/linux-x86/symbols/lib64/libbinder.so -write_if_changed out/host/linux-x86/obj/PACKAGING/elf_symbol_mapping_intermediates/lib64/libbinder.so.textproto
+[65/86] //frameworks/native/libs/binder:libbinder clang++ IPCThreadState.cpp [linux_glibc x86]
+[66/86] //frameworks/native/libs/binder:libbinder clang++ observer/BinderStatsPusher.cpp [linux_glibc x86]
+[67/86] //frameworks/native/libs/binder:libbinder clang++ observer/BinderObserver.cpp [linux_glibc x86]
+[68/86] //frameworks/native/libs/binder:libbinder static link libbinder.a [linux_glibc x86]
+[69/86] host Prebuilt: libbinder_32 (out/host/linux-x86/obj32/STATIC_LIBRARIES/libbinder_intermediates/libbinder.a)
+[70/86] //frameworks/native/libs/binder:libbinder link libbinder.so [linux_glibc x86]
+[71/86] //frameworks/native/libs/binder:libbinder generate toc libbinder.so [linux_glibc x86]
+[72/86] //frameworks/native/libs/binder:libbinder copy libbinder.so [linux_glibc x86]
+[73/86] Install: out/host/linux-x86/lib/libbinder.so
+[74/86] host Prebuilt: libbinder_32 (out/host/linux-x86/obj32/SHARED_LIBRARIES/libbinder_intermediates/libbinder.so)
+[75/86] cp out/host/linux-x86/symbols/lib/libbinder.so
+[76/86] Copy: out/host/linux-x86/obj32/SHARED_LIBRARIES/libbinder_intermediates/libbinder.so.toc
+[77/86] out/host/linux-x86/bin/symbols_map -elf out/host/linux-x86/symbols/lib/libbinder.so -write_if_changed out/host/linux-x86/obj/PACKAGING/elf_symbol_mapping_intermediates/lib/libbinder.so.textproto
+[78/86] //frameworks/native/libs/binder:libbinder link libbinder.so
+[79/86] cp out/target/product/vsoc_x86_64_only/symbols/system/lib64/libbinder.so
+[80/86] out/host/linux-x86/bin/symbols_map -elf out/target/product/vsoc_x86_64_only/symbols/system/lib64/libbinder.so -write_if_changed out/target/product/vsoc_x86_64_only/obj/PACKAGING/elf_symbol_mapping_intermediates/system/lib64/libbinder.so.textproto
+[81/86] //frameworks/native/libs/binder:libbinder strip libbinder.so
+[82/86] //frameworks/native/libs/binder:libbinder copy libbinder.so
+[83/86] Install: out/target/product/vsoc_x86_64_only/system/lib64/libbinder.so
+[84/86] target Prebuilt: libbinder (out/target/product/vsoc_x86_64_only/obj/SHARED_LIBRARIES/libbinder_intermediates/libbinder.so)
+[85/86] //frameworks/native/libs/binder:libbinder generate toc libbinder.so
+[86/86] Copy: out/target/product/vsoc_x86_64_only/obj/SHARED_LIBRARIES/libbinder_intermediates/libbinder.so.toc
