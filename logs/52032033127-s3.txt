@@ -1,0 +1,308 @@
+[764/19534] prebuilts/build-tools/path/linux-x86/rm -rf "out/soong/.intermediates/frameworks/hardware/interfaces/devicestate/aidl/android.frameworks.devicestate_interface/dump" && prebuilts/build-tools/path/linux-x86/mkdir -p "out/soong/.intermediates/frameworks/hardware/interfaces/devicestate/aidl/android.frameworks.devicestate_interface/dump" && out/host/linux-x86/bin/aidl --dumpapi -Iframeworks/hardware/interfaces/devicestate/aidl --structured --stability vintf --out out/soong/.intermediates/frameworks/hardware/interfaces/devicestate/aidl/android.frameworks.devicestate_interface/dump framew
+[765/19534] AIDL metadata: out/soong/.intermediates/system/tools/aidl/build/aidl_metadata_json/metadata_android.frameworks.cameraservice.common
+[766/19534] AIDL CHECK API: frameworks/hardware/interfaces/devicestate/aidl/aidl_api/android.frameworks.devicestate/current against frameworks/hardware/interfaces/devicestate/aidl/aidl_api/android.frameworks.devicestate/1
+[767/19534] AIDL metadata: out/soong/.intermediates/system/tools/aidl/build/aidl_metadata_json/metadata_android.frameworks.automotive.power
+[768/19534] AIDL Java frameworks/hardware/interfaces/debugfileupload/aidl/android/frameworks/debugfileupload/IDebugFileUploadService.aidl
+[769/19534] AIDL CHECK API: out/soong/.intermediates/frameworks/hardware/interfaces/devicestate/aidl/android.frameworks.devicestate_interface/dump against frameworks/hardware/interfaces/devicestate/aidl/aidl_api/android.frameworks.devicestate/current
+[770/19534] AIDL CHECK API: frameworks/hardware/interfaces/location/altitude/aidl/aidl_api/android.frameworks.location.altitude/current against frameworks/hardware/interfaces/location/altitude/aidl/aidl_api/android.frameworks.location.altitude/2
+[771/19534] prebuilts/build-tools/path/linux-x86/rm -rf "out/soong/.intermediates/frameworks/hardware/interfaces/location/altitude/aidl/android.frameworks.location.altitude_interface/dump" && prebuilts/build-tools/path/linux-x86/mkdir -p "out/soong/.intermediates/frameworks/hardware/interfaces/location/altitude/aidl/android.frameworks.location.altitude_interface/dump" && out/host/linux-x86/bin/aidl --dumpapi -Iframeworks/hardware/interfaces/location/altitude/aidl --structured --stability vintf --out out/soong/.intermediates/frameworks/hardware/interfaces/location/altitude/aidl/android.framewor
+[772/19534] AIDL CHECK API: frameworks/hardware/interfaces/location/altitude/aidl/aidl_api/android.frameworks.location.altitude/2 against frameworks/hardware/interfaces/location/altitude/aidl/aidl_api/android.frameworks.location.altitude/1
+[773/19534] export JAVA_HOME=prebuilts/jdk/jdk25/linux-x86; prebuilts/build-tools/path/linux-x86/rm -f  out/soong/.intermediates/frameworks/hardware/interfaces/devicestate/aidl/android.frameworks.devicestate_interface/has_development && out/host/linux-x86/bin/aidl --checkapi=equal --stability vintf frameworks/hardware/interfaces/devicestate/aidl/aidl_api/android.frameworks.devicestate/1 out/soong/.intermediates/frameworks/hardware/interfaces/devicestate/aidl/android.frameworks.devicestate_interface/dump 2> /dev/null || ( echo "Interface android.frameworks.devicestate can not be marked \`frozen
+[774/19534] AIDL CHECK API: frameworks/hardware/interfaces/vibrator/aidl/aidl_api/android.frameworks.vibrator/current against frameworks/hardware/interfaces/vibrator/aidl/aidl_api/android.frameworks.vibrator/1
+[775/19534] AIDL CHECK API: out/soong/.intermediates/frameworks/hardware/interfaces/location/altitude/aidl/android.frameworks.location.altitude_interface/dump against frameworks/hardware/interfaces/location/altitude/aidl/aidl_api/android.frameworks.location.altitude/current
+[776/19534] prebuilts/build-tools/path/linux-x86/rm -rf "out/soong/.intermediates/frameworks/hardware/interfaces/vibrator/aidl/android.frameworks.vibrator_interface/dump" && prebuilts/build-tools/path/linux-x86/mkdir -p "out/soong/.intermediates/frameworks/hardware/interfaces/vibrator/aidl/android.frameworks.vibrator_interface/dump" && out/host/linux-x86/bin/aidl --dumpapi -Iframeworks/hardware/interfaces/vibrator/aidl --structured --stability vintf --out out/soong/.intermediates/frameworks/hardware/interfaces/vibrator/aidl/android.frameworks.vibrator_interface/dump frameworks/hardware/interfa
+[777/19534] AIDL metadata: out/soong/.intermediates/system/tools/aidl/build/aidl_metadata_json/metadata_android.frameworks.devicestate
+[778/19534] export JAVA_HOME=prebuilts/jdk/jdk25/linux-x86; prebuilts/build-tools/path/linux-x86/rm -f  out/soong/.intermediates/frameworks/hardware/interfaces/location/altitude/aidl/android.frameworks.location.altitude_interface/has_development && out/host/linux-x86/bin/aidl --checkapi=equal --stability vintf frameworks/hardware/interfaces/location/altitude/aidl/aidl_api/android.frameworks.location.altitude/2 out/soong/.intermediates/frameworks/hardware/interfaces/location/altitude/aidl/android.frameworks.location.altitude_interface/dump 2> /dev/null || ( echo "Interface android.frameworks.lo
+[779/19534] AIDL Java frameworks/hardware/interfaces/devicestate/aidl/aidl_api/android.frameworks.devicestate/1/android/frameworks/devicestate/ErrorCode.aidl
+[780/19534] AIDL Java frameworks/hardware/interfaces/devicestate/aidl/aidl_api/android.frameworks.devicestate/1/android/frameworks/devicestate/DeviceStateConfiguration.aidl
+[781/19534] AIDL Java frameworks/hardware/interfaces/devicestate/aidl/aidl_api/android.frameworks.devicestate/1/android/frameworks/devicestate/IDeviceStateListener.aidl
+[782/19534] AIDL Java frameworks/hardware/interfaces/location/altitude/aidl/aidl_api/android.frameworks.location.altitude/2/android/frameworks/location/altitude/AddMslAltitudeToLocationResponse.aidl
+[783/19534] prebuilts/build-tools/path/linux-x86/rm -rf "out/soong/.intermediates/frameworks/hardware/interfaces/stats/aidl/android.frameworks.stats_interface/dump" && prebuilts/build-tools/path/linux-x86/mkdir -p "out/soong/.intermediates/frameworks/hardware/interfaces/stats/aidl/android.frameworks.stats_interface/dump" && out/host/linux-x86/bin/aidl --dumpapi -Iframeworks/hardware/interfaces/stats/aidl --structured --stability vintf --out out/soong/.intermediates/frameworks/hardware/interfaces/stats/aidl/android.frameworks.stats_interface/dump frameworks/hardware/interfaces/stats/aidl/androi
+[784/19534] AIDL Java frameworks/hardware/interfaces/devicestate/aidl/aidl_api/android.frameworks.devicestate/1/android/frameworks/devicestate/IDeviceStateService.aidl
+[785/19534] AIDL metadata: out/soong/.intermediates/system/tools/aidl/build/aidl_metadata_json/metadata_android.frameworks.location.altitude
+[786/19534] AIDL Java frameworks/hardware/interfaces/location/altitude/aidl/aidl_api/android.frameworks.location.altitude/2/android/frameworks/location/altitude/AddMslAltitudeToLocationRequest.aidl
+[787/19534] AIDL Java frameworks/hardware/interfaces/location/altitude/aidl/aidl_api/android.frameworks.location.altitude/2/android/frameworks/location/altitude/GetGeoidHeightRequest.aidl
+[788/19534] AIDL Java frameworks/hardware/interfaces/location/altitude/aidl/aidl_api/android.frameworks.location.altitude/2/android/frameworks/location/altitude/GetGeoidHeightResponse.aidl
+[789/19534] AIDL Java frameworks/hardware/interfaces/location/altitude/aidl/aidl_api/android.frameworks.location.altitude/2/android/frameworks/location/altitude/IAltitudeService.aidl
+[790/19534] AIDL CHECK API: out/soong/.intermediates/frameworks/hardware/interfaces/vibrator/aidl/android.frameworks.vibrator_interface/dump against frameworks/hardware/interfaces/vibrator/aidl/aidl_api/android.frameworks.vibrator/current
+[791/19534] AIDL Java frameworks/native/libs/gui/aidl/android/gui/ARect.aidl
+[792/19534] //frameworks/native/libs/gui/aidl:android.gui.arect_interface export types for android.gui.arect
+[793/19534] AIDL Java frameworks/native/libs/gui/aidl/android/gui/Size.aidl
+[794/19534] export JAVA_HOME=prebuilts/jdk/jdk25/linux-x86; prebuilts/build-tools/path/linux-x86/rm -f  out/soong/.intermediates/frameworks/hardware/interfaces/vibrator/aidl/android.frameworks.vibrator_interface/has_development && out/host/linux-x86/bin/aidl --checkapi=equal --stability vintf frameworks/hardware/interfaces/vibrator/aidl/aidl_api/android.frameworks.vibrator/1 out/soong/.intermediates/frameworks/hardware/interfaces/vibrator/aidl/android.frameworks.vibrator_interface/dump 2> /dev/null || ( echo "Interface android.frameworks.vibrator can not be marked \`frozen: true\` because ther
+[795/19534] //frameworks/native/libs/gui/aidl:android.gui.size_interface export types for android.gui.size
+[796/19534] AIDL CHECK API: hardware/interfaces/authsecret/aidl/aidl_api/android.hardware.authsecret/current against hardware/interfaces/authsecret/aidl/aidl_api/android.hardware.authsecret/1
+[797/19534] export JAVA_HOME=prebuilts/jdk/jdk25/linux-x86; prebuilts/build-tools/path/linux-x86/rm -f  out/soong/.intermediates/frameworks/hardware/interfaces/stats/aidl/android.frameworks.stats_interface/has_development && out/host/linux-x86/bin/aidl --checkapi=equal --stability vintf frameworks/hardware/interfaces/stats/aidl/aidl_api/android.frameworks.stats/2 out/soong/.intermediates/frameworks/hardware/interfaces/stats/aidl/android.frameworks.stats_interface/dump 2> /dev/null && echo "Interface android.frameworks.stats can not be marked \`frozen: false\` if there are no changes or differe
+[798/19534] AIDL metadata: out/soong/.intermediates/system/tools/aidl/build/aidl_metadata_json/metadata_android.frameworks.vibrator
+[799/19534] AIDL metadata: out/soong/.intermediates/system/tools/aidl/build/aidl_metadata_json/metadata_android.frameworks.stats
+[800/19534] prebuilts/build-tools/path/linux-x86/rm -rf "out/soong/.intermediates/hardware/interfaces/authsecret/aidl/android.hardware.authsecret_interface/dump" && prebuilts/build-tools/path/linux-x86/mkdir -p "out/soong/.intermediates/hardware/interfaces/authsecret/aidl/android.hardware.authsecret_interface/dump" && out/host/linux-x86/bin/aidl --dumpapi -Ihardware/interfaces/authsecret/aidl --structured --stability vintf --out out/soong/.intermediates/hardware/interfaces/authsecret/aidl/android.hardware.authsecret_interface/dump hardware/interfaces/authsecret/aidl/android/hardware/authsecret
+[801/19534] AIDL Java frameworks/hardware/interfaces/vibrator/aidl/aidl_api/android.frameworks.vibrator/1/android/frameworks/vibrator/IVibratorControlService.aidl
+[802/19534] AIDL Java frameworks/hardware/interfaces/vibrator/aidl/aidl_api/android.frameworks.vibrator/1/android/frameworks/vibrator/ScaleParam.aidl
+[803/19534] AIDL Java frameworks/hardware/interfaces/vibrator/aidl/aidl_api/android.frameworks.vibrator/1/android/frameworks/vibrator/IVibratorController.aidl
+[804/19534] prebuilts/build-tools/path/linux-x86/rm -rf "out/soong/.intermediates/hardware/interfaces/automotive/can/aidl/android.hardware.automotive.can_interface/dump" && prebuilts/build-tools/path/linux-x86/mkdir -p "out/soong/.intermediates/hardware/interfaces/automotive/can/aidl/android.hardware.automotive.can_interface/dump" && out/host/linux-x86/bin/aidl --dumpapi -Ihardware/interfaces/automotive/can/aidl --structured --stability vintf --out out/soong/.intermediates/hardware/interfaces/automotive/can/aidl/android.hardware.automotive.can_interface/dump hardware/interfaces/automotive/can/
+[805/19534] export JAVA_HOME=prebuilts/jdk/jdk25/linux-x86; prebuilts/build-tools/path/linux-x86/rm -f  out/soong/.intermediates/hardware/interfaces/authsecret/aidl/android.hardware.authsecret_interface/has_development && out/host/linux-x86/bin/aidl --checkapi=equal --stability vintf hardware/interfaces/authsecret/aidl/aidl_api/android.hardware.authsecret/1 out/soong/.intermediates/hardware/interfaces/authsecret/aidl/android.hardware.authsecret_interface/dump 2> /dev/null || ( echo "Interface android.hardware.authsecret can not be marked \`frozen: true\` because there are changes between the c
+[806/19534] AIDL Java frameworks/hardware/interfaces/vibrator/aidl/aidl_api/android.frameworks.vibrator/1/android/frameworks/vibrator/VibrationParam.aidl
+[807/19534] AIDL CHECK API: out/soong/.intermediates/hardware/interfaces/authsecret/aidl/android.hardware.authsecret_interface/dump against hardware/interfaces/authsecret/aidl/aidl_api/android.hardware.authsecret/current
+[808/19534] export JAVA_HOME=prebuilts/jdk/jdk25/linux-x86; prebuilts/build-tools/path/linux-x86/rm -f  out/soong/.intermediates/hardware/interfaces/automotive/can/aidl/android.hardware.automotive.can_interface/has_development && out/host/linux-x86/bin/aidl --checkapi=equal --stability vintf hardware/interfaces/automotive/can/aidl/aidl_api/android.hardware.automotive.can/1 out/soong/.intermediates/hardware/interfaces/automotive/can/aidl/android.hardware.automotive.can_interface/dump 2> /dev/null || ( echo "Interface android.hardware.automotive.can can not be marked \`frozen: true\` because the
+[809/19534] AIDL metadata: out/soong/.intermediates/system/tools/aidl/build/aidl_metadata_json/metadata_android.hardware.authsecret
+[810/19534] AIDL Java hardware/interfaces/authsecret/aidl/aidl_api/android.hardware.authsecret/1/android/hardware/authsecret/IAuthSecret.aidl
+[811/19534] prebuilts/build-tools/path/linux-x86/rm -rf "out/soong/.intermediates/hardware/interfaces/automotive/ivn_android_device/aidl/android.hardware.automotive.ivn_interface/dump" && prebuilts/build-tools/path/linux-x86/mkdir -p "out/soong/.intermediates/hardware/interfaces/automotive/ivn_android_device/aidl/android.hardware.automotive.ivn_interface/dump" && out/host/linux-x86/bin/aidl --dumpapi -Ihardware/interfaces/automotive/ivn_android_device/aidl --structured --stability vintf --out out/soong/.intermediates/hardware/interfaces/automotive/ivn_android_device/aidl/android.hardware.autom
+[812/19534] AIDL metadata: out/soong/.intermediates/system/tools/aidl/build/aidl_metadata_json/metadata_android.hardware.automotive.can
+[813/19534] export JAVA_HOME=prebuilts/jdk/jdk25/linux-x86; prebuilts/build-tools/path/linux-x86/rm -f  out/soong/.intermediates/hardware/interfaces/automotive/ivn_android_device/aidl/android.hardware.automotive.ivn_interface/has_development && out/host/linux-x86/bin/aidl --checkapi=equal --stability vintf hardware/interfaces/automotive/ivn_android_device/aidl/aidl_api/android.hardware.automotive.ivn/1 out/soong/.intermediates/hardware/interfaces/automotive/ivn_android_device/aidl/android.hardware.automotive.ivn_interface/dump 2> /dev/null || ( echo "Interface android.hardware.automotive.ivn c
+[814/19534] prebuilts/build-tools/path/linux-x86/rm -rf "out/soong/.intermediates/hardware/interfaces/automotive/remoteaccess/android.hardware.automotive.remoteaccess_interface/dump" && prebuilts/build-tools/path/linux-x86/mkdir -p "out/soong/.intermediates/hardware/interfaces/automotive/remoteaccess/android.hardware.automotive.remoteaccess_interface/dump" && out/host/linux-x86/bin/aidl --dumpapi -Ihardware/interfaces/automotive/remoteaccess --structured --stability vintf --out out/soong/.intermediates/hardware/interfaces/automotive/remoteaccess/android.hardware.automotive.remoteaccess_interfa
+[815/19534] AIDL metadata: out/soong/.intermediates/system/tools/aidl/build/aidl_metadata_json/metadata_android.hardware.automotive.ivn
+[816/19534] prebuilts/build-tools/path/linux-x86/rm -rf "out/soong/.intermediates/hardware/interfaces/automotive/occupant_awareness/aidl/android.hardware.automotive.occupant_awareness_interface/dump" && prebuilts/build-tools/path/linux-x86/mkdir -p "out/soong/.intermediates/hardware/interfaces/automotive/occupant_awareness/aidl/android.hardware.automotive.occupant_awareness_interface/dump" && out/host/linux-x86/bin/aidl --dumpapi -Ihardware/interfaces/automotive/occupant_awareness/aidl --structured --stability vintf --out out/soong/.intermediates/hardware/interfaces/automotive/occupant_awarene
+[817/19534] export JAVA_HOME=prebuilts/jdk/jdk25/linux-x86; prebuilts/build-tools/path/linux-x86/rm -f  out/soong/.intermediates/hardware/interfaces/automotive/remoteaccess/android.hardware.automotive.remoteaccess_interface/has_development && out/host/linux-x86/bin/aidl --checkapi=equal --stability vintf hardware/interfaces/automotive/remoteaccess/aidl_api/android.hardware.automotive.remoteaccess/2 out/soong/.intermediates/hardware/interfaces/automotive/remoteaccess/android.hardware.automotive.remoteaccess_interface/dump 2> /dev/null || ( echo "Interface android.hardware.automotive.remoteacces
+[818/19534] AIDL metadata: out/soong/.intermediates/system/tools/aidl/build/aidl_metadata_json/metadata_android.hardware.automotive.remoteaccess
+[819/19534] export JAVA_HOME=prebuilts/jdk/jdk25/linux-x86; prebuilts/build-tools/path/linux-x86/rm -f  out/soong/.intermediates/hardware/interfaces/automotive/occupant_awareness/aidl/android.hardware.automotive.occupant_awareness_interface/has_development && out/host/linux-x86/bin/aidl --checkapi=equal --stability vintf hardware/interfaces/automotive/occupant_awareness/aidl/aidl_api/android.hardware.automotive.occupant_awareness/1 out/soong/.intermediates/hardware/interfaces/automotive/occupant_awareness/aidl/android.hardware.automotive.occupant_awareness_interface/dump 2> /dev/null || ( echo
+[820/19534] AIDL metadata: out/soong/.intermediates/system/tools/aidl/build/aidl_metadata_json/metadata_android.hardware.automotive.occupant_awareness
+[821/19534] AIDL CHECK API: hardware/interfaces/automotive/vehicle/aidl_property/aidl_api/android.hardware.automotive.vehicle.property/2 against hardware/interfaces/automotive/vehicle/aidl_property/aidl_api/android.hardware.automotive.vehicle.property/1
+[822/19534] //hardware/interfaces/automotive/vehicle/aidl_property:android.hardware.automotive.vehicle.property_interface export types for android.hardware.automotive.vehicle.property/4
+[823/19534] AIDL CHECK API: hardware/interfaces/automotive/vehicle/aidl/aidl_api/android.hardware.automotive.vehicle/2 against hardware/interfaces/automotive/vehicle/aidl/aidl_api/android.hardware.automotive.vehicle/1
+[824/19534] AIDL CHECK API: hardware/interfaces/automotive/vehicle/aidl_property/aidl_api/android.hardware.automotive.vehicle.property/4 against hardware/interfaces/automotive/vehicle/aidl_property/aidl_api/android.hardware.automotive.vehicle.property/3
+----GREP----
+8736:[8611/19534] //external/rust/android-crates-io/crates/thiserror:libthiserror cp out
+8737-[8612/19534] //frameworks/proto_logging/stats:libstats_proto_host protoc atoms/xr/recorder/xr_recorder_extension_atoms.proto [linux_glibc]
+8738:[8613/19534] //external/rust/android-crates-io/crates/thiserror:libthiserror cp out
+8739:[8614/19534] //external/rust/android-crates-io/crates/thiserror:libthiserror raw libthiserror.dylib.so.soong_deps
+8740:[8615/19534] //external/rust/android-crates-io/crates/thiserror:libthiserror raw libthiserror.rlib.soong_deps
+8741-[8616/19534] //external/rust/android-crates-io/crates/tinyvec:libtinyvec raw libtinyvec.rlib.soong_deps
+8742-[8617/19534] //external/rust/android-crates-io/crates/tinyvec_macros:libtinyvec_macros raw libtinyvec_macros.rlib.soong_deps
+8743-[8618/19534] //external/rust/android-crates-io/crates/tinyvec_macros:libtinyvec_macros rustc src/lib.rs
+--
+9205:[9080/19534] //external/rust/android-crates-io/crates/thiserror:libthiserror rustc src/lib.rs
+9206-[9081/19534] //frameworks/proto_logging/stats:libstats_proto_host clang++ proto/frameworks/proto_logging/stats/atoms/wearsysui/wearsysui_extension_atoms.pb.cc [linux_glibc]
+9207-[9082/19534] //frameworks/proto_logging/stats:libstats_proto_host clang++ proto/frameworks/proto_logging/stats/attribution_node.pb.cc [linux_glibc]
+9208-[9083/19534] //external/rust/android-crates-io/crates/strsim:libstrsim rustc src/lib.rs
+--
+9218:[9093/19534] //external/rust/android-crates-io/crates/thiserror:libthiserror strip libthiserror.dylib.so
+9219-[9094/19534] Install: out/target/product/vsoc_x86_64_only/system/lib64/libthiserror.dylib.so
+9220-[9095/19534] Install: out/target/product/vsoc_x86_64_only/system/lib64/libcxx.dylib.so
+9221:[9096/19534] //external/rust/android-crates-io/crates/thiserror:libthiserror rustc src/lib.rs
+9222-[9097/19534] Install: out/target/product/vsoc_x86_64_only/system/lib64/libcommand_fds.dylib.so
+9223-[9098/19534] Install: out/target/product/vsoc_x86_64_only/system/lib64/libkobject_uevent.dylib.so
+9224-[9099/19534] //frameworks/proto_logging/stats:libstats_proto_host clang++ proto/frameworks/proto_logging/stats/atoms/wifi/wifi_extension_atoms.pb.cc [linux_glibc]
+--
+11007:[10882/19534] //external/rust/android-crates-io/crates/thiserror:copy_thiserror_build_out license metadata
+11008-[10883/19534] //libcore:core-luni-resources license metadata
+11009-[10884/19534] //libcore:core-ojluni-resources license metadata
+11010-[10885/19534] //libcore:core_lambda_jarjar_rules_files license metadata
+--
+11126:[11001/19534] //external/rust/android-crates-io/crates/thiserror:libthiserror license metadata [linux_glibc]
+11127-[11002/19534] //external/rust/android-crates-io/crates/bytes:libbytes license metadata [linux_glibc]
+11128-[11003/19534] //build/make/tools/aconfig/aconfig_storage_read_api:libcxx_aconfig_storage_read_api_bridge_header license metadata
+11129-[11004/19534] //external/rust/cxx:libcxx license metadata [linux_glibc]
+--
+14506:Error: Could not create the Java Virtual Machine.
+14507:Error: A fatal exception has occurred. Program will exit.
+14508-[14269/19534] //sdk/annotations:annotations javac [linux_glibc common]
+14509-warning: [options] location of system modules is not set in conjunction with -source 21
+14510-  not setting the location of system modules may lead to class files that cannot run on JDK 21
+--
+14543:Error: Could not create the Java Virtual Machine.
+14544:Error: A fatal exception has occurred. Program will exit.
+14545-[14277/19534] //frameworks/base/tools/codegen:codegen-version-info kotlinc [linux_glibc common]
+14546-FAILED: out/soong/.intermediates/frameworks/base/tools/codegen/codegen-version-info/linux_glibc_common/kotlin/codegen-version-info.jar out/soong/.intermediates/frameworks/base/tools/codegen/codegen-version-info/linux_glibc_common/kotlin_headers/codegen-version-info.jar out/soong/.intermediates/frameworks/base/tools/codegen/codegen-version-info/linux_glibc_common/kotlin/codegen-version-info.pc_state 
+14547-out/host/linux-x86/bin/find_input_delta --target "out/soong/.intermediates/frameworks/base/tools/codegen/codegen-version-info/linux_glibc_common/kotlin/codegen-version-info.jar" --inputs_file "out/soong/.intermediates/frameworks/base/tools/codegen/codegen-version-info/linux_glibc_common/kotlin/codegen-version-info.jar.rsp" --new_state "out/soong/.intermediates/frameworks/base/tools/codegen/codegen-version-info/linux_glibc_common/kotlin/codegen-version-info.pc_state.new" --prior_state "out/soong/.intermediates/frameworks/base/tools/codegen/codegen-version-info/linux_glibc_common/kotlin/co
+--
+14549:Error: Could not create the Java Virtual Machine.
+14550:Error: A fatal exception has occurred. Program will exit.
+14551-[14278/19534] //tools/apksig:apksig javac [linux_glibc common]
+14552-[14279/19534] //external/error_prone:error_prone_annotations javac [linux_glibc common]
+14553-warning: [options] location of system modules is not set in conjunction with -source 11
+--
+14640:Error: Could not create the Java Virtual Machine.
+14641:Error: A fatal exception has occurred. Program will exit.
+14642-[14298/19534] //external/kotlinx.coroutines:kotlinx-coroutines-android-annotation-stubs javac [linux_glibc common]
+14643-warning: [options] location of system modules is not set in conjunction with -source 21
+14644-  not setting the location of system modules may lead to class files that cannot run on JDK 21
+--
+14654:Error: Could not create the Java Virtual Machine.
+14655:Error: A fatal exception has occurred. Program will exit.
+14656-[14303/19534] //external/protobuf:libprotobuf-java-nano javac [common]
+14657-[14304/19534] //packages/modules/common/java/com/android/modules/annotation:modules-annotation-minsdk javac [common apex31]
+14658-[14305/19534] //external/protobuf:libprotobuf-java-lite javac [linux_glibc common]
+--
+14812:Error: LinkageError occurred while loading main class Munge
+14813:	java.lang.UnsupportedClassVersionError: Munge has been compiled by a more recent version of the Java Runtime (class file version 65.0), this version of the Java Runtime only recognizes class file versions up to 61.0
+14814-exit status 1
+14815-[14382/19534] out/host/linux-x86/bin/zip2zip -i out/soong/.intermediates/external/ow2-asm/ow2-asm-tree/linux_glibc_common/javac/ow2-asm-tree.jar -o out/soong/.intermediates/external/ow2-asm/ow2-asm-tree/linux_glibc_common/local-javac-header/ow2-asm-tree.jar -x 'META-INF/services/**/*'
+14816-[14383/19534] //frameworks/libs/systemui/monet/host:monet-host javac [linux_glibc common]
+--
+14826:Error: Could not create the Java Virtual Machine.
+14827:Error: A fatal exception has occurred. Program will exit.
+14828-[14386/19534] out/host/linux-x86/bin/zip2zip -i out/soong/.intermediates/external/pcollections/pcollections/linux_glibc_common/javac/pcollections.jar -o out/soong/.intermediates/external/pcollections/pcollections/linux_glibc_common/local-javac-header/pcollections.jar -x 'META-INF/services/**/*'
+14829-[14387/19534] //external/ow2-asm:ow2-asm-analysis javac [linux_glibc common]
+14830-warning: [options] location of system modules is not set in conjunction with -source 21
+--
+14851:Error: Could not create the Java Virtual Machine.
+14852:Error: A fatal exception has occurred. Program will exit.
+14853-[14394/19534] //external/jarjar:jarjar javac [linux_glibc common]
+14854-warning: [options] location of system modules is not set in conjunction with -source 21
+14855-  not setting the location of system modules may lead to class files that cannot run on JDK 21
+--
+15032:Error: Could not create the Java Virtual Machine.
+15033:Error: A fatal exception has occurred. Program will exit.
+15034-[14498/19534] //system/libvintf:libvintf link libvintf.so [linux_glibc]
+15035-[14499/19534] //system/libvintf:libvintf generate toc libvintf.so [linux_glibc]
+15036-[14500/19534] //system/libvintf:libvintf copy libvintf.so [linux_glibc]
+--
+15051:Error: Could not create the Java Virtual Machine.
+15052:Error: A fatal exception has occurred. Program will exit.
+15053-[14512/19534] //tools/strictdeps/java:soong_java_strict_deps_plugin_lib javac [linux_glibc common]
+15054-warning: [options] location of system modules is not set in conjunction with -source 21
+15055-  not setting the location of system modules may lead to class files that cannot run on JDK 21
+--
+15273:Error: Could not create the Java Virtual Machine.
+15274:Error: A fatal exception has occurred. Program will exit.
+15275-ninja: build stopped: cannot make progress due to previous errors.
+----TAIL----
+[14573/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/loader/loader/1.2.0-rc01:androidx.loader_loader unzip AAR [common]
+[14574/19534] //prebuilts/misc/common/androidx-media3:androidx.media3.media3-container-nodeps unzip AAR [common apex31]
+[14575/19534] //prebuilts/misc/common/androidx-media3:androidx.media3.media3-common-nodeps unzip AAR [common apex31]
+[14576/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/lifecycle/lifecycle-viewmodel-android/2.12.0-alpha03:androidx.lifecycle_lifecycle-viewmodel aapt2 link [common]
+[14577/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/lifecycle/lifecycle-viewmodel-android/2.12.0-alpha03:androidx.lifecycle_lifecycle-viewmodel merge assets from dependencies [common]
+[14578/19534] //prebuilts/misc/common/androidx-media3:androidx.media3.media3-decoder-nodeps unzip AAR [common apex31]
+[14579/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/navigationevent/navigationevent-android/1.2.0-alpha04:androidx.navigationevent_navigationevent unzip AAR [common]
+[14580/19534] //prebuilts/misc/common/androidx-media3:androidx.media3.media3-extractor-nodeps unzip AAR [common apex31]
+[14581/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/navigationevent/navigationevent-android/1.2.0-alpha04:androidx.navigationevent_navigationevent aapt2 compile zip [common]
+[14582/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/lifecycle/lifecycle-viewmodel-ktx/2.12.0-alpha03:androidx.lifecycle_lifecycle-viewmodel-ktx aapt2 link [common]
+[14583/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/profileinstaller/profileinstaller/1.5.0-alpha01:androidx.profileinstaller_profileinstaller unzip AAR [common]
+[14584/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/lifecycle/lifecycle-viewmodel-ktx/2.12.0-alpha03:androidx.lifecycle_lifecycle-viewmodel-ktx merge assets from dependencies [common]
+[14585/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/profileinstaller/profileinstaller/1.5.0-alpha01:androidx.profileinstaller_profileinstaller aapt2 compile zip [common]
+[14586/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/savedstate/savedstate-android/1.6.0-alpha02:androidx.savedstate_savedstate aapt2 compile zip [common]
+[14587/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/savedstate/savedstate-android/1.6.0-alpha02:androidx.savedstate_savedstate unzip AAR [common]
+[14588/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/navigationevent/navigationevent-android/1.2.0-alpha04:androidx.navigationevent_navigationevent aapt2 link [common]
+[14589/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/savedstate/savedstate-ktx/1.6.0-alpha02:androidx.savedstate_savedstate-ktx unzip AAR [common]
+[14590/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/savedstate/savedstate-ktx/1.6.0-alpha02:androidx.savedstate_savedstate-ktx aapt2 compile zip [common]
+[14591/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/navigationevent/navigationevent-android/1.2.0-alpha04:androidx.navigationevent_navigationevent merge assets from dependencies [common]
+[14592/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/startup/startup-runtime/1.2.0-alpha02:androidx.startup_startup-runtime aapt2 compile zip [common]
+[14593/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/startup/startup-runtime/1.2.0-alpha02:androidx.startup_startup-runtime unzip AAR [common]
+[14594/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/tracing/tracing-android/2.1.0-alpha01:androidx.tracing_tracing aapt2 compile zip [common]
+[14595/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/tracing/tracing-android/2.1.0-alpha01:androidx.tracing_tracing unzip AAR [common]
+[14596/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/vectordrawable/vectordrawable/1.2.0:androidx.vectordrawable_vectordrawable aapt2 compile zip [common]
+[14597/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/vectordrawable/vectordrawable/1.2.0:androidx.vectordrawable_vectordrawable unzip AAR [common]
+[14598/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/vectordrawable/vectordrawable-animated/1.2.0:androidx.vectordrawable_vectordrawable-animated aapt2 compile zip [common]
+[14599/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/vectordrawable/vectordrawable-animated/1.2.0:androidx.vectordrawable_vectordrawable-animated unzip AAR [common]
+[14600/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/versionedparcelable/versionedparcelable/1.2.0-rc01:androidx.versionedparcelable_versionedparcelable aapt2 compile zip [common]
+[14601/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/versionedparcelable/versionedparcelable/1.2.0-rc01:androidx.versionedparcelable_versionedparcelable unzip AAR [common]
+[14602/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/viewpager/viewpager/1.1.0-alpha02:androidx.viewpager_viewpager unzip AAR [common]
+[14603/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/tracing/tracing-android/2.1.0-alpha01:androidx.tracing_tracing aapt2 link [common]
+[14604/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/viewpager/viewpager/1.1.0-alpha02:androidx.viewpager_viewpager aapt2 compile zip [common]
+[14605/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/startup/startup-runtime/1.2.0-alpha02:androidx.startup_startup-runtime aapt2 link [common]
+[14606/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/startup/startup-runtime/1.2.0-alpha02:androidx.startup_startup-runtime merge assets from dependencies [common]
+[14607/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/versionedparcelable/versionedparcelable/1.2.0-rc01:androidx.versionedparcelable_versionedparcelable aapt2 link [common]
+[14608/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/profileinstaller/profileinstaller/1.5.0-alpha01:androidx.profileinstaller_profileinstaller aapt2 link [common]
+[14609/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/profileinstaller/profileinstaller/1.5.0-alpha01:androidx.profileinstaller_profileinstaller merge assets from dependencies [common]
+[14610/19534] //frameworks/base:framework-javastream-protos merge shards
+[14611/19534] //frameworks/base/core/res:framework-res aapt2 compile zip [common]
+[14612/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/lifecycle/lifecycle-runtime-android/2.12.0-alpha03:androidx.lifecycle_lifecycle-runtime aapt2 link [common]
+[14613/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/lifecycle/lifecycle-runtime-android/2.12.0-alpha03:androidx.lifecycle_lifecycle-runtime merge assets from dependencies [common]
+[14614/19534] //external/perfetto:perfetto_trace_javastream_protos merge shards
+[14615/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/core/core/1.20.0-alpha01:androidx.core_core aapt2 link [common]
+[14616/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/core/core/1.20.0-alpha01:androidx.core_core merge assets from dependencies [common]
+[14617/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/lifecycle/lifecycle-process/2.12.0-alpha03:androidx.lifecycle_lifecycle-process aapt2 link [common]
+[14618/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/core/core-ktx/1.20.0-alpha01:androidx.core_core-ktx aapt2 link [common]
+[14619/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/core/core-ktx/1.20.0-alpha01:androidx.core_core-ktx merge assets from dependencies [common]
+[14620/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/lifecycle/lifecycle-process/2.12.0-alpha03:androidx.lifecycle_lifecycle-process merge assets from dependencies [common]
+[14621/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/customview/customview/1.2.0-beta01:androidx.customview_customview aapt2 link [common]
+[14622/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/customview/customview/1.2.0-beta01:androidx.customview_customview merge assets from dependencies [common]
+[14623/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/emoji2/emoji2/1.7.0-alpha01:androidx.emoji2_emoji2 aapt2 link [common]
+[14624/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/emoji2/emoji2/1.7.0-alpha01:androidx.emoji2_emoji2 merge assets from dependencies [common]
+[14625/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/emoji2/emoji2-views-helper/1.7.0-alpha01:androidx.emoji2_emoji2-views-helper aapt2 link [common]
+[14626/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/emoji2/emoji2-views-helper/1.7.0-alpha01:androidx.emoji2_emoji2-views-helper merge assets from dependencies [common]
+[14627/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/drawerlayout/drawerlayout/1.3.0-alpha01:androidx.drawerlayout_drawerlayout aapt2 link [common]
+[14628/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/drawerlayout/drawerlayout/1.3.0-alpha01:androidx.drawerlayout_drawerlayout merge assets from dependencies [common]
+[14629/19534] //libcore:core_oj_api_files merge shards
+[14630/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/lifecycle/lifecycle-runtime-ktx-android/2.12.0-alpha03:androidx.lifecycle_lifecycle-runtime-ktx aapt2 link [common]
+[14631/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/loader/loader/1.2.0-rc01:androidx.loader_loader aapt2 link [common]
+[14632/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/loader/loader/1.2.0-rc01:androidx.loader_loader merge assets from dependencies [common]
+[14633/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/lifecycle/lifecycle-runtime-ktx-android/2.12.0-alpha03:androidx.lifecycle_lifecycle-runtime-ktx merge assets from dependencies [common]
+[14634/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/savedstate/savedstate-android/1.6.0-alpha02:androidx.savedstate_savedstate aapt2 link [common]
+[14635/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/viewpager/viewpager/1.1.0-alpha02:androidx.viewpager_viewpager aapt2 link [common]
+[14636/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/savedstate/savedstate-android/1.6.0-alpha02:androidx.savedstate_savedstate merge assets from dependencies [common]
+[14637/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/vectordrawable/vectordrawable/1.2.0:androidx.vectordrawable_vectordrawable aapt2 link [common]
+[14638/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/viewpager/viewpager/1.1.0-alpha02:androidx.viewpager_viewpager merge assets from dependencies [common]
+[14639/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/vectordrawable/vectordrawable/1.2.0:androidx.vectordrawable_vectordrawable merge assets from dependencies [common]
+[14640/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/lifecycle/lifecycle-viewmodel-savedstate-android/2.12.0-alpha03:androidx.lifecycle_lifecycle-viewmodel-savedstate aapt2 link [common]
+[14641/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/savedstate/savedstate-ktx/1.6.0-alpha02:androidx.savedstate_savedstate-ktx aapt2 link [common]
+[14642/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/vectordrawable/vectordrawable-animated/1.2.0:androidx.vectordrawable_vectordrawable-animated aapt2 link [common]
+[14643/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/lifecycle/lifecycle-viewmodel-savedstate-android/2.12.0-alpha03:androidx.lifecycle_lifecycle-viewmodel-savedstate merge assets from dependencies [common]
+[14644/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/savedstate/savedstate-ktx/1.6.0-alpha02:androidx.savedstate_savedstate-ktx merge assets from dependencies [common]
+[14645/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/vectordrawable/vectordrawable-animated/1.2.0:androidx.vectordrawable_vectordrawable-animated merge assets from dependencies [common]
+[14646/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/activity/activity/1.14.0-alpha02:androidx.activity_activity aapt2 link [common]
+[14647/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/activity/activity/1.14.0-alpha02:androidx.activity_activity merge assets from dependencies [common]
+[14648/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/activity/activity-ktx/1.14.0-alpha02:androidx.activity_activity-ktx aapt2 link [common]
+[14649/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/activity/activity-ktx/1.14.0-alpha02:androidx.activity_activity-ktx merge assets from dependencies [common]
+[14650/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/appcompat/appcompat-resources/1.8.0-rc01:androidx.appcompat_appcompat-resources aapt2 link [common]
+[14651/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/appcompat/appcompat-resources/1.8.0-rc01:androidx.appcompat_appcompat-resources merge assets from dependencies [common]
+[14652/19534] //packages/modules/AppSearch/safeparcel-processor:safeparcel-annotation-processor for resources [linux_glibc common]
+[14653/19534] //tools/platform-compat/java/android/processor/compat/unsupportedappusage:unsupportedappusage-annotation-processor for resources [linux_glibc common]
+[14654/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/fragment/fragment/1.10.0-alpha01:androidx.fragment_fragment aapt2 link [common]
+[14655/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/fragment/fragment/1.10.0-alpha01:androidx.fragment_fragment merge assets from dependencies [common]
+[14656/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/appcompat/appcompat/1.8.0-rc01:androidx.appcompat_appcompat aapt2 link [common]
+[14657/19534] //prebuilts/sdk/current/androidx/m2repository/androidx/appcompat/appcompat/1.8.0-rc01:androidx.appcompat_appcompat merge assets from dependencies [common]
+[14658/19534] //frameworks/base/tools/processors/property_cache:android.multiuser.flags-aconfig-java-host javac [linux_glibc common]
+warning: [options] location of system modules is not set in conjunction with -source 21
+  not setting the location of system modules may lead to class files that cannot run on JDK 21
+    --release 21 is recommended instead of -source 21 -target 21 because it sets the location of system modules automatically
+1 warning
+[14659/19534] out/host/linux-x86/bin/zip2zip -i out/soong/.intermediates/frameworks/base/tools/processors/property_cache/android.multiuser.flags-aconfig-java-host/linux_glibc_common/javac/android.multiuser.flags-aconfig-java-host.jar -o out/soong/.intermediates/frameworks/base/tools/processors/property_cache/android.multiuser.flags-aconfig-java-host/linux_glibc_common/local-javac-header/android.multiuser.flags-aconfig-java-host.jar -x 'META-INF/services/**/*'
+[14660/19534] //external/turbine:turbine javac [linux_glibc common]
+warning: [options] location of system modules is not set in conjunction with -source 21
+  not setting the location of system modules may lead to class files that cannot run on JDK 21
+    --release 21 is recommended instead of -source 21 -target 21 because it sets the location of system modules automatically
+1 warning
+[14661/19534] //external/turbine:turbine for javac [linux_glibc common]
+[14662/19534] Install: out/host/linux-x86/framework/turbine.jar
+[14663/19534] //external/protobuf:libprotobuf-java-nano turbine [common]
+[14664/19534] //external/libphonenumber:libphonenumber-nogeocoder turbine [common]
+[14665/19534] //packages/modules/Uwb/service/support_lib:com.uwb.support.multichip turbine [common]
+[14666/19534] //packages/modules/Uwb/service/support_lib:com.uwb.support.base turbine [common]
+[14667/19534] //packages/modules/common/java/com/android/modules/annotation:modules-annotation-minsdk turbine [common apex31]
+[14668/19534] //frameworks/base/proto:framework-protos turbine [common]
+[14669/19534] //frameworks/base/proto:framework-protos for turbine [common]
+[14670/19534] //packages/modules/Uwb/service/support_lib:com.uwb.support.fira turbine [common]
+[14671/19534] //frameworks/base/proto:framework-protos jarjar [common]
+[14672/19534] //packages/modules/Uwb/service/support_lib:com.uwb.support.dltdoa turbine [common]
+[14673/19534] //frameworks/base/proto:framework-protos javac [common]
+[14674/19534] //frameworks/base/proto:framework-protos for javac [common]
+[14675/19534] //frameworks/base/proto/tracing:frameworks-base-tracing-winscope-lite-java-protos javac [linux_glibc common]
+warning: [options] location of system modules is not set in conjunction with -source 21
+  not setting the location of system modules may lead to class files that cannot run on JDK 21
+    --release 21 is recommended instead of -source 21 -target 21 because it sets the location of system modules automatically
+1 warning
+[14676/19534] //frameworks/base/proto/tracing:frameworks-base-tracing-winscope-lite-java-protos for javac [linux_glibc common]
+[14677/19534] //build/make/tools/releasetools:ota_metadata_proto_java turbine [common]
+[14678/19534] //build/make/tools/releasetools:ota_metadata_proto_java for turbine [common]
+[14679/19534] //frameworks/base/proto:framework-protos jarjar [common]
+[14680/19534] //packages/modules/Uwb/service/support_lib:com.uwb.support.dltdoa javac [common]
+[14681/19534] //build/make/tools/releasetools:ota_metadata_proto_java jarjar [common]
+[14682/19534] //packages/modules/Uwb/service/support_lib:com.uwb.support.fira javac [common]
+[14683/19534] //tools/metalava:stub-annotations turbine [common]
+[14684/19534] //tools/metalava:stub-annotations for turbine [common]
+[14685/19534] //build/make/tools/releasetools:ota_metadata_proto_java javac [common]
+[14686/19534] //build/make/tools/releasetools:ota_metadata_proto_java for javac [common]
+[14687/19534] //build/make/tools/releasetools:ota_metadata_proto_java jarjar [common]
+[14688/19534] //external/error_prone:error_prone_core javac [linux_glibc common]
+warning: [options] location of system modules is not set in conjunction with -source 21
+  not setting the location of system modules may lead to class files that cannot run on JDK 21
+    --release 21 is recommended instead of -source 21 -target 21 because it sets the location of system modules automatically
+1 warning
+[14689/19534] out/host/linux-x86/bin/zip2zip -i out/soong/.intermediates/external/error_prone/error_prone_core/linux_glibc_common/javac/error_prone_core.jar -o out/soong/.intermediates/external/error_prone/error_prone_core/linux_glibc_common/local-javac-header/error_prone_core.jar -x 'META-INF/services/**/*'
+[14690/19534] //external/error_prone:error_prone_plugin for resources [linux_glibc common]
+[14691/19534] //frameworks/base/proto/tracing:frameworks-base-tracing-winscope-lite-java-protos jarjar [linux_glibc common]
+[14692/19534] //frameworks/base/errorprone:error_prone_android_framework_lib javac [linux_glibc common]
+warning: [options] location of system modules is not set in conjunction with -source 21
+  not setting the location of system modules may lead to class files that cannot run on JDK 21
+    --release 21 is recommended instead of -source 21 -target 21 because it sets the location of system modules automatically
+1 warning
+[14693/19534] //frameworks/base/errorprone:error_prone_android_framework for resources [linux_glibc common]
+[14694/19534] //frameworks/base/tools/protologtool:protologtool-protos jarjar [linux_glibc common]
+[14695/19534] out/host/linux-x86/bin/zip2zip -i out/soong/.intermediates/frameworks/base/tools/protologtool/protologtool-protos/linux_glibc_common/jarjar/protologtool-protos.jar -o out/soong/.intermediates/frameworks/base/tools/protologtool/protologtool-protos/linux_glibc_common/local-javac-header/protologtool-protos.jar -x 'META-INF/services/**/*'
+[14696/19534] //frameworks/base/tools/protologtool:protologtool-lib kotlinc [linux_glibc common]
+FAILED: out/soong/.intermediates/frameworks/base/tools/protologtool/protologtool-lib/linux_glibc_common/kotlin/protologtool-lib.jar out/soong/.intermediates/frameworks/base/tools/protologtool/protologtool-lib/linux_glibc_common/kotlin_headers/protologtool-lib.jar out/soong/.intermediates/frameworks/base/tools/protologtool/protologtool-lib/linux_glibc_common/kotlin/protologtool-lib.pc_state 
+out/host/linux-x86/bin/find_input_delta --target "out/soong/.intermediates/frameworks/base/tools/protologtool/protologtool-lib/linux_glibc_common/kotlin/protologtool-lib.jar" --inputs_file "out/soong/.intermediates/frameworks/base/tools/protologtool/protologtool-lib/linux_glibc_common/kotlin/protologtool-lib.jar.rsp" --new_state "out/soong/.intermediates/frameworks/base/tools/protologtool/protologtool-lib/linux_glibc_common/kotlin/protologtool-lib.pc_state.new" --prior_state "out/soong/.intermediates/frameworks/base/tools/protologtool/protologtool-lib/linux_glibc_common/kotlin/protologtool-lib
+Unrecognized option: --sun-misc-unsafe-memory-access=allow
+Error: Could not create the Java Virtual Machine.
+Error: A fatal exception has occurred. Program will exit.
+ninja: build stopped: cannot make progress due to previous errors.
