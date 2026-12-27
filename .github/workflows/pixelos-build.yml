@@ -108,7 +108,7 @@ jobs:
         if [ -n "$n" ]; then
           sudo swapoff /aosp/swap; sudo rm -f /aosp/swap
           sudo btrfs filesystem mkswapfile --size 8g /aosp/swap && sudo swapon /aosp/swap
-          printf '%s\n' 'cd /aosp' "timeout 290m prebuilts/build-tools/linux-x86/bin/ninja -f $n -j6 -k 0 libc libbase liblog libcutils libutils libbinder" > /tmp/b.sh
+          printf '%s\n' 'cd /aosp' 'J=$(ls -d $PWD/prebuilts/jdk/jdk*/linux-x86 | sort -V | tail -1)' 'export JAVA_HOME=$J ANDROID_JAVA_HOME=$J PATH=$J/bin:$PATH' 'java -version' "timeout 290m prebuilts/build-tools/linux-x86/bin/ninja -f $n -j6 -k 0 libc libbase liblog libcutils libutils libbinder" > /tmp/b.sh
         fi
         touch /tmp/b.log
         ( while sleep 120; do free -h | sed -n '2,3p'; df -h /aosp | tail -1; tail -n1 /tmp/b.log; done ) &
@@ -244,7 +244,7 @@ jobs:
         if [ -n "$n" ]; then
           sudo swapoff /aosp/swap; sudo rm -f /aosp/swap
           sudo btrfs filesystem mkswapfile --size 8g /aosp/swap && sudo swapon /aosp/swap
-          printf '%s\n' 'cd /aosp' "timeout 290m prebuilts/build-tools/linux-x86/bin/ninja -f $n -j6 -k 0 framework-minus-apex services" > /tmp/b.sh
+          printf '%s\n' 'cd /aosp' 'J=$(ls -d $PWD/prebuilts/jdk/jdk*/linux-x86 | sort -V | tail -1)' 'export JAVA_HOME=$J ANDROID_JAVA_HOME=$J PATH=$J/bin:$PATH' 'java -version' "timeout 290m prebuilts/build-tools/linux-x86/bin/ninja -f $n -j6 -k 0 framework-minus-apex services" > /tmp/b.sh
         fi
         touch /tmp/b.log
         ( while sleep 120; do free -h | sed -n '2,3p'; df -h /aosp | tail -1; tail -n1 /tmp/b.log; done ) &
@@ -381,7 +381,7 @@ jobs:
         if [ -n "$n" ]; then
           sudo swapoff /aosp/swap; sudo rm -f /aosp/swap
           sudo btrfs filesystem mkswapfile --size 8g /aosp/swap && sudo swapon /aosp/swap
-          printf '%s\n' 'cd /aosp' "timeout 290m prebuilts/build-tools/linux-x86/bin/ninja -f $n -j6 -k 0 SystemUI Settings" > /tmp/b.sh
+          printf '%s\n' 'cd /aosp' 'J=$(ls -d $PWD/prebuilts/jdk/jdk*/linux-x86 | sort -V | tail -1)' 'export JAVA_HOME=$J ANDROID_JAVA_HOME=$J PATH=$J/bin:$PATH' 'java -version' "timeout 290m prebuilts/build-tools/linux-x86/bin/ninja -f $n -j6 -k 0 SystemUI Settings" > /tmp/b.sh
         fi
         touch /tmp/b.log
         ( while sleep 120; do free -h | sed -n '2,3p'; df -h /aosp | tail -1; tail -n1 /tmp/b.log; done ) &
@@ -518,7 +518,7 @@ jobs:
         if [ -n "$n" ]; then
           sudo swapoff /aosp/swap; sudo rm -f /aosp/swap
           sudo btrfs filesystem mkswapfile --size 8g /aosp/swap && sudo swapon /aosp/swap
-          printf '%s\n' 'cd /aosp' "timeout 290m prebuilts/build-tools/linux-x86/bin/ninja -f $n -j6 -k 0 droid superimage" > /tmp/b.sh
+          printf '%s\n' 'cd /aosp' 'J=$(ls -d $PWD/prebuilts/jdk/jdk*/linux-x86 | sort -V | tail -1)' 'export JAVA_HOME=$J ANDROID_JAVA_HOME=$J PATH=$J/bin:$PATH' 'java -version' "timeout 290m prebuilts/build-tools/linux-x86/bin/ninja -f $n -j6 -k 0 droid superimage" > /tmp/b.sh
         fi
         touch /tmp/b.log
         ( while sleep 120; do free -h | sed -n '2,3p'; df -h /aosp | tail -1; tail -n1 /tmp/b.log; done ) &
