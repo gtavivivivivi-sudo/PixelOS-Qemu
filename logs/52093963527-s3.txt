@@ -1,0 +1,213 @@
+[76/8033] //external/error_prone:error_prone_core protoc [linux_glibc common]
+[77/8033] //packages/modules/Connectivity/framework:framework-connectivity-javastream-protos protoc [common]
+[78/8033] //packages/modules/Connectivity/framework:framework-connectivity-javastream-protos protoc [common apex31]
+[79/8033] HIDL java-constants: hardware/interfaces/wifi/1.0/types.hal hardware/interfaces/wifi/1.0/IWifi.hal hardware/interfaces/wifi/1.0/IWifiApIface.hal hardware/interfaces/wifi/1.0/IWifiChip.hal hardware/interfaces/wifi/1.0/IWifiChipEventCallback.hal hardware/interfaces/wifi/1.0/IWifiEventCallback.hal hardware/interfaces/wifi/1.0/IWifiIface.hal hardware/interfaces/wifi/1.0/IWifiNanIface.hal hardware/interfaces/wifi/1.0/IWifiNanIfaceEventCallback.hal hardware/interfaces/wifi/1.0/IWifiP2pIface.hal hardware/interfaces/wifi/1.0/IWifiRttController.hal hardware/interfaces/wifi/1.0/IWifiRttControl
+[80/8033] //frameworks/base/proto:framework-protos protoc [common]
+[81/8033] //frameworks/base/proto/tracing:frameworks-base-tracing-winscope-lite-java-protos protoc 1 [linux_glibc common]
+[82/8033] //frameworks/base/proto/tracing:frameworks-base-tracing-winscope-lite-java-protos protoc 0 [linux_glibc common]
+[83/8033] //frameworks/base/tools/aapt2:libaapt2 protoc ApkInfo.proto [linux_glibc]
+[84/8033] //frameworks/base/tools/aapt2:libaapt2 protoc Configuration.proto [linux_glibc]
+[85/8033] //frameworks/base/tools/aapt2:libaapt2 protoc Resources.proto [linux_glibc]
+[86/8033] //frameworks/base/tools/aapt2:libaapt2 protoc ResourceMetadata.proto [linux_glibc]
+[87/8033] //frameworks/base/tools/aapt2:libaapt2 protoc ResourcesInternal.proto [linux_glibc]
+[88/8033] //build/make/tools/aconfig/aconfig_protos:libaconfig_java_proto_lite protoc [common]
+[89/8033] //build/make/tools/aconfig/aconfig_protos:libaconfig_java_proto_nano protoc [common]
+[90/8033] //build/make/tools/aconfig/aconfig_protos:libaconfig_rust_proto protoc [linux_glibc]
+[91/8033] //frameworks/base/tools/codegen:codegen-version-info kotlinc [linux_glibc common]
+[92/8033] out/host/linux-x86/bin/zip2zip -i out/soong/.intermediates/frameworks/base/tools/codegen/codegen-version-info/linux_glibc_common/kotlin/codegen-version-info.jar -o out/soong/.intermediates/frameworks/base/tools/codegen/codegen-version-info/linux_glibc_common/local-javac-header/codegen-version-info.jar -x 'META-INF/services/**/*'
+[93/8033] //build/make/tools/aconfig/aconfig_storage_file:libaconfig_storage_protos protoc
+[94/8033] //frameworks/base/tools/processors/immutability:ImmutabilityAnnotationProcessorHostLibrary kotlinc [linux_glibc common]
+[95/8033] //frameworks/base/tools/processors/immutability:ImmutabilityAnnotationProcessorHostLibrary javac [linux_glibc common]
+warning: [options] location of system modules is not set in conjunction with -source 21
+  not setting the location of system modules may lead to class files that cannot run on JDK 21
+    --release 21 is recommended instead of -source 21 -target 21 because it sets the location of system modules automatically
+1 warning
+[96/8033] //frameworks/base/tools/processors/immutability:ImmutabilityAnnotationProcessor for javac [linux_glibc common]
+[97/8033] //build/make/tools/aconfig/aconfig_storage_file:libaconfig_storage_protos protoc [linux_glibc]
+[98/8033] //build/make/tools/aconfig/aconfig_protos:libaconfig_rust_proto rustc mod_aconfig_rust_proto.rs [linux_glibc]
+[99/8033] //build/make/tools/aconfig/aconfig_protos:libaconfig_protos clippy src/lib.rs [linux_glibc]
+[100/8033] //build/make/tools/aconfig/aconfig_storage_file:libaconfig_storage_protos rustc mod_aconfig_storage_protos.rs
+[101/8033] //build/make/tools/aconfig/aconfig_storage_file:libaconfig_storage_protos rustc mod_aconfig_storage_protos.rs [linux_glibc]
+[102/8033] //build/make/tools/aconfig/aconfig_storage_file:libaconfig_storage_file clippy src/lib.rs
+[103/8033] //build/make/tools/aconfig/aconfig_storage_file:libaconfig_storage_file clippy src/lib.rs [linux_glibc]
+[104/8033] //external/kotlinx.atomicfu:kotlinx_atomicfu kotlinc [linux_glibc common]
+external/kotlinx.atomicfu/atomicfu/src/commonMain/kotlin/kotlinx/atomicfu/AtomicFU.common.kt:5:16: warning: this code uses error suppression for 'INVISIBLE_REFERENCE'. While it might compile and work, the compiler behavior is UNSPECIFIED and WILL NOT BE PRESERVED. Please report your use case to the Kotlin issue tracker instead: https://kotl.in/issue
+@file:Suppress("INVISIBLE_REFERENCE", "INVISIBLE_MEMBER")
+               ^^^^^^^^^^^^^^^^^^^^^
+external/kotlinx.atomicfu/atomicfu/src/commonMain/kotlin/kotlinx/atomicfu/AtomicFU.common.kt:122:8: warning: 'expect'/'actual' classes (including interfaces, objects, annotations, enums, and 'actual' typealiases) are in Beta. Consider using the '-Xexpect-actual-classes' flag to suppress this warning. Also see: https://youtrack.jetbrains.com/issue/KT-61573
+public expect class AtomicRef<T> {
+       ^^^^^^
+external/kotlinx.atomicfu/atomicfu/src/commonMain/kotlin/kotlinx/atomicfu/AtomicFU.common.kt:200:8: warning: 'expect'/'actual' classes (including interfaces, objects, annotations, enums, and 'actual' typealiases) are in Beta. Consider using the '-Xexpect-actual-classes' flag to suppress this warning. Also see: https://youtrack.jetbrains.com/issue/KT-61573
+public expect class AtomicBoolean {
+       ^^^^^^
+external/kotlinx.atomicfu/atomicfu/src/commonMain/kotlin/kotlinx/atomicfu/AtomicFU.common.kt:278:8: warning: 'expect'/'actual' classes (including interfaces, objects, annotations, enums, and 'actual' typealiases) are in Beta. Consider using the '-Xexpect-actual-classes' flag to suppress this warning. Also see: https://youtrack.jetbrains.com/issue/KT-61573
+public expect class AtomicInt {
+       ^^^^^^
+external/kotlinx.atomicfu/atomicfu/src/commonMain/kotlin/kotlinx/atomicfu/AtomicFU.common.kt:395:8: warning: 'expect'/'actual' classes (including interfaces, objects, annotations, enums, and 'actual' typealiases) are in Beta. Consider using the '-Xexpect-actual-classes' flag to suppress this warning. Also see: https://youtrack.jetbrains.com/issue/KT-61573
+public expect class AtomicLong {
+       ^^^^^^
+external/kotlinx.atomicfu/atomicfu/src/commonMain/kotlin/kotlinx/atomicfu/OptionalJsName.kt:17:1: warning: 'expect'/'actual' classes (including interfaces, objects, annotations, enums, and 'actual' typealiases) are in Beta. Consider using the '-Xexpect-actual-classes' flag to suppress this warning. Also see: https://youtrack.jetbrains.com/issue/KT-61573
+expect annotation class OptionalJsName(val name: String)
+^^^^^^
+external/kotlinx.atomicfu/atomicfu/src/commonMain/kotlin/kotlinx/atomicfu/Trace.common.kt:5:16: warning: this code uses error suppression for 'INVISIBLE_REFERENCE'. While it might compile and work, the compiler behavior is UNSPECIFIED and WILL NOT BE PRESERVED. Please report your use case to the Kotlin issue tracker instead: https://kotl.in/issue
+@file:Suppress("INVISIBLE_REFERENCE", "INVISIBLE_MEMBER")
+               ^^^^^^^^^^^^^^^^^^^^^
+external/kotlinx.atomicfu/atomicfu/src/commonMain/kotlin/kotlinx/atomicfu/TraceFormat.kt:5:36: warning: this code uses error suppression for 'INVISIBLE_REFERENCE'. While it might compile and work, the compiler behavior is UNSPECIFIED and WILL NOT BE PRESERVED. Please report your use case to the Kotlin issue tracker instead: https://kotl.in/issue
+@file:Suppress("INVISIBLE_MEMBER", "INVISIBLE_REFERENCE")
+                                   ^^^^^^^^^^^^^^^^^^^^^
+external/kotlinx.atomicfu/atomicfu/src/commonMain/kotlin/kotlinx/atomicfu/locks/Synchronized.common.kt:3:8: warning: 'expect'/'actual' classes (including interfaces, objects, annotations, enums, and 'actual' typealiases) are in Beta. Consider using the '-Xexpect-actual-classes' flag to suppress this warning. Also see: https://youtrack.jetbrains.com/issue/KT-61573
+public expect open class SynchronizedObject() // marker abstract class
+       ^^^^^^
+external/kotlinx.atomicfu/atomicfu/src/commonMain/kotlin/kotlinx/atomicfu/locks/Synchronized.common.kt:7:8: warning: 'expect'/'actual' classes (including interfaces, objects, annotations, enums, and 'actual' typealiases) are in Beta. Consider using the '-Xexpect-actual-classes' flag to suppress this warning. Also see: https://youtrack.jetbrains.com/issue/KT-61573
+----GREP----
+----TAIL----
+                                    ^^^^^^^^^^^^^^^^^^^^^^
+[7824/7962] //frameworks/base/services/permission:services.permission-pre-jarjar javac [common]
+[7825/7962] //frameworks/base/services/permission:services.permission-pre-jarjar jarjar [common]
+[7826/7962] //frameworks/base/services/permission:services.permission-pre-jarjar turbine [common]
+[7827/7962] //frameworks/base/services/permission:services.permission for turbine [common]
+[7828/7962] //frameworks/base/services/permission:services.permission-pre-jarjar jarjar [common]
+[7829/7962] //frameworks/base/services/permission:services.permission for javac [common]
+[7830/7962] //frameworks/base/services/permission:services.permission jarjar [common]
+[7831/7962] //frameworks/base/services/permission:services.permission jarjar [common]
+[7832/7962] //frameworks/base/services:services.impl javac [common]
+[7833/7962] //frameworks/base/services:services.impl jarjar [common]
+[7834/7962] //frameworks/base/services:services for javac [common]
+[7835/7962] //frameworks/base/boot:platform-bootclasspath monolithic hidden API stub flags [common]
+[7836/7962] //frameworks/base/boot:platform-bootclasspath intermediate hidden API flags [common]
+[7837/7962] //frameworks/base/boot:platform-bootclasspath monolithic hidden API flags [common]
+[7838/7962] //packages/modules/NeuralNetworks/framework:framework-ondeviceintelligence-platform.impl hiddenapi encode dex [common]
+[7839/7962] //frameworks/base/location:framework-location.impl hiddenapi encode dex [common]
+[7840/7962] //frameworks/base/location:framework-location.impl align [common]
+[7841/7962] //packages/modules/NeuralNetworks/framework:framework-ondeviceintelligence-platform.impl align [common]
+[7842/7962] //frameworks/base/libs/hwui:framework-graphics.impl hiddenapi encode dex [common]
+[7843/7962] Copy: out/target/product/vsoc_x86_64_only/obj/JAVA_LIBRARIES/framework-location_intermediates/javalib.jar
+[7844/7962] Copy: out/target/product/vsoc_x86_64_only/obj/JAVA_LIBRARIES/framework-ondeviceintelligence-platform_intermediates/javalib.jar
+[7845/7962] cp out/soong/dexpreopt_x86_64/dex_bootjars_input/framework-location.jar
+[7846/7962] cp out/soong/dexpreopt_x86_64/dex_bootjars_input/framework-ondeviceintelligence-platform.jar
+[7847/7962] //frameworks/base/libs/hwui:framework-graphics.impl align [common]
+[7848/7962] Copy: out/target/product/vsoc_x86_64_only/obj/JAVA_LIBRARIES/framework-graphics_intermediates/javalib.jar
+[7849/7962] cp out/soong/dexpreopt_x86_64/dex_bootjars_input/framework-graphics.jar
+[7850/7962] //frameworks/base:ext hiddenapi encode dex [common]
+[7851/7962] //frameworks/base:ext align [common]
+[7852/7962] Copy: out/target/product/vsoc_x86_64_only/obj/JAVA_LIBRARIES/ext_intermediates/javalib.jar
+[7853/7962] cp out/soong/dexpreopt_x86_64/dex_bootjars_input/ext.jar
+[7854/7962] //frameworks/opt/net/ims:ims-common hiddenapi encode dex [common]
+[7855/7962] //frameworks/opt/telephony:telephony-common hiddenapi encode dex [common]
+[7856/7962] //frameworks/opt/net/ims:ims-common align [common]
+[7857/7962] cp out/soong/dexpreopt_x86_64/dex_bootjars_input/ims-common.jar
+[7858/7962] Copy: out/target/product/vsoc_x86_64_only/obj/JAVA_LIBRARIES/ims-common_intermediates/javalib.jar
+[7859/7962] //frameworks/opt/telephony:telephony-common align [common]
+[7860/7962] cp out/soong/dexpreopt_x86_64/dex_bootjars_input/telephony-common.jar
+[7861/7962] Copy: out/target/product/vsoc_x86_64_only/obj/JAVA_LIBRARIES/telephony-common_intermediates/javalib.jar
+[7862/7962] //frameworks/opt/net/voip:voip-common hiddenapi encode dex [common]
+[7863/7962] //frameworks/opt/net/voip:voip-common align [common]
+[7864/7962] cp out/soong/dexpreopt_x86_64/dex_bootjars_input/voip-common.jar
+[7865/7962] Copy: out/target/product/vsoc_x86_64_only/obj/JAVA_LIBRARIES/voip-common_intermediates/javalib.jar
+[7866/7962] //frameworks/base:framework-minus-apex hiddenapi encode dex [common]
+[7867/7962] //frameworks/base:framework-minus-apex align [common]
+[7868/7962] cp out/soong/dexpreopt_x86_64/dex_bootjars_input/framework.jar
+[7869/7962] Copy: out/target/product/vsoc_x86_64_only/obj/JAVA_LIBRARIES/framework-minus-apex_intermediates/javalib.jar
+[7870/7962] //build/soong:dex_bootjars profile boot framework jars [common]
+[7871/7962] Install: out/target/product/vsoc_x86_64_only/system/etc/boot-image.bprof
+[7872/7962] //build/soong:dex_bootjars profile boot jars boot [common]
+[7873/7962] Install: out/target/product/vsoc_x86_64_only/system/etc/boot-image.prof
+[7874/7962] //build/soong:dex_bootjars dexpreopt boot jars x86_64 [common]
+12-27 12:24:03.040 239788 239788 E dex2oatd: hidden_api.cc:967 hiddenapi: Core platform API violation: Ldalvik/system/VMDebug;->startLowOverheadTraceForLongRunningMethods(J)V (runtime_flags=0, domain=core-platform, api=blocked) from /system/framework/framework.jar (domain=platform) using linking
+12-27 12:24:03.046 239788 239788 E dex2oatd: hidden_api.cc:967 hiddenapi: Core platform API violation: Ldalvik/system/VMDebug;->startLowOverheadTraceForAllMethods()V (runtime_flags=0, domain=core-platform, api=blocked) from /system/framework/framework.jar (domain=platform) using linking
+12-27 12:24:03.046 239788 239788 E dex2oatd: hidden_api.cc:967 hiddenapi: Core platform API violation: Ldalvik/system/VMDebug$TraceDestination;->fromFileDescriptor(Ljava/io/FileDescriptor;)Ldalvik/system/VMDebug$TraceDestination; (runtime_flags=0, domain=core-platform, api=blocked) from /system/framework/framework.jar (domain=platform) using linking
+12-27 12:24:03.046 239788 239788 E dex2oatd: hidden_api.cc:967 hiddenapi: Core platform API violation: Ldalvik/system/VMDebug;->dumpLowOverheadTrace(Ldalvik/system/VMDebug$TraceDestination;)V (runtime_flags=0, domain=core-platform, api=blocked) from /system/framework/framework.jar (domain=platform) using linking
+12-27 12:24:03.046 239788 239788 E dex2oatd: hidden_api.cc:967 hiddenapi: Core platform API violation: Ldalvik/system/VMDebug;->stopLowOverheadTrace()V (runtime_flags=0, domain=core-platform, api=blocked) from /system/framework/framework.jar (domain=platform) using linking
+12-27 12:24:04.360 239788 239794 E dex2oatd: hidden_api.cc:967 hiddenapi: Core platform API violation: Landroid/system/OsConstants;->F_GET_SEALS:I (runtime_flags=0, domain=core-platform, api=blocked) from /system/framework/framework.jar!2 (domain=platform) using linking
+12-27 12:24:04.363 239788 239794 E dex2oatd: hidden_api.cc:967 hiddenapi: Core platform API violation: Landroid/system/OsConstants;->F_SEAL_WRITE:I (runtime_flags=0, domain=core-platform, api=blocked) from /system/framework/framework.jar!2 (domain=platform) using linking
+12-27 12:24:04.363 239788 239794 E dex2oatd: hidden_api.cc:967 hiddenapi: Core platform API violation: Landroid/system/OsConstants;->F_SEAL_FUTURE_WRITE:I (runtime_flags=0, domain=core-platform, api=blocked) from /system/framework/framework.jar!2 (domain=platform) using linking
+12-27 12:24:04.363 239788 239794 E dex2oatd: hidden_api.cc:967 hiddenapi: Core platform API violation: Landroid/system/OsConstants;->ASHMEM_GET_PROT_MASK:I (runtime_flags=0, domain=core-platform, api=blocked) from /system/framework/framework.jar!2 (domain=platform) using linking
+12-27 12:24:04.363 239788 239794 E dex2oatd: hidden_api.cc:967 hiddenapi: Core platform API violation: Landroid/system/Os;->ioctlRet(Ljava/io/FileDescriptor;I)I (runtime_flags=0, domain=core-platform, api=blocked) from /system/framework/framework.jar!2 (domain=platform) using linking
+[7875/7962] Install: out/target/product/vsoc_x86_64_only/system/framework/x86_64/boot-core-libart.art
+[7876/7962] Install: out/target/product/vsoc_x86_64_only/system/framework/x86_64/boot.oat
+[7877/7962] Install: out/target/product/vsoc_x86_64_only/system/framework/x86_64/boot-okhttp.art
+[7878/7962] Install: out/target/product/vsoc_x86_64_only/system/framework/x86_64/boot.art
+[7879/7962] Install: out/target/product/vsoc_x86_64_only/system/framework/x86_64/boot-core-libart.oat
+[7880/7962] Install: out/target/product/vsoc_x86_64_only/system/framework/x86_64/boot-okhttp.oat
+[7881/7962] Install: out/target/product/vsoc_x86_64_only/system/framework/x86_64/boot-apache-xml.art
+[7882/7962] Install: out/target/product/vsoc_x86_64_only/system/framework/x86_64/boot-bouncycastle.oat
+[7883/7962] Install: out/target/product/vsoc_x86_64_only/system/framework/x86_64/boot-bouncycastle.art
+[7884/7962] Install: out/target/product/vsoc_x86_64_only/system/framework/x86_64/boot-apache-xml.oat
+[7885/7962] Install: out/target/product/vsoc_x86_64_only/system/framework/x86_64/boot-framework-graphics.art
+[7886/7962] Install: out/target/product/vsoc_x86_64_only/system/framework/x86_64/boot-framework.art
+[7887/7962] Install: out/target/product/vsoc_x86_64_only/system/framework/x86_64/boot-framework.oat
+[7888/7962] Install: out/target/product/vsoc_x86_64_only/system/framework/x86_64/boot-framework-location.art
+[7889/7962] Install: out/target/product/vsoc_x86_64_only/system/framework/x86_64/boot-framework-location.oat
+[7890/7962] Install: out/target/product/vsoc_x86_64_only/system/framework/x86_64/boot-framework-graphics.oat
+[7891/7962] Install: out/target/product/vsoc_x86_64_only/system/framework/x86_64/boot-ext.art
+[7892/7962] Install: out/target/product/vsoc_x86_64_only/system/framework/x86_64/boot-voip-common.art
+[7893/7962] Install: out/target/product/vsoc_x86_64_only/system/framework/x86_64/boot-ext.oat
+[7894/7962] Install: out/target/product/vsoc_x86_64_only/system/framework/x86_64/boot-telephony-common.art
+[7895/7962] Install: out/target/product/vsoc_x86_64_only/system/framework/x86_64/boot-voip-common.oat
+[7896/7962] Install: out/target/product/vsoc_x86_64_only/system/framework/x86_64/boot-telephony-common.oat
+[7897/7962] Install: out/target/product/vsoc_x86_64_only/system/framework/x86_64/boot-framework-ondeviceintelligence-platform.art
+[7898/7962] Install: out/target/product/vsoc_x86_64_only/system/framework/x86_64/boot-ims-common.art
+[7899/7962] Install: out/target/product/vsoc_x86_64_only/system/framework/x86_64/boot-ims-common.oat
+[7900/7962] //build/soong:dex_bootjars validate vdex boot.vdex [common]
+[7901/7962] Install: out/target/product/vsoc_x86_64_only/system/framework/x86_64/boot-framework-ondeviceintelligence-platform.oat
+[7902/7962] Install: out/target/product/vsoc_x86_64_only/system/framework/x86_64/boot-core-icu4j.art
+[7903/7962] Install: out/target/product/vsoc_x86_64_only/system/framework/x86_64/boot-core-icu4j.oat
+[7904/7962] //build/soong:dex_bootjars validate vdex boot-core-libart.vdex [common]
+[7905/7962] //build/soong:dex_bootjars validate vdex boot-bouncycastle.vdex [common]
+[7906/7962] Install: out/target/product/vsoc_x86_64_only/system/framework/boot.vdex
+[7907/7962] //build/soong:dex_bootjars validate vdex boot-okhttp.vdex [common]
+[7908/7962] //build/soong:dex_bootjars validate vdex boot-apache-xml.vdex [common]
+[7909/7962] Install: out/target/product/vsoc_x86_64_only/system/framework/boot-bouncycastle.vdex
+[7910/7962] Install: out/target/product/vsoc_x86_64_only/system/framework/boot-core-libart.vdex
+[7911/7962] Install: out/target/product/vsoc_x86_64_only/system/framework/boot-apache-xml.vdex
+[7912/7962] Install: out/target/product/vsoc_x86_64_only/system/framework/boot-okhttp.vdex
+[7913/7962] Symlink: out/target/product/vsoc_x86_64_only/system/framework/x86_64/boot.vdex
+[7914/7962] Symlink: out/target/product/vsoc_x86_64_only/system/framework/x86_64/boot-bouncycastle.vdex
+[7915/7962] Symlink: out/target/product/vsoc_x86_64_only/system/framework/x86_64/boot-core-libart.vdex
+[7916/7962] Symlink: out/target/product/vsoc_x86_64_only/system/framework/x86_64/boot-apache-xml.vdex
+[7917/7962] Symlink: out/target/product/vsoc_x86_64_only/system/framework/x86_64/boot-okhttp.vdex
+[7918/7962] //build/soong:dex_bootjars validate vdex boot-framework.vdex [common]
+[7919/7962] //build/soong:dex_bootjars validate vdex boot-framework-graphics.vdex [common]
+[7920/7962] //build/soong:dex_bootjars validate vdex boot-framework-location.vdex [common]
+[7921/7962] //build/soong:dex_bootjars validate vdex boot-ext.vdex [common]
+[7922/7962] //build/soong:dex_bootjars validate vdex boot-telephony-common.vdex [common]
+[7923/7962] Install: out/target/product/vsoc_x86_64_only/system/framework/boot-framework.vdex
+[7924/7962] Install: out/target/product/vsoc_x86_64_only/system/framework/boot-ext.vdex
+[7925/7962] Install: out/target/product/vsoc_x86_64_only/system/framework/boot-framework-graphics.vdex
+[7926/7962] Install: out/target/product/vsoc_x86_64_only/system/framework/boot-framework-location.vdex
+[7927/7962] Symlink: out/target/product/vsoc_x86_64_only/system/framework/x86_64/boot-framework.vdex
+[7928/7962] Install: out/target/product/vsoc_x86_64_only/system/framework/boot-telephony-common.vdex
+[7929/7962] Symlink: out/target/product/vsoc_x86_64_only/system/framework/x86_64/boot-framework-graphics.vdex
+[7930/7962] Symlink: out/target/product/vsoc_x86_64_only/system/framework/x86_64/boot-framework-location.vdex
+[7931/7962] Symlink: out/target/product/vsoc_x86_64_only/system/framework/x86_64/boot-ext.vdex
+[7932/7962] //build/soong:dex_bootjars validate vdex boot-voip-common.vdex [common]
+[7933/7962] //build/soong:dex_bootjars validate vdex boot-ims-common.vdex [common]
+[7934/7962] //build/soong:dex_bootjars validate vdex boot-framework-ondeviceintelligence-platform.vdex [common]
+[7935/7962] //build/soong:dex_bootjars validate vdex boot-core-icu4j.vdex [common]
+[7936/7962] Symlink: out/target/product/vsoc_x86_64_only/system/framework/x86_64/boot-telephony-common.vdex
+[7937/7962] Install: out/target/product/vsoc_x86_64_only/system/framework/boot-voip-common.vdex
+[7938/7962] Install: out/target/product/vsoc_x86_64_only/system/framework/boot-ims-common.vdex
+[7939/7962] Install: out/target/product/vsoc_x86_64_only/system/framework/boot-core-icu4j.vdex
+[7940/7962] Install: out/target/product/vsoc_x86_64_only/system/framework/boot-framework-ondeviceintelligence-platform.vdex
+[7941/7962] Symlink: out/target/product/vsoc_x86_64_only/system/framework/x86_64/boot-core-icu4j.vdex
+[7942/7962] Symlink: out/target/product/vsoc_x86_64_only/system/framework/x86_64/boot-ims-common.vdex
+[7943/7962] Symlink: out/target/product/vsoc_x86_64_only/system/framework/x86_64/boot-voip-common.vdex
+[7944/7962] Symlink: out/target/product/vsoc_x86_64_only/system/framework/x86_64/boot-framework-ondeviceintelligence-platform.vdex
+[7945/7962] //build/soong:dex_bootjars dexpreopt mainline jars x86_64 [common]
+[7946/7962] Install: out/target/product/vsoc_x86_64_only/system/framework/x86_64/boot-framework-adservices.art
+[7947/7962] //build/soong:dex_bootjars validate vdex boot-framework-adservices.vdex [common]
+[7948/7962] Install: out/target/product/vsoc_x86_64_only/system/framework/x86_64/boot-framework-adservices.oat
+[7949/7962] Install: out/target/product/vsoc_x86_64_only/system/framework/boot-framework-adservices.vdex
+[7950/7962] Symlink: out/target/product/vsoc_x86_64_only/system/framework/x86_64/boot-framework-adservices.vdex
+[7951/7962] Install: out/target/product/vsoc_x86_64_only/system/framework/framework.jar
+[7952/7962] //frameworks/base/services:services r8 [common]
+[7953/7962] verify depfile
+[7954/7962] //frameworks/base/services:services align [common]
+[7955/7962] Install: out/target/product/vsoc_x86_64_only/system/framework/services.jar
+[7956/7962] Copy: out/target/product/vsoc_x86_64_only/obj/JAVA_LIBRARIES/services_intermediates/javalib.jar
+[7957/7962] //frameworks/base/services:services dexpreopt [common]
+[7958/7962] Install: out/target/product/vsoc_x86_64_only/system/framework/oat/x86_64/services.art
+[7959/7962] Install: out/target/product/vsoc_x86_64_only/system/framework/services.jar.prof
+[7960/7962] Install: out/target/product/vsoc_x86_64_only/system/framework/oat/x86_64/services.vdex
+[7961/7962] Install: out/target/product/vsoc_x86_64_only/system/framework/oat/x86_64/services.odex
+[7962/7962] Install: out/target/product/vsoc_x86_64_only/symbols/dexopt/system/framework/oat/x86_64/services.symbols.odex
