@@ -1,0 +1,363 @@
+[3400/173917] //external/abseil-cpp:absl_base_strerror clang++ absl/base/internal/strerror.cc
+[3401/173917] //external/abseil-cpp:absl_base_strerror clang++ absl/base/internal/strerror.cc
+[3402/173917] //external/abseil-cpp:absl_base_strerror clang++ absl/base/internal/strerror.cc
+[3403/173917] //external/abseil-cpp:absl_base_strerror clang++ absl/base/internal/strerror.cc
+[3404/173917] //external/abseil-cpp:absl_base_strerror clang++ absl/base/internal/strerror.cc [apex10000]
+[3405/173917] //external/abseil-cpp:absl_base_strerror clang++ absl/base/internal/strerror.cc
+[3406/173917] //external/abseil-cpp:absl_base_strerror clang++ absl/base/internal/strerror.cc [apex31]
+[3407/173917] //external/abseil-cpp:absl_base_strerror clang++ absl/base/internal/strerror.cc [apex10000]
+[3408/173917] //external/abseil-cpp:absl_base_strerror_hdrs license metadata
+[3409/173917] //external/abseil-cpp:absl_base_strerror license metadata [linux_glibc]
+[3410/173917] //external/abseil-cpp:absl_base_strerror clang++ absl/base/internal/strerror.cc [apex33]
+[3411/173917] //external/abseil-cpp:absl_base_strerror clang++ absl/base/internal/strerror.cc [apex36]
+[3412/173917] //external/abseil-cpp:absl_base_strerror clang++ absl/base/internal/strerror.cc [apex37]
+[3413/173917] //external/abseil-cpp:absl_base_strerror clang++ absl/base/internal/strerror.cc
+[3414/173917] //external/abseil-cpp:absl_base_strerror clang++ absl/base/internal/strerror.cc [apex31]
+[3415/173917] //external/abseil-cpp:absl_base_strerror_notls clang++ absl/base/internal/strerror.cc [apex10000]
+[3416/173917] //external/abseil-cpp:absl_base_strerror_notls clang++ absl/base/internal/strerror.cc
+[3417/173917] //external/abseil-cpp:absl_base_strerror_notls clang++ absl/base/internal/strerror.cc
+[3418/173917] //external/abseil-cpp:absl_base_throw_delegate clang++ absl/base/throw_delegate.cc
+[3419/173917] //external/abseil-cpp:absl_base_throw_delegate clang++ absl/base/throw_delegate.cc
+[3420/173917] //external/abseil-cpp:absl_base_throw_delegate clang++ absl/base/throw_delegate.cc
+[3421/173917] //external/abseil-cpp:absl_base_throw_delegate clang++ absl/base/throw_delegate.cc
+[3422/173917] //external/abseil-cpp:absl_base_throw_delegate clang++ absl/base/throw_delegate.cc [apex10000]
+[3423/173917] //external/abseil-cpp:absl_base_throw_delegate clang++ absl/base/throw_delegate.cc
+[3424/173917] //external/abseil-cpp:absl_base_throw_delegate clang++ absl/base/throw_delegate.cc [apex31]
+[3425/173917] //external/abseil-cpp:absl_base_throw_delegate clang++ absl/base/throw_delegate.cc [apex10000]
+[3426/173917] //external/abseil-cpp:absl_base_throw_delegate_hdrs license metadata
+[3427/173917] //external/abseil-cpp:absl_base_throw_delegate license metadata [linux_glibc]
+[3428/173917] //external/abseil-cpp:absl_base_throw_delegate clang++ absl/base/throw_delegate.cc [apex33]
+[3429/173917] //external/abseil-cpp:absl_base_throw_delegate clang++ absl/base/throw_delegate.cc [apex36]
+[3430/173917] //external/abseil-cpp:absl_base_throw_delegate clang++ absl/base/throw_delegate.cc
+[3431/173917] //external/abseil-cpp:absl_base_tracing_internal clang++ absl/base/internal/tracing.cc
+[3432/173917] //external/abseil-cpp:absl_base_tracing_internal clang++ absl/base/internal/tracing.cc
+[3433/173917] //external/abseil-cpp:absl_base_throw_delegate clang++ absl/base/throw_delegate.cc [apex37]
+[3434/173917] //external/abseil-cpp:absl_base_tracing_internal clang++ absl/base/internal/tracing.cc
+[3435/173917] //external/abseil-cpp:absl_base_tracing_internal clang++ absl/base/internal/tracing.cc
+[3436/173917] //external/abseil-cpp:absl_base_tracing_internal clang++ absl/base/internal/tracing.cc [apex10000]
+[3437/173917] //external/abseil-cpp:absl_base_tracing_internal clang++ absl/base/internal/tracing.cc
+[3438/173917] //external/abseil-cpp:absl_base_tracing_internal clang++ absl/base/internal/tracing.cc [apex10000]
+[3439/173917] //external/abseil-cpp:absl_base_tracing_internal clang++ absl/base/internal/tracing.cc [apex31]
+[3440/173917] //external/abseil-cpp:absl_base_tracing_internal clang++ absl/base/internal/tracing.cc [apex33]
+[3441/173917] //external/abseil-cpp:absl_base_tracing_internal clang++ absl/base/internal/tracing.cc [apex36]
+[3442/173917] //external/abseil-cpp:absl_base_tracing_internal clang++ absl/base/internal/tracing.cc [apex37]
+[3443/173917] //external/abseil-cpp:absl_base_tracing_internal clang++ absl/base/internal/tracing.cc
+[3444/173917] //external/abseil-cpp:absl_base_tracing_internal clang++ absl/base/internal/tracing.cc [apex31]
+[3445/173917] //external/abseil-cpp:absl_base_tracing_internal_hdrs license metadata
+[3446/173917] //external/abseil-cpp:absl_base_tracing_internal license metadata [linux_glibc]
+[3447/173917] //external/abseil-cpp:absl_base_tracing_internal_notls clang++ absl/base/internal/tracing.cc
+[3448/173917] //external/abseil-cpp:absl_base_tracing_internal_notls clang++ absl/base/internal/tracing.cc
+[3449/173917] //external/abseil-cpp:absl_cleanup_cleanup_internal_hdrs license metadata
+[3450/173917] //external/abseil-cpp:absl_cleanup_hdrs license metadata
+[3451/173917] //external/abseil-cpp:absl_container_btree_hdrs license metadata
+[3452/173917] //external/abseil-cpp:absl_container_common_hdrs license metadata
+[3453/173917] //external/abseil-cpp:absl_base_tracing_internal_notls clang++ absl/base/internal/tracing.cc [apex10000]
+[3454/173917] //external/abseil-cpp:absl_container_common_policy_traits_hdrs license metadata
+[3455/173917] //external/abseil-cpp:absl_container_compressed_tuple_hdrs license metadata
+[3456/173917] //external/abseil-cpp:absl_container_container_memory_hdrs license metadata
+[3457/173917] //external/abseil-cpp:absl_container_fixed_array_hdrs license metadata
+[3458/173917] //external/abseil-cpp:absl_container_flat_hash_map_hdrs license metadata
+[3459/173917] //external/abseil-cpp:absl_container_flat_hash_set_hdrs license metadata
+[3460/173917] //external/abseil-cpp:absl_container_hash_container_defaults_hdrs license metadata
+----GREP----
+42243:[38282/173803] //external/rust/android-crates-io/crates/awaitable-error:libawaitable_error raw libawaitable_error.rlib.soong_deps [apex10000_p]
+42244-[38283/173803] //packages/modules/Virtualization/libs/libavf:libavf_bindgen bindgen include/android/virtualization.h [apex10000_p]
+42245-[38284/173803] //frameworks/base:libbackstage_power_flags_rust raw libbackstage_power_flags_rust.dylib.so.soong_deps
+42246-[38285/173803] //frameworks/base:libbackstage_power_flags_rust rust_aconfig_library
+--
+78070:[72336/173803] //external/rust/android-crates-io/crates/openssh-sftp-error:libopenssh_sftp_error raw libopenssh_sftp_error.rlib.soong_deps [apex10000_p]
+78071-[72337/173803] //external/rust/android-crates-io/crates/openssh-sftp-protocol:libopenssh_sftp_protocol raw libopenssh_sftp_protocol.rlib.soong_deps [apex10000_p]
+78072:[72338/173803] //external/rust/android-crates-io/crates/openssh-sftp-protocol-error:libopenssh_sftp_protocol_error raw libopenssh_sftp_protocol_error.rlib.soong_deps [apex10000_p]
+78073-[72339/173803] //external/rust/crates/openssl:libopenssl raw libopenssl.rlib.soong_deps [apex10000]
+78074-[72340/173803] //external/rust/crates/openssl:libopenssl raw libopenssl.dylib.so.soong_deps
+78075-[72341/173803] //external/rust/crates/openssl:libopenssl raw libopenssl.rlib.soong_deps
+--
+86943:[79788/173788] //external/rust/android-crates-io/crates/ssh_format_error:libssh_format_error raw libssh_format_error.rlib.soong_deps [apex10000_p]
+86944-[79789/173788] //external/openssh:libssh clang xmalloc.c
+86945-[79790/173788] //external/boringssl:libssl clang++ src/ssl/bio_ssl.cc
+86946-[79791/173788] //external/boringssl:libssl clang++ src/ssl/d1_both.cc
+--
+89748:[82427/173788] //external/rust/android-crates-io/crates/thiserror:libthiserror cp out
+89749:[82428/173788] //external/rust/android-crates-io/crates/thiserror:libthiserror raw libthiserror.rlib.soong_deps
+89750:[82429/173788] //external/rust/android-crates-io/crates/thiserror:libthiserror cp out [apex10000]
+89751:[82430/173788] //external/rust/android-crates-io/crates/thiserror:libthiserror raw libthiserror.rlib.soong_deps [apex10000]
+89752:[82431/173788] //external/rust/android-crates-io/crates/thiserror:libthiserror cp out [apex36]
+89753-[82432/173788] //external/tensorflow:libtflite_reflection_schema generate schema_generated.h
+89754:[82433/173788] //external/rust/android-crates-io/crates/thiserror:libthiserror cp out
+89755:[82434/173788] //external/rust/android-crates-io/crates/thiserror:libthiserror raw libthiserror.dylib.so.soong_deps [apex36]
+89756-[82435/173788] //external/libtextclassifier/native:libtextclassifier_hash_static clang++ utils/hash/farmhash.cc [apex33]
+89757:[82436/173788] //external/rust/android-crates-io/crates/thiserror:libthiserror raw libthiserror.rlib.soong_deps
+89758:[82437/173788] //external/rust/android-crates-io/crates/thiserror:libthiserror cp out [apex10000_p]
+89759:[82438/173788] //external/rust/android-crates-io/crates/thiserror:libthiserror raw libthiserror.rlib.soong_deps [apex10000_p]
+89760:[82439/173788] //external/rust/android-crates-io/crates/thiserror:libthiserror cp out [apex31]
+89761:[82440/173788] //external/rust/android-crates-io/crates/thiserror:libthiserror raw libthiserror.rlib.soong_deps [apex31]
+89762:[82441/173788] //external/rust/android-crates-io/crates/thiserror:libthiserror cp out [apex33]
+89763:[82442/173788] //external/rust/android-crates-io/crates/thiserror:libthiserror raw libthiserror.rlib.soong_deps [apex33]
+89764:[82443/173788] //external/rust/android-crates-io/crates/thiserror:libthiserror cp out [apex34]
+89765:[82444/173788] //external/rust/android-crates-io/crates/thiserror:libthiserror raw libthiserror.rlib.soong_deps [apex34]
+89766:[82445/173788] //external/rust/android-crates-io/crates/thiserror:libthiserror cp out [apex36]
+89767:[82446/173788] //external/rust/android-crates-io/crates/thiserror:libthiserror raw libthiserror.rlib.soong_deps [apex36]
+89768-[82447/173788] //external/rust/android-crates-io/crates/thread_local:libthread_local raw libthread_local.dylib.so.soong_deps
+89769-[82448/173788] //external/rust/android-crates-io/crates/thread_local:libthread_local raw libthread_local.rlib.soong_deps
+89770:[82449/173788] //external/rust/android-crates-io/crates/thiserror:libthiserror rustc src/lib.rs
+89771-[82450/173788] //packages/modules/Virtualization/libs/libhypervisor_backends:libhypervisor_backends clippy src/lib.rs
+89772-[82451/173788] //external/rust/android-crates-io/crates/thread_local:libthread_local rustc src/lib.rs
+89773-[82452/173788] //external/rust/android-crates-io/crates/thread_local:libthread_local strip libthread_local.dylib.so
+--
+91714:[84230/173788] //external/rust/android-crates-io/crates/thiserror:libthiserror license metadata
+91715-[84231/173788] //external/rust/android-crates-io/crates/protobuf-support:libprotobuf_support license metadata
+91716-[84232/173788] //external/rust/android-crates-io/crates/protobuf:libprotobuf license metadata
+91717-[84233/173788] //prebuilts/rust-toolchain/linux-x86:libunwind.rust_sysroot raw libunwind.rust_sysroot.rlib.soong_deps [apex10000]
+--
+91775:[84291/173788] //external/rust/android-crates-io/crates/thiserror:libthiserror license metadata [apex10000]
+91776-[84292/173788] //external/rust/android-crates-io/crates/command-fds:libcommand_fds license metadata [apex10000]
+91777-[84293/173788] //external/rust/android-crates-io/crates/pdl-runtime:libpdl_runtime license metadata [apex10000]
+91778-[84294/173788] //external/rust/android-crates-io/crates/protobuf-support:libprotobuf_support license metadata [apex10000]
+--
+91903:[84419/173788] //external/rust/android-crates-io/crates/thiserror:libthiserror license metadata
+91904-[84420/173788] //external/crosvm/common/audio_streams:libaudio_streams license metadata
+91905-[84421/173788] //external/rust/android-crates-io/crates/command-fds:libcommand_fds license metadata
+91906-[84422/173788] //external/rust/android-crates-io/crates/protobuf-support:libprotobuf_support license metadata
+--
+92077:[84593/173788] //external/rust/android-crates-io/crates/thiserror:libthiserror rustc src/lib.rs
+92078-[84594/173788] //external/rust/android-crates-io/crates/socket2:libsocket2 rustc src/lib.rs [apex10000]
+92079-[84595/173788] //external/rust/android-crates-io/crates/strsim:libstrsim rustc src/lib.rs [apex10000]
+92080-[84596/173788] //external/rust/android-crates-io/crates/strsim:libstrsim rustc src/lib.rs
+--
+92082:[84598/173788] //external/rust/android-crates-io/crates/thiserror:libthiserror rustc src/lib.rs [apex10000]
+92083-[84599/173788] //external/rust/android-crates-io/crates/protobuf-support:libprotobuf_support rustc src/lib.rs
+92084-[84600/173788] //external/rust/android-crates-io/crates/command-fds:libcommand_fds rustc src/lib.rs [apex10000]
+92085-[84601/173788] //external/rust/android-crates-io/crates/pdl-runtime:libpdl_runtime rustc src/lib.rs [apex10000]
+--
+92110:[84626/173788] //external/rust/android-crates-io/crates/awaitable-error:libawaitable_error license metadata [apex10000_p]
+92111-[84627/173788] //external/crosvm/bit_field:libbit_field_crosvm license metadata [apex10000_p]
+92112-[84628/173788] //external/rust/android-crates-io/crates/bitflags:libbitflags license metadata [apex10000_p]
+92113-[84629/173788] //external/rust/android-crates-io/extra_versions/crates/bitflags:libbitflags-1.3.2 license metadata [apex10000_p]
+--
+92216:[84732/173788] //external/rust/android-crates-io/crates/ssh_format_error:libssh_format_error license metadata [apex10000_p]
+92217-[84733/173788] //external/rust/android-crates-io/crates/ssh_format:libssh_format license metadata [apex10000_p]
+92218-[84734/173788] //external/rust/android-crates-io/crates/stable_deref_trait:libstable_deref_trait license metadata [apex10000_p]
+92219-[84735/173788] //external/rust/android-crates-io/crates/static_assertions:libstatic_assertions license metadata [apex10000_p]
+--
+92232:[84748/173788] //external/rust/android-crates-io/crates/thiserror:libthiserror license metadata [apex10000_p]
+92233-[84749/173788] //external/crosvm/aarch64_sys_reg:libaarch64_sys_reg license metadata [apex10000_p]
+92234-[84750/173788] //external/crosvm/common/audio_streams:libaudio_streams license metadata [apex10000_p]
+92235-[84751/173788] //external/rust/android-crates-io/crates/command-fds:libcommand_fds license metadata [apex10000_p]
+--
+92338:[84854/173788] //external/rust/android-crates-io/crates/thiserror:libthiserror license metadata [apex31]
+92339-[84855/173788] //external/rust/android-crates-io/crates/command-fds:libcommand_fds license metadata [apex31]
+92340-[84856/173788] //external/rust/android-crates-io/crates/protobuf-support:libprotobuf_support license metadata [apex31]
+92341-[84857/173788] //external/rust/android-crates-io/crates/protobuf:libprotobuf license metadata [apex31]
+--
+92368:[84884/173788] //external/rust/android-crates-io/crates/awaitable-error:libawaitable_error rustc src/lib.rs [apex10000_p]
+92369-[84885/173788] //system/librustutils/rustutils:libbionic_bindgen rustc bindings.rs [apex10000_p]
+92370-[84886/173788] //external/crosvm/bit_field:libbit_field_crosvm rustc src/lib.rs [apex10000_p]
+92371-[84887/173788] //packages/modules/Virtualization/libs/libavf:libavf_bindgen rustc bindings.rs [apex10000_p]
+--
+92612:[85128/173788] //external/rust/android-crates-io/crates/ssh_format_error:libssh_format_error rustc src/lib.rs [apex10000_p]
+92613-[85129/173788] //frameworks/av/media/module/codecs/common:libstagefright_mediaerrors_bindgen rustc bindings.rs [apex31]
+92614-[85130/173788] //external/rust/android-crates-io/crates/static_assertions:libstatic_assertions rustc src/lib.rs [apex10000_p]
+92615-[85131/173788] //external/rust/android-crates-io/crates/static_assertions:libstatic_assertions rustc src/lib.rs [apex31]
+--
+92632:[85148/173788] //external/rust/android-crates-io/crates/thiserror:libthiserror rustc src/lib.rs [apex10000_p]
+92633-[85149/173788] //external/crosvm/aarch64_sys_reg:libaarch64_sys_reg rustc src/lib.rs [apex10000_p]
+92634-[85150/173788] //external/crosvm/common/audio_streams:libaudio_streams rustc src/audio_streams.rs [apex10000_p]
+92635-[85151/173788] //external/rust/android-crates-io/crates/command-fds:libcommand_fds rustc src/lib.rs [apex10000_p]
+--
+92699:[85215/173788] //external/rust/android-crates-io/crates/thiserror:libthiserror rustc src/lib.rs [apex31]
+92700-[85216/173788] //external/rust/android-crates-io/crates/predicates-tree:libpredicates_tree rustc src/lib.rs [apex33]
+92701-[85217/173788] //external/rust/android-crates-io/crates/socket2:libsocket2 rustc src/lib.rs [apex33]
+92702-[85218/173788] //external/rust/android-crates-io/crates/serde:libserde rustc src/lib.rs [apex33]
+--
+92705:[85221/173788] //external/rust/android-crates-io/crates/thiserror:libthiserror rustc src/lib.rs [apex33]
+92706-[85222/173788] //external/rust/android-crates-io/crates/protobuf-support:libprotobuf_support rustc src/lib.rs [apex31]
+92707-[85223/173788] //external/rust/android-crates-io/crates/bytes:libbytes rustc src/lib.rs [apex33]
+92708-[85224/173788] //external/rust/android-crates-io/crates/command-fds:libcommand_fds rustc src/lib.rs [apex33]
+--
+92777:[85293/173788] //external/rust/android-crates-io/crates/thiserror:libthiserror license metadata [apex33]
+92778-[85294/173788] //external/rust/android-crates-io/crates/command-fds:libcommand_fds license metadata [apex33]
+92779-[85295/173788] //external/rust/android-crates-io/extra_versions/crates/jni:libjni_legacy license metadata [apex33]
+92780-[85296/173788] //external/rust/android-crates-io/crates/pdl-runtime:libpdl_runtime license metadata [apex33]
+--
+92843:[85359/173788] //external/rust/android-crates-io/crates/thiserror:libthiserror license metadata [apex34]
+92844-[85360/173788] //external/rust/android-crates-io/crates/command-fds:libcommand_fds license metadata [apex34]
+92845-[85361/173788] //external/rust/android-crates-io/crates/protobuf-support:libprotobuf_support license metadata [apex34]
+92846-[85362/173788] //external/rust/android-crates-io/crates/protobuf:libprotobuf license metadata [apex34]
+--
+92945:[85461/173788] //external/rust/android-crates-io/crates/thiserror:libthiserror rustc src/lib.rs [apex34]
+92946-[85462/173788] //external/rust/android-crates-io/crates/strsim:libstrsim rustc src/lib.rs [apex34]
+92947-[85463/173788] //external/rust/android-crates-io/crates/command-fds:libcommand_fds rustc src/lib.rs [apex34]
+92948-[85464/173788] //external/rust/android-crates-io/crates/symphonia-metadata:libsymphonia_metadata rustc src/lib.rs [apex31]
+--
+93139:[85655/173788] //external/rust/android-crates-io/crates/thiserror:libthiserror rustc src/lib.rs [apex36]
+93140-[85656/173788] //external/rust/android-crates-io/crates/predicates-tree:libpredicates_tree rustc src/lib.rs [apex36]
+93141-[85657/173788] //external/rust/android-crates-io/crates/combine:libcombine rustc src/lib.rs [apex36]
+93142:[85658/173788] //external/rust/android-crates-io/crates/thiserror:libthiserror strip libthiserror.dylib.so [apex36]
+93143-[85659/173788] Install: out/target/product/vsoc_x86_64_only/apex/com.android.npumanager/lib64/libthiserror.dylib.so
+93144:[85660/173788] //external/rust/android-crates-io/crates/thiserror:libthiserror rustc src/lib.rs [apex36]
+93145-[85661/173788] //packages/modules/UprobeStats/daemon/ffi/activity_manager:libactivity_manager_rs clippy activity_manager.rs [apex36]
+93146-[85662/173788] //external/rust/android-crates-io/crates/protobuf-support:libprotobuf_support rustc src/lib.rs [apex36]
+93147-[85663/173788] //packages/modules/UprobeStats/daemon/ffi/activity_manager:libactivity_manager_rs rustc activity_manager.rs [apex36]
+--
+93278:[85794/173788] //external/rust/android-crates-io/crates/thiserror:libthiserror license metadata [apex36]
+93279-[85795/173788] //external/rust/android-crates-io/crates/command-fds:libcommand_fds license metadata [apex36]
+93280-[85796/173788] //external/rust/android-crates-io/crates/jni:libjni license metadata [apex36]
+93281-[85797/173788] //external/rust/android-crates-io/crates/pdl-runtime:libpdl_runtime license metadata [apex36]
+--
+94374:[86890/173788] //external/rust/android-crates-io/crates/openssh-sftp-protocol-error:libopenssh_sftp_protocol_error license metadata [apex10000_p]
+94375-[86891/173788] //external/rust/android-crates-io/crates/uuid:libuuid rustc src/lib.rs
+94376:[86892/173788] //external/rust/android-crates-io/crates/openssh-sftp-error:libopenssh_sftp_error license metadata [apex10000_p]
+94377-[86893/173788] //external/rust/android-crates-io/crates/openssh-sftp-protocol:libopenssh_sftp_protocol license metadata [apex10000_p]
+94378-[86894/173788] //external/rust/android-crates-io/crates/openssh-sftp-client-lowlevel:libopenssh_sftp_client_lowlevel license metadata [apex10000_p]
+94379-[86895/173788] //system/core/libutils:libutilscallstack clang++ CallStack.cpp
+----TAIL----
+[94723/173788] //packages/modules/Connectivity/framework:framework-connectivity.stubs.source.system exportable gather aconfig flags [common]
+[94724/173788] //packages/modules/Connectivity/framework:framework-connectivity.stubs.source.system everything metalava flags config [common]
+[94725/173788] //packages/modules/Connectivity/framework:framework-connectivity.stubs.system.from-text everything gather aconfig flags [common]
+[94726/173788] //packages/modules/Connectivity/framework:framework-connectivity.stubs.source exportable metalava flags config [common]
+[94727/173788] //packages/modules/Connectivity/framework:framework-connectivity.stubs.source.module_lib everything metalava flags config [common]
+[94728/173788] //external/conscrypt:framework-conscrypt-nsc.stubs.from-text everything gather aconfig flags [common]
+[94729/173788] //external/conscrypt:framework-conscrypt-nsc.stubs.module_lib.from-text everything gather aconfig flags [common]
+[94730/173788] //packages/modules/Connectivity/framework:framework-connectivity.stubs.source.system exportable metalava flags config [common]
+[94731/173788] //external/conscrypt:framework-conscrypt-nsc.stubs.source everything gather aconfig flags [common]
+[94732/173788] //packages/modules/Connectivity/framework:framework-connectivity.stubs.system.from-text everything metalava flags config [common]
+[94733/173788] //external/conscrypt:framework-conscrypt-nsc.stubs.source exportable gather aconfig flags [common]
+[94734/173788] //external/conscrypt:framework-conscrypt-nsc.stubs.from-text everything metalava flags config [common]
+[94735/173788] //external/conscrypt:framework-conscrypt-nsc.stubs.module_lib.from-text everything metalava flags config [common]
+[94736/173788] //external/conscrypt:framework-conscrypt-nsc.stubs.source.module_lib everything gather aconfig flags [common]
+[94737/173788] //external/conscrypt:framework-conscrypt-nsc.stubs.source.module_lib exportable gather aconfig flags [common]
+[94738/173788] //external/conscrypt:framework-conscrypt-nsc.stubs.source everything metalava flags config [common]
+[94739/173788] //external/conscrypt:framework-conscrypt-nsc.stubs.source.system everything gather aconfig flags [common]
+[94740/173788] //external/conscrypt:framework-conscrypt-nsc.stubs.source.module_lib everything metalava flags config [common]
+[94741/173788] //external/conscrypt:framework-conscrypt-nsc.stubs.source.system exportable gather aconfig flags [common]
+[94742/173788] //external/conscrypt:framework-conscrypt-nsc.stubs.source exportable metalava flags config [common]
+[94743/173788] //external/conscrypt:framework-conscrypt-nsc.stubs.system.from-text everything gather aconfig flags [common]
+[94744/173788] //external/conscrypt:framework-conscrypt-nsc.stubs.source.module_lib exportable metalava flags config [common]
+[94745/173788] //build/soong/java/core-libraries:legacy.core.platform.api.stubs merge aconfig files [common]
+[94746/173788] //external/bouncycastle:bouncycastle-repackaged-unbundled merge aconfig files [common]
+[94747/173788] //packages/modules/Connectivity/staticlibs/netd:netd_event_listener_interface-lateststable-ndk static link netd_event_listener_interface-lateststable-ndk.a [apex31]
+[94748/173788] //external/conscrypt:networksecurity-aconfig-flags license metadata
+[94749/173788] //external/conscrypt:framework-conscrypt-nsc.stubs.source.system exportable metalava flags config [common]
+[94750/173788] //external/conscrypt:networksecurity-aconfig-flags-lib license metadata [common]
+[94751/173788] //external/conscrypt:networksecurity-aconfig-flags-lib aconfig.srcjar [common]
+[94752/173788] //external/conscrypt:networksecurity-aconfig-flags-lib license metadata [common apex31]
+[94753/173788] //external/conscrypt:framework-conscrypt-nsc.stubs.source.system everything metalava flags config [common]
+[94754/173788] //external/conscrypt:networksecurity-aconfig-flags-lib aconfig.srcjar [common apex31]
+[94755/173788] //packages/modules/NetworkStack/common/networkstackclient:networkstack-client merge aconfig files [common]
+[94756/173788] //packages/modules/NetworkStack/common/networkstackclient:networkstack-aidl-interfaces_interface license metadata
+[94757/173788] //frameworks/base:networksecurity_exported_aconfig_flags_lib aconfig.srcjar [common]
+[94758/173788] //packages/modules/NetworkStack/common/networkstackclient:networkstack-client merge aconfig files [common apex31]
+[94759/173788] //packages/modules/NetworkStack/common/networkstackclient:networkstack-aidl-interfaces-V24-java-source license metadata
+[94760/173788] //packages/modules/NetworkStack:networkstack.flags-aconfig aconfig_declarations
+[94761/173788] //packages/modules/NetworkStack:com.android.networkstack.flags-aconfig-java aconfig.srcjar [common]
+[94762/173788] //frameworks/proto_logging/stats/message/connectivity:networkstackprotos protoc [common]
+[94763/173788] //external/conscrypt:framework-conscrypt-nsc.stubs.system.from-text everything metalava flags config [common]
+[94764/173788] //system/netd/netutils_wrappers:netutils-wrapper-1.0 clang++ NetUtilsWrapper-1.0.cpp
+[94765/173788] //system/netd/netutils_wrappers:netutils-wrapper-1.0 link netutils-wrapper-1.0
+[94766/173788] //system/netd/netutils_wrappers:netutils-wrapper-1.0 strip netutils-wrapper-1.0
+[94767/173788] Install: out/target/product/vsoc_x86_64_only/system/bin/netutils-wrapper-1.0
+[94768/173788] Symlink: out/target/product/vsoc_x86_64_only/system/bin/ip-wrapper-1.0
+[94769/173788] Symlink: out/target/product/vsoc_x86_64_only/system/bin/ip6tables-wrapper-1.0
+[94770/173788] Symlink: out/target/product/vsoc_x86_64_only/system/bin/iptables-wrapper-1.0
+[94771/173788] Symlink: out/target/product/vsoc_x86_64_only/system/bin/ndc-wrapper-1.0
+[94772/173788] Symlink: out/target/product/vsoc_x86_64_only/system/bin/tc-wrapper-1.0
+[94773/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ operations/src/ArgMinMax.cpp [apex31]
+[94774/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ operations/src/Activation.cpp [apex31]
+[94775/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ operations/src/BatchMatmul.cpp [apex31]
+[94776/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ operations/src/BidirectionalSequenceLSTM.cpp [apex31]
+[94777/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ operations/src/ChannelShuffle.cpp [apex31]
+[94778/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ operations/src/BidirectionalSequenceRNN.cpp [apex31]
+[94779/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ operations/src/Broadcast.cpp [apex31]
+[94780/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ operations/src/Densify.cpp [apex31]
+[94781/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ operations/src/Cast.cpp [apex31]
+[94782/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ operations/src/Comparisons.cpp [apex31]
+[94783/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ operations/src/Concatenation.cpp [apex31]
+[94784/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ operations/src/Conv2D.cpp [apex31]
+[94785/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ operations/src/DepthwiseConv2D.cpp [apex31]
+[94786/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ operations/src/Dequantize.cpp [apex31]
+[94787/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ operations/src/Elementwise.cpp [apex31]
+[94788/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ operations/src/ExpandDims.cpp [apex31]
+[94789/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ operations/src/Elu.cpp [apex31]
+[94790/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ operations/src/EmbeddingLookup.cpp [apex31]
+[94791/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ operations/src/Fill.cpp [apex31]
+[94792/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ operations/src/FullyConnected.cpp [apex31]
+[94793/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ operations/src/GenerateProposals.cpp [apex31]
+[94794/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ operations/src/Gather.cpp [apex31]
+[94795/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ operations/src/GroupedConv2D.cpp [apex31]
+[94796/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ operations/src/HashtableLookup.cpp [apex31]
+[94797/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ operations/src/HeatmapMaxKeypoint.cpp [apex31]
+[94798/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ operations/src/L2Normalization.cpp [apex31]
+[94799/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ operations/src/InstanceNormalization.cpp [apex31]
+[94800/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ operations/src/LSHProjection.cpp [apex31]
+[94801/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ operations/src/LSTM.cpp [apex31]
+[94802/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ operations/src/LocalResponseNormalization.cpp [apex31]
+[94803/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ operations/src/LogSoftmax.cpp [apex31]
+[94804/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ operations/src/LogicalAndOr.cpp [apex31]
+[94805/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ operations/src/LogicalNot.cpp [apex31]
+[94806/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ operations/src/MirrorPad.cpp [apex31]
+[94807/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ operations/src/MaximumMinimum.cpp [apex31]
+[94808/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ operations/src/Neg.cpp [apex31]
+[94809/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ operations/src/PRelu.cpp [apex31]
+[94810/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ operations/src/Multinomial.cpp [apex31]
+[94811/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ operations/src/Pow.cpp [apex31]
+[94812/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ operations/src/Quantize.cpp [apex31]
+[94813/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ operations/src/Pooling.cpp [apex31]
+[94814/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ operations/src/Pack.cpp [apex31]
+[94815/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ operations/src/QLSTM.cpp [apex31]
+[94816/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ operations/src/RNN.cpp [apex31]
+[94817/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ operations/src/QuantizedLSTM.cpp [apex31]
+[94818/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ operations/src/Rank.cpp [apex31]
+[94819/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ operations/src/Reduce.cpp [apex31]
+[94820/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ operations/src/Reshape.cpp [apex31]
+[94821/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ operations/src/ResizeImageOps.cpp [apex31]
+[94822/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ operations/src/RoiAlign.cpp [apex31]
+[94823/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ operations/src/Reverse.cpp [apex31]
+[94824/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ operations/src/RoiPooling.cpp [apex31]
+[94825/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ operations/src/SVDF.cpp [apex31]
+[94826/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ operations/src/Select.cpp [apex31]
+[94827/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ operations/src/Slice.cpp [apex31]
+[94828/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ operations/src/SimpleMath.cpp [apex31]
+[94829/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ operations/src/Softmax.cpp [apex31]
+[94830/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ operations/src/Split.cpp [apex31]
+[94831/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ operations/src/Squeeze.cpp [apex31]
+[94832/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ operations/src/StridedSlice.cpp [apex31]
+[94833/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ operations/src/Tile.cpp [apex31]
+[94834/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ operations/src/TopK_V2.cpp [apex31]
+[94835/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ operations/src/Transpose.cpp [apex31]
+[94836/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ operations/src/UnidirectionalSequenceLSTM.cpp [apex31]
+[94837/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ operations/src/TransposeConv2D.cpp [apex31]
+[94838/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ src/OperationsUtils.cpp [apex31]
+[94839/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ operations/src/UnidirectionalSequenceRNN.cpp [apex31]
+[94840/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ src/OperationsValidationUtils.cpp [apex31]
+[94841/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ src/SharedMemoryAndroid.cpp [apex31]
+[94842/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ src/Types.cpp [apex31]
+[94843/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ src/TypeUtils.cpp [apex31]
+[94844/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ src/SharedMemory.cpp [apex31]
+[94845/173788] //hardware/interfaces/neuralnetworks/1.0/utils:neuralnetworks_utils_hal_1_0 clang++ src/Assertions.cpp [apex31]
+[94846/173788] //hardware/interfaces/neuralnetworks/1.0/utils:neuralnetworks_utils_hal_1_0 clang++ src/Burst.cpp [apex31]
+[94847/173788] //hardware/interfaces/neuralnetworks/1.0/utils:neuralnetworks_utils_hal_1_0 clang++ src/Callbacks.cpp [apex31]
+[94848/173788] //hardware/interfaces/neuralnetworks/1.0/utils:neuralnetworks_utils_hal_1_0 clang++ src/Device.cpp [apex31]
+[94849/173788] //hardware/interfaces/neuralnetworks/1.0/utils:neuralnetworks_utils_hal_1_0 clang++ src/Execution.cpp [apex31]
+[94850/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types clang++ src/Validation.cpp [apex31]
+[94851/173788] //packages/modules/NeuralNetworks/common/types:neuralnetworks_types static link neuralnetworks_types.a [apex31]
+[94852/173788] //hardware/interfaces/neuralnetworks/1.0/utils:neuralnetworks_utils_hal_1_0 clang++ src/ProtectCallback.cpp [apex31]
+[94853/173788] //hardware/interfaces/neuralnetworks/1.0/utils:neuralnetworks_utils_hal_1_0 clang++ src/PreparedModel.cpp [apex31]
+[94854/173788] //hardware/interfaces/neuralnetworks/1.0/utils:neuralnetworks_utils_hal_1_0 clang++ src/Service.cpp [apex31]
+[94855/173788] //hardware/interfaces/neuralnetworks/1.1/utils:neuralnetworks_utils_hal_1_1 clang++ src/Assertions.cpp [apex31]
+[94856/173788] //hardware/interfaces/neuralnetworks/1.2/utils:neuralnetworks_utils_hal_1_2 clang++ src/Assertions.cpp [apex31]
+[94857/173788] //hardware/interfaces/neuralnetworks/1.1/utils:neuralnetworks_utils_hal_1_1 clang++ src/Service.cpp [apex31]
+[94858/173788] //hardware/interfaces/neuralnetworks/1.0/utils:neuralnetworks_utils_hal_1_0 clang++ src/Conversions.cpp [apex31]
+[94859/173788] //hardware/interfaces/neuralnetworks/1.1/utils:neuralnetworks_utils_hal_1_1 clang++ src/Device.cpp [apex31]
+[94860/173788] //hardware/interfaces/neuralnetworks/1.1/utils:neuralnetworks_utils_hal_1_1 clang++ src/Conversions.cpp [apex31]
+[94861/173788] //hardware/interfaces/neuralnetworks/1.2/utils:neuralnetworks_utils_hal_1_2 clang++ src/Callbacks.cpp [apex31]
+[94862/173788] //hardware/interfaces/neuralnetworks/1.2/utils:neuralnetworks_utils_hal_1_2 clang++ src/BurstUtils.cpp [apex31]
+[94863/173788] //hardware/interfaces/neuralnetworks/1.2/utils:neuralnetworks_utils_hal_1_2 clang++ src/Burst.cpp [apex31]
+[94864/173788] //hardware/interfaces/neuralnetworks/1.2/utils:neuralnetworks_utils_hal_1_2 clang++ src/Device.cpp [apex31]
+[94865/173788] //hardware/interfaces/neuralnetworks/1.2/utils:neuralnetworks_utils_hal_1_2 clang++ src/Execution.cpp [apex31]
+[94866/173788] //hardware/interfaces/neuralnetworks/1.2/utils:neuralnetworks_utils_hal_1_2 clang++ src/Service.cpp [apex31]
+[94867/173788] //hardware/interfaces/neuralnetworks/1.2/utils:neuralnetworks_utils_hal_1_2 clang++ src/PreparedModel.cpp [apex31]
+[94868/173788] //hardware/interfaces/neuralnetworks/1.3/utils:neuralnetworks_utils_hal_1_3 clang++ src/Assertions.cpp [apex31]
+[94869/173788] //hardware/interfaces/neuralnetworks/1.2/utils:neuralnetworks_utils_hal_1_2 clang++ src/Conversions.cpp [apex31]
+[94870/173788] //hardware/interfaces/neuralnetworks/1.3/utils:neuralnetworks_utils_hal_1_3 clang++ src/Buffer.cpp [apex31]
+[94871/173788] //hardware/interfaces/neuralnetworks/1.3/utils:neuralnetworks_utils_hal_1_3 clang++ src/Callbacks.cpp [apex31]
+ninja: build stopped: interrupted by user.
