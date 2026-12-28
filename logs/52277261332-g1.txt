@@ -1,0 +1,250 @@
+[1109/94450] //external/error_prone:error_prone_core protoc [linux_glibc common]
+[1110/94450] //system/extras/bootctl:bootctl clang++ bootctl.cpp
+[1111/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/secagg/server/secagg_server_enums.proto [apex33]
+[1112/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/client/client_runner_example_data.proto [apex33]
+[1113/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/secagg/shared/secagg_messages.proto [apex33]
+[1114/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/client/diag_codes.proto [apex33]
+[1115/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/client/histogram_counters.proto [apex33]
+[1116/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/client/example_query_result.proto [apex33]
+[1117/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/client/fl_runner.proto [apex33]
+[1118/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/client/engine/engine.proto [apex33]
+[1119/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/client/cache/cache_manifest.proto [apex33]
+[1120/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/client/selector_context.proto [apex33]
+[1121/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/client/http/http_resource_metadata.proto [apex33]
+[1122/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/client/http/java/jni.proto [apex33]
+[1123/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/protos/opstats.proto [apex33]
+[1124/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/protos/task_eligibility_context.proto [apex33]
+[1125/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/protos/selection_criteria.proto [apex33]
+[1126/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/protos/federatedcompute/aggregations.proto [apex33]
+[1127/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/protos/federatedcompute/common.proto [apex33]
+[1128/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/protos/plan.proto [apex33]
+[1129/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/protos/federated_api.proto [apex33]
+[1130/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/protos/federatedcompute/eligibility_eval_tasks.proto [apex33]
+[1131/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/protos/federatedcompute/secure_aggregations.proto [apex33]
+[1132/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/protos/ondevicepersonalization/common.proto [apex33]
+[1133/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/protos/ondevicepersonalization/eligibility_spec.proto [apex33]
+[1134/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/protos/federatedcompute/task_assignments.proto [apex33]
+[1135/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/protos/ondevicepersonalization/exception_reporting.proto [apex33]
+[1136/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc google/protobuf/any.proto [apex33]
+[1137/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/dictionary/dictionary.proto [apex33]
+[1138/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/protos/ondevicepersonalization/task_assignments.proto [apex33]
+[1139/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc google/protobuf/empty.proto [apex33]
+[1140/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc google/protobuf/api.proto [apex33]
+[1141/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc google/protobuf/duration.proto [apex33]
+[1142/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc google/protobuf/source_context.proto [apex33]
+[1143/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc google/protobuf/field_mask.proto [apex33]
+[1144/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc google/protobuf/struct.proto [apex33]
+[1145/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc google/protobuf/timestamp.proto [apex33]
+[1146/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc google/protobuf/type.proto [apex33]
+[1147/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc google/protobuf/wrappers.proto [apex33]
+[1148/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc google/protobuf/compiler/plugin.proto [apex33]
+[1149/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc google/protobuf/descriptor.proto [apex33]
+[1150/94450] //packages/modules/Connectivity/framework:framework-connectivity-javastream-protos protoc [common]
+[1151/94450] //packages/modules/Connectivity/framework:framework-connectivity-javastream-protos protoc [common apex31]
+[1152/94450] //packages/modules/HealthFitness/service/proto/phr:fhirspec-java-proto-lite protoc [common apex34]
+[1153/94450] //frameworks/base/proto:framework-protos protoc [common]
+[1154/94450] //frameworks/native/cmds/atrace:atrace clang++ atrace.cpp
+[1155/94450] //frameworks/native/tracing:frameworks-native-tracing-lite-cc-protos protoc frameworks_native_trace_packet.proto
+[1156/94450] //frameworks/native/tracing:frameworks-native-tracing-winscope-lite-cc-protos protoc winscope/surfaceflinger_layers.proto
+[1157/94450] //frameworks/native/tracing:frameworks-native-tracing-winscope-lite-cc-protos protoc winscope/surfaceflinger_transactions.proto
+[1158/94450] //frameworks/native/tracing:frameworks-native-tracing-winscope-lite-cc-protos protoc winscope/surfaceflinger_common.proto
+[1159/94450] //frameworks/native/tracing:frameworks-native-tracing-winscope-lite-cc-protos protoc winscope/common/rect.proto
+[1160/94450] //frameworks/native/tracing:frameworks-native-tracing-winscope-lite-cc-protos protoc winscope/common/corner_radii.proto
+[1161/94450] //frameworks/native/tracing:frameworks-native-tracing-winscope-lite-cc-protos protoc winscope/layertracegenerator_trace.proto
+[1162/94450] //frameworks/base/proto/tracing:frameworks-base-tracing-winscope-lite-java-protos protoc 1 [linux_glibc common]
+[1163/94450] //frameworks/native/tracing:frameworks-native-tracing-winscope-lite-cc-protos protoc winscope/surfaceflinger_layers.proto
+[1164/94450] //external/federated-compute:federated-compute-java-proto-lite protoc [common apex33]
+[1165/94450] //frameworks/base/proto/tracing:frameworks-base-tracing-winscope-lite-java-protos protoc 0 [linux_glibc common]
+[1166/94450] //system/security/identity:credstore clang++ Credential.cpp
+[1167/94450] //frameworks/native/tracing:frameworks-native-tracing-winscope-lite-cc-protos clang++ proto/frameworks/native/tracing/winscope/common/rect.pb.cc
+[1168/94450] //frameworks/native/tracing:frameworks-native-tracing-winscope-lite-cc-protos protoc winscope/surfaceflinger_transactions.proto
+[1169/94450] //frameworks/native/tracing:frameworks-native-tracing-winscope-lite-cc-protos protoc winscope/surfaceflinger_common.proto
+----GREP----
+37370:[35150/92779] //frameworks/av/media/liberror:libexpectedutils_headers license metadata
+37371:[35151/92779] //frameworks/av/media/liberror:liberror_headers license metadata
+37372-[35152/92779] //system/core/healthd:libhealthd_headers license metadata [apex10000]
+37373-[35153/92779] //frameworks/av/media/audioaidlconversion:libaudio_aidl_conversion_common_util_cpp license metadata
+37374-[35154/92779] //frameworks/av/media/audioaidlconversion:libaudio_aidl_conversion_common_util_ndk license metadata
+--
+37765:[35545/92779] //frameworks/av/media/liberror:libexpectedutils_headers license metadata
+37766:[35546/92779] //frameworks/av/media/liberror:liberror_headers license metadata
+37767-[35547/92779] //frameworks/av/media/audioaidlconversion:libaudio_aidl_conversion_common_util_cpp license metadata
+37768-[35548/92779] //frameworks/av:av-headers license metadata
+37769-[35549/92779] //frameworks/av/media/audioaidlconversion:libaudio_aidl_conversion_common_util_ndk license metadata
+--
+37775:[35555/92779] //frameworks/av/media/liberror:libexpectedutils_headers license metadata [apex10000]
+37776:[35556/92779] //frameworks/av/media/liberror:liberror_headers license metadata [apex10000]
+37777-[35557/92779] //frameworks/av/media/audioaidlconversion:libaudio_aidl_conversion_common_util_cpp license metadata [apex10000]
+37778-[35558/92779] //frameworks/av:av-headers license metadata [apex10000]
+37779-[35559/92779] //frameworks/av/media/audioaidlconversion:libaudio_aidl_conversion_common_util_ndk license metadata [apex10000]
+--
+41240:[39020/92779] //frameworks/av/media/liberror:libexpectedutils_headers license metadata
+41241-[39021/92779] //system/libhwbinder:libhwbinder_headers license metadata
+41242-[39022/92779] //frameworks/native/libs/binder:libbinder_headers license metadata
+41243:[39023/92779] //frameworks/av/media/liberror:libexpectedutils_headers license metadata [apex31]
+41244-[39024/92779] //frameworks/native/libs/binder:libbinder_headers license metadata [apex31]
+41245:[39025/92779] //frameworks/av/media/liberror:libexpectedutils_headers license metadata
+41246:[39026/92779] //frameworks/av/media/liberror:liberror_headers license metadata
+41247-[39027/92779] //system/libhwbinder:libhwbinder_headers license metadata [apex31]
+41248-[39028/92779] //system/libhwbinder:libhwbinder_headers license metadata [apex36]
+41249:[39029/92779] //frameworks/av/media/liberror:liberror_headers license metadata [apex31]
+41250:[39030/92779] //frameworks/av/media/liberror:liberror_headers license metadata
+41251-[39031/92779] //system/libhwbinder:libhwbinder_headers license metadata [apex31]
+41252-[39032/92779] //frameworks/av/media/libmedia:libmedia_datasource_headers license metadata
+41253-[39033/92779] //frameworks/av/media/audioaidlconversion:libaudio_aidl_conversion_common_util_cpp license metadata
+--
+42811:[40591/92779] //external/rust/android-crates-io/crates/thiserror:libthiserror license metadata [apex36]
+42812-[40592/92779] //packages/modules/Connectivity/common:libthreadflags license metadata
+42813-[40593/92779] //frameworks/native/libs/cputimeinstate:libtimeinstate license metadata
+42814-[40594/92779] //packages/modules/Connectivity/common:libthreadflags license metadata [apex31]
+----TAIL----
+system/core/libutils/include/utils/AllocatorTracker.h:205:17: note: expanded from macro 'ANDROID_NEW'
+  205 |     [&]() -> T* {                                                                  \
+      |                 ^
+frameworks/native/libs/gui/CpuConsumer.cpp:50:29: note: in instantiation of function template specialization 'android::sp<android::CpuConsumer>::make<const android::sp<android::IGraphicBufferConsumer> &, unsigned long &, bool &>' requested here
+   50 |     return sp<CpuConsumer>::make(bq, maxLockedBuffers, controlledByApp);
+      |                             ^
+frameworks/native/libs/gui/include/gui/CpuConsumer.h:128:26: note: 'CpuConsumer' has been explicitly marked deprecated here
+  128 |             __attribute((deprecated("Prefer ctors that create their own surface and consumer.")));
+      |                          ^
+frameworks/native/libs/gui/include/gui/ConsumerBase.h:245:49: note: unnamed type used in template argument was declared here
+  245 |             BufferFreedCallback onBufferFreed = [](auto&) {});
+      |                                                 ^
+frameworks/native/libs/gui/include/gui/ConsumerBase.h:245:49: note: unnamed type used in template argument was declared here
+frameworks/native/libs/gui/include/gui/ConsumerBase.h:245:49: note: unnamed type used in template argument was declared here
+frameworks/native/libs/gui/include/gui/ConsumerBase.h:245:49: note: unnamed type used in template argument was declared here
+frameworks/native/libs/gui/include/gui/ConsumerBase.h:245:49: note: unnamed type used in template argument was declared here
+1 warning generated.
+[44122/92779] //frameworks/native/libs/gui:libgui clang++ Surface.cpp
+frameworks/native/libs/gui/Surface.cpp:2276:12: warning: 'getWideColorSupport' is deprecated [-Wdeprecated-declarations]
+ 2276 |     return getWideColorSupport(outSupport);
+      |            ^
+frameworks/native/libs/gui/include/gui/Surface.h:370:66: note: 'getWideColorSupport' has been explicitly marked deprecated here
+  370 |     status_t getWideColorSupport(bool* supported) __attribute__((__deprecated__));
+      |                                                                  ^
+frameworks/native/libs/gui/Surface.cpp:2281:12: warning: 'getHdrSupport' is deprecated [-Wdeprecated-declarations]
+ 2281 |     return getHdrSupport(outSupport);
+      |            ^
+frameworks/native/libs/gui/include/gui/Surface.h:371:60: note: 'getHdrSupport' has been explicitly marked deprecated here
+  371 |     status_t getHdrSupport(bool* supported) __attribute__((__deprecated__));
+      |                                                            ^
+2 warnings generated.
+[44123/92779] //frameworks/native/libs/gui:libgui clang++ Choreographer.cpp
+[44124/92779] //frameworks/native/libs/gui:libgui clang++ Flags.cpp
+[44125/92779] //frameworks/native/libs/gui:libgui clang++ DisplayEventDispatcher.cpp
+[44126/92779] //frameworks/native/libs/gui:libgui clang++ DisplayEventReceiver.cpp
+[44127/92779] //frameworks/native/libs/gui:libgui clang++ IProducerListener.cpp
+[44128/92779] //frameworks/native/libs/gui:libgui clang++ OoprTransaction.cpp
+[44129/92779] //frameworks/native/libs/gui:libgui clang++ LayerMetadata.cpp
+[44130/92779] //frameworks/native/libs/gui:libgui clang++ BLASTBufferQueue.cpp
+[44131/92779] //frameworks/native/libs/gui:libgui clang++ GLConsumer.cpp
+In file included from frameworks/native/libs/gui/GLConsumer.cpp:36:
+In file included from frameworks/native/libs/gui/include/gui/BufferItem.h:22:
+In file included from frameworks/native/libs/gui/include/gui/HdrMetadata.h:20:
+In file included from frameworks/native/libs/ui/include/ui/GraphicTypes.h:22:
+In file included from out/soong/.intermediates/hardware/interfaces/graphics/common/aidl/android.hardware.graphics.common-V7-ndk-source/gen/include/aidl/android/hardware/graphics/common/Cta861_3.h:18:
+In file included from frameworks/native/libs/binder/ndk/include_cpp/android/binder_to_string.h:38:
+system/core/libutils/include/utils/StrongPointer.h:211:24: warning: 'GLConsumer' is deprecated: Prefer ctors that create their own surface and consumer. [-Wdeprecated-declarations]
+  211 |     T* t = ANDROID_NEW(T, std::forward<Args>(args)...);
+      |                        ^
+system/core/libutils/include/utils/StrongPointer.h:211:12: note: while substituting into a lambda expression here
+  211 |     T* t = ANDROID_NEW(T, std::forward<Args>(args)...);
+      |            ^
+system/core/libutils/include/utils/AllocatorTracker.h:205:17: note: expanded from macro 'ANDROID_NEW'
+  205 |     [&]() -> T* {                                                                  \
+      |                 ^
+frameworks/native/libs/gui/GLConsumer.cpp:124:28: note: in instantiation of function template specialization 'android::sp<android::GLConsumer>::make<const android::sp<android::IGraphicBufferConsumer> &, unsigned int &, unsigned int &, bool &, bool &>' requested here
+  124 |     return sp<GLConsumer>::make(bq, tex, textureTarget, useFenceSync, isControlledByApp);
+      |                            ^
+frameworks/native/libs/gui/include/gui/GLConsumer.h:322:26: note: 'GLConsumer' has been explicitly marked deprecated here
+  322 |             __attribute((deprecated("Prefer ctors that create their own surface and consumer.")));
+      |                          ^
+In file included from frameworks/native/libs/gui/GLConsumer.cpp:36:
+In file included from frameworks/native/libs/gui/include/gui/BufferItem.h:22:
+In file included from frameworks/native/libs/gui/include/gui/HdrMetadata.h:20:
+In file included from frameworks/native/libs/ui/include/ui/GraphicTypes.h:22:
+In file included from out/soong/.intermediates/hardware/interfaces/graphics/common/aidl/android.hardware.graphics.common-V7-ndk-source/gen/include/aidl/android/hardware/graphics/common/Cta861_3.h:18:
+In file included from frameworks/native/libs/binder/ndk/include_cpp/android/binder_to_string.h:38:
+system/core/libutils/include/utils/StrongPointer.h:211:24: warning: 'GLConsumer' is deprecated: Prefer ctors that create their own surface and consumer. [-Wdeprecated-declarations]
+  211 |     T* t = ANDROID_NEW(T, std::forward<Args>(args)...);
+      |                        ^
+system/core/libutils/include/utils/StrongPointer.h:211:12: note: while substituting into a lambda expression here
+  211 |     T* t = ANDROID_NEW(T, std::forward<Args>(args)...);
+      |            ^
+system/core/libutils/include/utils/AllocatorTracker.h:205:17: note: expanded from macro 'ANDROID_NEW'
+  205 |     [&]() -> T* {                                                                  \
+      |                 ^
+frameworks/native/libs/gui/GLConsumer.cpp:129:28: note: in instantiation of function template specialization 'android::sp<android::GLConsumer>::make<const android::sp<android::IGraphicBufferConsumer> &, unsigned int &, bool &, bool &>' requested here
+  129 |     return sp<GLConsumer>::make(bq, textureTarget, useFenceSync, isControlledByApp);
+      |                            ^
+frameworks/native/libs/gui/include/gui/GLConsumer.h:326:26: note: 'GLConsumer' has been explicitly marked deprecated here
+  326 |             __attribute((deprecated("Prefer ctors that create their own surface and consumer.")));
+      |                          ^
+frameworks/native/libs/gui/include/gui/GLConsumer.h:264:49: note: unnamed type used in template argument was declared here
+  264 |             BufferFreedCallback onBufferFreed = [](auto&) {}) override;
+      |                                                 ^
+frameworks/native/libs/gui/include/gui/GLConsumer.h:264:49: note: unnamed type used in template argument was declared here
+frameworks/native/libs/gui/include/gui/GLConsumer.h:264:49: note: unnamed type used in template argument was declared here
+frameworks/native/libs/gui/include/gui/GLConsumer.h:264:49: note: unnamed type used in template argument was declared here
+frameworks/native/libs/gui/include/gui/GLConsumer.h:264:49: note: unnamed type used in template argument was declared here
+2 warnings generated.
+[44132/92779] //frameworks/native/libs/gui:libgui clang++ ISurfaceComposer.cpp
+[44133/92779] //frameworks/native/libs/gui:libgui clang++ DisplayLuts.cpp
+[44134/92779] //frameworks/native/libs/gui:libgui clang++ ITransactionCompletedListener.cpp
+[44135/92779] //frameworks/native/libs/gui:libgui clang++ IGraphicBufferProducer.cpp
+frameworks/native/libs/gui/IGraphicBufferProducer.cpp:859:18: warning: 'writeCString' is deprecated: use AIDL, writeString* instead [-Wdeprecated-declarations]
+  859 |             data.writeCString(it.name.c_str());
+      |                  ^
+frameworks/native/libs/binder/include/binder/Parcel.h:184:28: note: 'writeCString' has been explicitly marked deprecated here
+  184 |             __attribute__((deprecated("use AIDL, writeString* instead")));
+      |                            ^
+frameworks/native/libs/gui/IGraphicBufferProducer.cpp:1719:41: warning: 'readCString' is deprecated: use AIDL, use readString* [-Wdeprecated-declarations]
+ 1719 |                 const char* name = data.readCString();
+      |                                         ^
+frameworks/native/libs/binder/include/binder/Parcel.h:442:28: note: 'readCString' has been explicitly marked deprecated here
+  442 |             __attribute__((deprecated("use AIDL, use readString*")));
+      |                            ^
+2 warnings generated.
+[44136/92779] //frameworks/native/libs/gui:libgui clang++ OccupancyTracker.cpp
+[44137/92779] //frameworks/native/libs/gui:libgui clang++ LayerStatePermissions.cpp
+[44138/92779] //frameworks/native/libs/gui:libgui clang++ StreamSplitter.cpp
+[44139/92779] //frameworks/native/libs/gui:libgui clang++ SyncFeatures.cpp
+[44140/92779] //frameworks/native/libs/gui:libgui clang++ ScreenCaptureResults.cpp
+[44141/92779] //frameworks/native/libs/gui:libgui clang++ LayerState.cpp
+[44142/92779] //frameworks/native/libs/gui:libgui clang++ view/Surface.cpp
+[44143/92779] //frameworks/native/libs/gui:libgui clang++ VsyncEventData.cpp
+[44144/92779] //frameworks/native/libs/gui:libgui clang++ SurfaceControl.cpp
+[44145/92779] //frameworks/native/libs/gui:libgui clang++ OoprQueue.cpp
+[44146/92779] //frameworks/native/libs/gui:libgui clang++ bufferqueue/1.0/B2HProducerListener.cpp
+[44147/92779] //frameworks/native/libs/gui:libgui clang++ WindowInfosListenerReporter.cpp
+[44148/92779] //frameworks/native/libs/gui:libgui clang++ view/SurfaceControl.cpp
+[44149/92779] //frameworks/native/libs/gui:libgui clang++ bufferqueue/2.0/B2HProducerListener.cpp
+[44150/92779] //frameworks/native/libs/gui:libgui clang++ TransactionState.cpp
+[44151/92779] //frameworks/native/libs/gui:libgui_mocks clang++ android/gui/FrameEvent.cpp
+[44152/92779] //frameworks/native/libs/gui:libgui clang++ bufferqueue/1.0/H2BGraphicBufferProducer.cpp
+[44153/92779] //frameworks/native/libs/gui:libgui clang++ bufferqueue/2.0/H2BGraphicBufferProducer.cpp
+[44154/92779] //frameworks/base/libs/hwui:libhwui sysprop HWUIProperties.sysprop
+[44155/92779] //frameworks/native/libs/gui:libgui clang++ bufferqueue/2.0/Surface2HGraphicBufferProducer.cpp
+[44156/92779] //system/incremental_delivery/incfs:libincfs clang incfs_ndk.c
+[44157/92779] //frameworks/native/libs/gui:libgui clang++ bufferqueue/1.0/Surface2HGraphicBufferProducer.cpp
+[44158/92779] //system/incremental_delivery/incfs:libincfs clang++ path.cpp
+[44159/92779] //system/incremental_delivery/incfs:libincfs clang incfs_ndk.c [apex37]
+[44160/92779] //frameworks/native/libs/gui:libgui clang++ SurfaceComposerClient.cpp
+[44161/92779] //system/incremental_delivery/incfs:libincfs clang++ incfs.cpp
+[44162/92779] //system/incremental_delivery/incfs:libincfs clang++ MountRegistry.cpp
+[44163/92779] //frameworks/native/libs/gui:libgui_mocks clang++ mock/GraphicBufferConsumer.cpp
+[44164/92779] //system/incremental_delivery/incfs:libincfs link libincfs.so
+[44165/92779] //system/incremental_delivery/incfs:libincfs clang++ path.cpp [apex37]
+[44166/92779] //system/incremental_delivery/incfs:libincfs strip libincfs.so
+[44167/92779] //system/incremental_delivery/incfs:libincfs generate toc libincfs.so
+[44168/92779] //system/incremental_delivery/incfs:libincfs copy libincfs.so
+[44169/92779] //system/incremental_delivery/incfs:libincfs clang++ incfs.cpp [apex37]
+[44170/92779] Install: out/target/product/vsoc_x86_64_only/system/lib64/libincfs.so
+[44171/92779] //system/incremental_delivery/libdataloader:libdataloader link libdataloader.so
+[44172/92779] //system/incremental_delivery/libdataloader:libdataloader strip libdataloader.so
+[44173/92779] //system/incremental_delivery/libdataloader:libdataloader generate toc libdataloader.so
+[44174/92779] //system/incremental_delivery/libdataloader:libdataloader copy libdataloader.so
+[44175/92779] Install: out/target/product/vsoc_x86_64_only/system/lib64/libdataloader.so
+[44176/92779] //system/incremental_delivery/incfs:libincfs clang++ MountRegistry.cpp [apex37]
+[44177/92779] //system/incremental_delivery/incfs:libincfs static link libincfs.a [apex37]
+ninja: build stopped: interrupted by user.
