@@ -28,7 +28,7 @@ jobs:
         sudo lvcreate -l 100%FREE -n lv vg
         sudo apt-get update -qq && sudo apt-get install -y -qq btrfs-progs
         sudo mkfs.btrfs -q /dev/vg/lv
-        sudo mkdir /aosp && sudo mount -o compress-force=zstd:3 /dev/vg/lv /aosp && sudo chown $USER /aosp
+        sudo mkdir /aosp && sudo mount -o compress-force=zstd:7 /dev/vg/lv /aosp && sudo chown $USER /aosp
         df -h / /mnt /aosp; nproc; free -h
     - name: Install repo
       run: |
@@ -88,37 +88,46 @@ jobs:
         echo 'TARGET_NO_KERNEL_OVERRIDE := true' >> device/google/cuttlefish/vsoc_x86_64_only/BoardConfig.mk
         find /aosp -exec touch -h -d 2026-01-01 {} +
         touch device/darker/cf/*.mk device/google/cuttlefish/vsoc_x86_64_only/BoardConfig.mk
+    - name: Install disk tools
+      run: |
+        sudo apt-get install -y -qq libarchive-tools duperemove
     - name: Restore saved out
       env:
         GH_TOKEN: ${{ github.token }}
       run: |
-        id=$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts?per_page=100" --jq '[.artifacts[]|select((.name|test("^out[0-9]+$")) and (.expired|not))]|sort_by(.created_at)|last|.id // empty')
+        id=$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts?per_page=100" --jq '[.artifacts[]|select((.name|test("^out[0-9]+$")) and (.expired|not) and .id != 18023109560)]|sort_by(.created_at)|last|.id // empty')
         if [ -z "$id" ]; then echo "no saved out"; exit 0; fi
         cd /aosp
-        gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > a.zip
-        unzip -p a.zip out.tar.zst | tar -I zstd -xpf - && rm a.zip
+        gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" | bsdtar -xOf - out.tar.zst | tar -I zstd -xpf -
         du -sh out
+    - name: Deduplicate out
+      continue-on-error: true
+      run: |
+        df -h /aosp | tail -1
+        timeout 30m sudo duperemove -dr -q /aosp/out > /dev/null || true
+        sync; sleep 30
+        echo "::notice title=dedupe::$(df -h /aosp | tail -1)"
     - name: Build
       shell: bash
       run: |
         set +e
-        sudo btrfs filesystem mkswapfile --size 40g /aosp/swap && sudo swapon /aosp/swap
+        sudo btrfs filesystem mkswapfile --size 4g /aosp/swap && sudo swapon /aosp/swap
         echo zstd | sudo tee /sys/module/zswap/parameters/compressor
         echo 1 | sudo tee /sys/module/zswap/parameters/enabled
-        printf '%s\n' 'cd /aosp' 'export SKIP_ABI_CHECKS=true' 'export SOONG_ALLOW_MISSING_DEPENDENCIES=true' 'source build/envsetup.sh && breakfast cf userdebug && timeout 200m build/soong/soong_ui.bash --make-mode nothing && echo 4k-noabi > out/.cfg_id && sudo swapoff /aosp/swap && sudo rm /aosp/swap && sudo btrfs filesystem mkswapfile --size 8g /aosp/swap && sudo swapon /aosp/swap && timeout 110m build/soong/soong_ui.bash --make-mode -k systemimage systemextimage productimage vendorimage bootimage initbootimage vendorbootimage vbmetaimage vbmetasystemimage superimage' > /tmp/b.sh
+        printf '%s\n' 'cd /aosp' 'export SKIP_ABI_CHECKS=true' 'export SOONG_ALLOW_MISSING_DEPENDENCIES=true' 'source build/envsetup.sh && breakfast cf userdebug && timeout 200m build/soong/soong_ui.bash --make-mode nothing && echo 4k-noabi > out/.cfg_id && sudo swapoff /aosp/swap && sudo rm /aosp/swap && sudo btrfs filesystem mkswapfile --size 4g /aosp/swap && sudo swapon /aosp/swap && timeout 110m build/soong/soong_ui.bash --make-mode -k systemimage systemextimage productimage vendorimage bootimage initbootimage vendorbootimage vbmetaimage vbmetasystemimage superimage' > /tmp/b.sh
         n=$(cd /aosp && ls out/combined-custom_cf*.ninja 2>/dev/null | head -1)
         echo "::notice title=plan::ninja file: ${n:-none}"
         if [ "$(cat /aosp/out/.cfg_id 2>/dev/null)" != 4k-noabi ]; then n=; rm -rf /aosp/out/soong/.intermediates; echo "::notice title=plan::config changed, full analysis"; fi
         if [ -n "$n" ]; then
           sudo swapoff /aosp/swap; sudo rm -f /aosp/swap
-          sudo btrfs filesystem mkswapfile --size 8g /aosp/swap && sudo swapon /aosp/swap
-          printf '%s\n' 'cd /aosp' 'J=$(ls -d $PWD/prebuilts/jdk/jdk*/linux-x86 | sort -V | tail -1)' 'export JAVA_HOME=$J ANDROID_JAVA_HOME=$J PATH=$J/bin:$PATH' 'java -version' "timeout 265m prebuilts/build-tools/linux-x86/bin/ninja -f $n -j6 -k 0 systemimage systemextimage productimage vendorimage bootimage initbootimage vendorbootimage vbmetaimage vbmetasystemimage superimage" > /tmp/b.sh
+          sudo btrfs filesystem mkswapfile --size 4g /aosp/swap && sudo swapon /aosp/swap
+          printf '%s\n' 'cd /aosp' 'J=$(ls -d $PWD/prebuilts/jdk/jdk*/linux-x86 | sort -V | tail -1)' 'export JAVA_HOME=$J ANDROID_JAVA_HOME=$J PATH=$J/bin:$PATH' 'java -version' "timeout 225m prebuilts/build-tools/linux-x86/bin/ninja -f $n -j6 -k 0 systemimage systemextimage productimage vendorimage bootimage initbootimage vendorbootimage vbmetaimage vbmetasystemimage superimage" > /tmp/b.sh
         fi
         touch /tmp/b.log
         ( while sleep 120; do free -h | sed -n '2,3p'; df -h /aosp | tail -1; tail -n1 /tmp/b.log; done ) &
         mon=$!
         sudo systemctl stop systemd-oomd.service systemd-oomd.socket
-        ( while sleep 60; do f=$(df -BG --output=avail /aosp | tail -1 | tr -dc 0-9); if [ "$f" -lt 18 ]; then touch /tmp/diskstop; sudo pkill -INT -x ninja; break; fi; done ) &
+        ( while sleep 60; do f=$(df -BG --output=avail /aosp | tail -1 | tr -dc 0-9); if [ "$f" -lt 5 ]; then touch /tmp/diskstop; sudo pkill -INT -x ninja; break; fi; done ) &
         sudo systemd-run --scope -q -p MemoryHigh=14G -p MemoryMax=15G -p OOMPolicy=continue sudo -u "$USER" -H bash /tmp/b.sh > /tmp/b.log 2>&1
         rc=$?
         kill $mon
@@ -158,11 +167,12 @@ jobs:
         sudo swapoff /aosp/swap 2>/dev/null || true
         sudo rm -f /aosp/swap
         df -h /aosp
-        tar -I "zstd -T0 -3" -cf out.tar.zst out
+        tar --remove-files -I "zstd -T0 -3" -cf out.tar.zst out
         rm -rf out
         ls -lh out.tar.zst
+      id: pack
     - uses: actions/upload-artifact@v4
-      if: ${{ !cancelled() && steps.build.outputs.done != 'true' }}
+      if: ${{ !cancelled() && steps.pack.outcome == 'success' && steps.build.outputs.done != 'true' }}
       with:
         name: out5
         path: /aosp/out.tar.zst
@@ -197,7 +207,7 @@ jobs:
         sudo lvcreate -l 100%FREE -n lv vg
         sudo apt-get update -qq && sudo apt-get install -y -qq btrfs-progs
         sudo mkfs.btrfs -q /dev/vg/lv
-        sudo mkdir /aosp && sudo mount -o compress-force=zstd:3 /dev/vg/lv /aosp && sudo chown $USER /aosp
+        sudo mkdir /aosp && sudo mount -o compress-force=zstd:7 /dev/vg/lv /aosp && sudo chown $USER /aosp
         df -h / /mnt /aosp; nproc; free -h
     - name: Install repo
       run: |
@@ -257,37 +267,46 @@ jobs:
         echo 'TARGET_NO_KERNEL_OVERRIDE := true' >> device/google/cuttlefish/vsoc_x86_64_only/BoardConfig.mk
         find /aosp -exec touch -h -d 2026-01-01 {} +
         touch device/darker/cf/*.mk device/google/cuttlefish/vsoc_x86_64_only/BoardConfig.mk
+    - name: Install disk tools
+      run: |
+        sudo apt-get install -y -qq libarchive-tools duperemove
     - name: Restore saved out
       env:
         GH_TOKEN: ${{ github.token }}
       run: |
-        id=$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts?per_page=100" --jq '[.artifacts[]|select((.name|test("^out[0-9]+$")) and (.expired|not))]|sort_by(.created_at)|last|.id // empty')
+        id=$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts?per_page=100" --jq '[.artifacts[]|select((.name|test("^out[0-9]+$")) and (.expired|not) and .id != 18023109560)]|sort_by(.created_at)|last|.id // empty')
         if [ -z "$id" ]; then echo "no saved out"; exit 0; fi
         cd /aosp
-        gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > a.zip
-        unzip -p a.zip out.tar.zst | tar -I zstd -xpf - && rm a.zip
+        gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" | bsdtar -xOf - out.tar.zst | tar -I zstd -xpf -
         du -sh out
+    - name: Deduplicate out
+      continue-on-error: true
+      run: |
+        df -h /aosp | tail -1
+        timeout 30m sudo duperemove -dr -q /aosp/out > /dev/null || true
+        sync; sleep 30
+        echo "::notice title=dedupe::$(df -h /aosp | tail -1)"
     - name: Build
       shell: bash
       run: |
         set +e
-        sudo btrfs filesystem mkswapfile --size 40g /aosp/swap && sudo swapon /aosp/swap
+        sudo btrfs filesystem mkswapfile --size 4g /aosp/swap && sudo swapon /aosp/swap
         echo zstd | sudo tee /sys/module/zswap/parameters/compressor
         echo 1 | sudo tee /sys/module/zswap/parameters/enabled
-        printf '%s\n' 'cd /aosp' 'export SKIP_ABI_CHECKS=true' 'export SOONG_ALLOW_MISSING_DEPENDENCIES=true' 'source build/envsetup.sh && breakfast cf userdebug && timeout 200m build/soong/soong_ui.bash --make-mode nothing && echo 4k-noabi > out/.cfg_id && sudo swapoff /aosp/swap && sudo rm /aosp/swap && sudo btrfs filesystem mkswapfile --size 8g /aosp/swap && sudo swapon /aosp/swap && timeout 110m build/soong/soong_ui.bash --make-mode -k systemimage systemextimage productimage vendorimage bootimage initbootimage vendorbootimage vbmetaimage vbmetasystemimage superimage' > /tmp/b.sh
+        printf '%s\n' 'cd /aosp' 'export SKIP_ABI_CHECKS=true' 'export SOONG_ALLOW_MISSING_DEPENDENCIES=true' 'source build/envsetup.sh && breakfast cf userdebug && timeout 200m build/soong/soong_ui.bash --make-mode nothing && echo 4k-noabi > out/.cfg_id && sudo swapoff /aosp/swap && sudo rm /aosp/swap && sudo btrfs filesystem mkswapfile --size 4g /aosp/swap && sudo swapon /aosp/swap && timeout 110m build/soong/soong_ui.bash --make-mode -k systemimage systemextimage productimage vendorimage bootimage initbootimage vendorbootimage vbmetaimage vbmetasystemimage superimage' > /tmp/b.sh
         n=$(cd /aosp && ls out/combined-custom_cf*.ninja 2>/dev/null | head -1)
         echo "::notice title=plan::ninja file: ${n:-none}"
         if [ "$(cat /aosp/out/.cfg_id 2>/dev/null)" != 4k-noabi ]; then n=; rm -rf /aosp/out/soong/.intermediates; echo "::notice title=plan::config changed, full analysis"; fi
         if [ -n "$n" ]; then
           sudo swapoff /aosp/swap; sudo rm -f /aosp/swap
-          sudo btrfs filesystem mkswapfile --size 8g /aosp/swap && sudo swapon /aosp/swap
-          printf '%s\n' 'cd /aosp' 'J=$(ls -d $PWD/prebuilts/jdk/jdk*/linux-x86 | sort -V | tail -1)' 'export JAVA_HOME=$J ANDROID_JAVA_HOME=$J PATH=$J/bin:$PATH' 'java -version' "timeout 265m prebuilts/build-tools/linux-x86/bin/ninja -f $n -j6 -k 0 systemimage systemextimage productimage vendorimage bootimage initbootimage vendorbootimage vbmetaimage vbmetasystemimage superimage" > /tmp/b.sh
+          sudo btrfs filesystem mkswapfile --size 4g /aosp/swap && sudo swapon /aosp/swap
+          printf '%s\n' 'cd /aosp' 'J=$(ls -d $PWD/prebuilts/jdk/jdk*/linux-x86 | sort -V | tail -1)' 'export JAVA_HOME=$J ANDROID_JAVA_HOME=$J PATH=$J/bin:$PATH' 'java -version' "timeout 225m prebuilts/build-tools/linux-x86/bin/ninja -f $n -j6 -k 0 systemimage systemextimage productimage vendorimage bootimage initbootimage vendorbootimage vbmetaimage vbmetasystemimage superimage" > /tmp/b.sh
         fi
         touch /tmp/b.log
         ( while sleep 120; do free -h | sed -n '2,3p'; df -h /aosp | tail -1; tail -n1 /tmp/b.log; done ) &
         mon=$!
         sudo systemctl stop systemd-oomd.service systemd-oomd.socket
-        ( while sleep 60; do f=$(df -BG --output=avail /aosp | tail -1 | tr -dc 0-9); if [ "$f" -lt 18 ]; then touch /tmp/diskstop; sudo pkill -INT -x ninja; break; fi; done ) &
+        ( while sleep 60; do f=$(df -BG --output=avail /aosp | tail -1 | tr -dc 0-9); if [ "$f" -lt 5 ]; then touch /tmp/diskstop; sudo pkill -INT -x ninja; break; fi; done ) &
         sudo systemd-run --scope -q -p MemoryHigh=14G -p MemoryMax=15G -p OOMPolicy=continue sudo -u "$USER" -H bash /tmp/b.sh > /tmp/b.log 2>&1
         rc=$?
         kill $mon
@@ -327,11 +346,12 @@ jobs:
         sudo swapoff /aosp/swap 2>/dev/null || true
         sudo rm -f /aosp/swap
         df -h /aosp
-        tar -I "zstd -T0 -3" -cf out.tar.zst out
+        tar --remove-files -I "zstd -T0 -3" -cf out.tar.zst out
         rm -rf out
         ls -lh out.tar.zst
+      id: pack
     - uses: actions/upload-artifact@v4
-      if: ${{ !cancelled() && steps.build.outputs.done != 'true' }}
+      if: ${{ !cancelled() && steps.pack.outcome == 'success' && steps.build.outputs.done != 'true' }}
       with:
         name: out6
         path: /aosp/out.tar.zst
@@ -368,7 +388,7 @@ jobs:
         sudo lvcreate -l 100%FREE -n lv vg
         sudo apt-get update -qq && sudo apt-get install -y -qq btrfs-progs
         sudo mkfs.btrfs -q /dev/vg/lv
-        sudo mkdir /aosp && sudo mount -o compress-force=zstd:3 /dev/vg/lv /aosp && sudo chown $USER /aosp
+        sudo mkdir /aosp && sudo mount -o compress-force=zstd:7 /dev/vg/lv /aosp && sudo chown $USER /aosp
         df -h / /mnt /aosp; nproc; free -h
     - name: Install repo
       run: |
@@ -428,37 +448,46 @@ jobs:
         echo 'TARGET_NO_KERNEL_OVERRIDE := true' >> device/google/cuttlefish/vsoc_x86_64_only/BoardConfig.mk
         find /aosp -exec touch -h -d 2026-01-01 {} +
         touch device/darker/cf/*.mk device/google/cuttlefish/vsoc_x86_64_only/BoardConfig.mk
+    - name: Install disk tools
+      run: |
+        sudo apt-get install -y -qq libarchive-tools duperemove
     - name: Restore saved out
       env:
         GH_TOKEN: ${{ github.token }}
       run: |
-        id=$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts?per_page=100" --jq '[.artifacts[]|select((.name|test("^out[0-9]+$")) and (.expired|not))]|sort_by(.created_at)|last|.id // empty')
+        id=$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts?per_page=100" --jq '[.artifacts[]|select((.name|test("^out[0-9]+$")) and (.expired|not) and .id != 18023109560)]|sort_by(.created_at)|last|.id // empty')
         if [ -z "$id" ]; then echo "no saved out"; exit 0; fi
         cd /aosp
-        gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > a.zip
-        unzip -p a.zip out.tar.zst | tar -I zstd -xpf - && rm a.zip
+        gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" | bsdtar -xOf - out.tar.zst | tar -I zstd -xpf -
         du -sh out
+    - name: Deduplicate out
+      continue-on-error: true
+      run: |
+        df -h /aosp | tail -1
+        timeout 30m sudo duperemove -dr -q /aosp/out > /dev/null || true
+        sync; sleep 30
+        echo "::notice title=dedupe::$(df -h /aosp | tail -1)"
     - name: Build
       shell: bash
       run: |
         set +e
-        sudo btrfs filesystem mkswapfile --size 40g /aosp/swap && sudo swapon /aosp/swap
+        sudo btrfs filesystem mkswapfile --size 4g /aosp/swap && sudo swapon /aosp/swap
         echo zstd | sudo tee /sys/module/zswap/parameters/compressor
         echo 1 | sudo tee /sys/module/zswap/parameters/enabled
-        printf '%s\n' 'cd /aosp' 'export SKIP_ABI_CHECKS=true' 'export SOONG_ALLOW_MISSING_DEPENDENCIES=true' 'source build/envsetup.sh && breakfast cf userdebug && timeout 200m build/soong/soong_ui.bash --make-mode nothing && echo 4k-noabi > out/.cfg_id && sudo swapoff /aosp/swap && sudo rm /aosp/swap && sudo btrfs filesystem mkswapfile --size 8g /aosp/swap && sudo swapon /aosp/swap && timeout 110m build/soong/soong_ui.bash --make-mode -k systemimage systemextimage productimage vendorimage bootimage initbootimage vendorbootimage vbmetaimage vbmetasystemimage superimage' > /tmp/b.sh
+        printf '%s\n' 'cd /aosp' 'export SKIP_ABI_CHECKS=true' 'export SOONG_ALLOW_MISSING_DEPENDENCIES=true' 'source build/envsetup.sh && breakfast cf userdebug && timeout 200m build/soong/soong_ui.bash --make-mode nothing && echo 4k-noabi > out/.cfg_id && sudo swapoff /aosp/swap && sudo rm /aosp/swap && sudo btrfs filesystem mkswapfile --size 4g /aosp/swap && sudo swapon /aosp/swap && timeout 110m build/soong/soong_ui.bash --make-mode -k systemimage systemextimage productimage vendorimage bootimage initbootimage vendorbootimage vbmetaimage vbmetasystemimage superimage' > /tmp/b.sh
         n=$(cd /aosp && ls out/combined-custom_cf*.ninja 2>/dev/null | head -1)
         echo "::notice title=plan::ninja file: ${n:-none}"
         if [ "$(cat /aosp/out/.cfg_id 2>/dev/null)" != 4k-noabi ]; then n=; rm -rf /aosp/out/soong/.intermediates; echo "::notice title=plan::config changed, full analysis"; fi
         if [ -n "$n" ]; then
           sudo swapoff /aosp/swap; sudo rm -f /aosp/swap
-          sudo btrfs filesystem mkswapfile --size 8g /aosp/swap && sudo swapon /aosp/swap
-          printf '%s\n' 'cd /aosp' 'J=$(ls -d $PWD/prebuilts/jdk/jdk*/linux-x86 | sort -V | tail -1)' 'export JAVA_HOME=$J ANDROID_JAVA_HOME=$J PATH=$J/bin:$PATH' 'java -version' "timeout 265m prebuilts/build-tools/linux-x86/bin/ninja -f $n -j6 -k 0 systemimage systemextimage productimage vendorimage bootimage initbootimage vendorbootimage vbmetaimage vbmetasystemimage superimage" > /tmp/b.sh
+          sudo btrfs filesystem mkswapfile --size 4g /aosp/swap && sudo swapon /aosp/swap
+          printf '%s\n' 'cd /aosp' 'J=$(ls -d $PWD/prebuilts/jdk/jdk*/linux-x86 | sort -V | tail -1)' 'export JAVA_HOME=$J ANDROID_JAVA_HOME=$J PATH=$J/bin:$PATH' 'java -version' "timeout 225m prebuilts/build-tools/linux-x86/bin/ninja -f $n -j6 -k 0 systemimage systemextimage productimage vendorimage bootimage initbootimage vendorbootimage vbmetaimage vbmetasystemimage superimage" > /tmp/b.sh
         fi
         touch /tmp/b.log
         ( while sleep 120; do free -h | sed -n '2,3p'; df -h /aosp | tail -1; tail -n1 /tmp/b.log; done ) &
         mon=$!
         sudo systemctl stop systemd-oomd.service systemd-oomd.socket
-        ( while sleep 60; do f=$(df -BG --output=avail /aosp | tail -1 | tr -dc 0-9); if [ "$f" -lt 18 ]; then touch /tmp/diskstop; sudo pkill -INT -x ninja; break; fi; done ) &
+        ( while sleep 60; do f=$(df -BG --output=avail /aosp | tail -1 | tr -dc 0-9); if [ "$f" -lt 5 ]; then touch /tmp/diskstop; sudo pkill -INT -x ninja; break; fi; done ) &
         sudo systemd-run --scope -q -p MemoryHigh=14G -p MemoryMax=15G -p OOMPolicy=continue sudo -u "$USER" -H bash /tmp/b.sh > /tmp/b.log 2>&1
         rc=$?
         kill $mon
@@ -498,11 +527,12 @@ jobs:
         sudo swapoff /aosp/swap 2>/dev/null || true
         sudo rm -f /aosp/swap
         df -h /aosp
-        tar -I "zstd -T0 -3" -cf out.tar.zst out
+        tar --remove-files -I "zstd -T0 -3" -cf out.tar.zst out
         rm -rf out
         ls -lh out.tar.zst
+      id: pack
     - uses: actions/upload-artifact@v4
-      if: ${{ !cancelled() && steps.build.outputs.done != 'true' }}
+      if: ${{ !cancelled() && steps.pack.outcome == 'success' && steps.build.outputs.done != 'true' }}
       with:
         name: out7
         path: /aosp/out.tar.zst
@@ -539,7 +569,7 @@ jobs:
         sudo lvcreate -l 100%FREE -n lv vg
         sudo apt-get update -qq && sudo apt-get install -y -qq btrfs-progs
         sudo mkfs.btrfs -q /dev/vg/lv
-        sudo mkdir /aosp && sudo mount -o compress-force=zstd:3 /dev/vg/lv /aosp && sudo chown $USER /aosp
+        sudo mkdir /aosp && sudo mount -o compress-force=zstd:7 /dev/vg/lv /aosp && sudo chown $USER /aosp
         df -h / /mnt /aosp; nproc; free -h
     - name: Install repo
       run: |
@@ -599,37 +629,46 @@ jobs:
         echo 'TARGET_NO_KERNEL_OVERRIDE := true' >> device/google/cuttlefish/vsoc_x86_64_only/BoardConfig.mk
         find /aosp -exec touch -h -d 2026-01-01 {} +
         touch device/darker/cf/*.mk device/google/cuttlefish/vsoc_x86_64_only/BoardConfig.mk
+    - name: Install disk tools
+      run: |
+        sudo apt-get install -y -qq libarchive-tools duperemove
     - name: Restore saved out
       env:
         GH_TOKEN: ${{ github.token }}
       run: |
-        id=$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts?per_page=100" --jq '[.artifacts[]|select((.name|test("^out[0-9]+$")) and (.expired|not))]|sort_by(.created_at)|last|.id // empty')
+        id=$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts?per_page=100" --jq '[.artifacts[]|select((.name|test("^out[0-9]+$")) and (.expired|not) and .id != 18023109560)]|sort_by(.created_at)|last|.id // empty')
         if [ -z "$id" ]; then echo "no saved out"; exit 0; fi
         cd /aosp
-        gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > a.zip
-        unzip -p a.zip out.tar.zst | tar -I zstd -xpf - && rm a.zip
+        gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" | bsdtar -xOf - out.tar.zst | tar -I zstd -xpf -
         du -sh out
+    - name: Deduplicate out
+      continue-on-error: true
+      run: |
+        df -h /aosp | tail -1
+        timeout 30m sudo duperemove -dr -q /aosp/out > /dev/null || true
+        sync; sleep 30
+        echo "::notice title=dedupe::$(df -h /aosp | tail -1)"
     - name: Build
       shell: bash
       run: |
         set +e
-        sudo btrfs filesystem mkswapfile --size 40g /aosp/swap && sudo swapon /aosp/swap
+        sudo btrfs filesystem mkswapfile --size 4g /aosp/swap && sudo swapon /aosp/swap
         echo zstd | sudo tee /sys/module/zswap/parameters/compressor
         echo 1 | sudo tee /sys/module/zswap/parameters/enabled
-        printf '%s\n' 'cd /aosp' 'export SKIP_ABI_CHECKS=true' 'export SOONG_ALLOW_MISSING_DEPENDENCIES=true' 'source build/envsetup.sh && breakfast cf userdebug && timeout 200m build/soong/soong_ui.bash --make-mode nothing && echo 4k-noabi > out/.cfg_id && sudo swapoff /aosp/swap && sudo rm /aosp/swap && sudo btrfs filesystem mkswapfile --size 8g /aosp/swap && sudo swapon /aosp/swap && timeout 110m build/soong/soong_ui.bash --make-mode -k systemimage systemextimage productimage vendorimage bootimage initbootimage vendorbootimage vbmetaimage vbmetasystemimage superimage' > /tmp/b.sh
+        printf '%s\n' 'cd /aosp' 'export SKIP_ABI_CHECKS=true' 'export SOONG_ALLOW_MISSING_DEPENDENCIES=true' 'source build/envsetup.sh && breakfast cf userdebug && timeout 200m build/soong/soong_ui.bash --make-mode nothing && echo 4k-noabi > out/.cfg_id && sudo swapoff /aosp/swap && sudo rm /aosp/swap && sudo btrfs filesystem mkswapfile --size 4g /aosp/swap && sudo swapon /aosp/swap && timeout 110m build/soong/soong_ui.bash --make-mode -k systemimage systemextimage productimage vendorimage bootimage initbootimage vendorbootimage vbmetaimage vbmetasystemimage superimage' > /tmp/b.sh
         n=$(cd /aosp && ls out/combined-custom_cf*.ninja 2>/dev/null | head -1)
         echo "::notice title=plan::ninja file: ${n:-none}"
         if [ "$(cat /aosp/out/.cfg_id 2>/dev/null)" != 4k-noabi ]; then n=; rm -rf /aosp/out/soong/.intermediates; echo "::notice title=plan::config changed, full analysis"; fi
         if [ -n "$n" ]; then
           sudo swapoff /aosp/swap; sudo rm -f /aosp/swap
-          sudo btrfs filesystem mkswapfile --size 8g /aosp/swap && sudo swapon /aosp/swap
-          printf '%s\n' 'cd /aosp' 'J=$(ls -d $PWD/prebuilts/jdk/jdk*/linux-x86 | sort -V | tail -1)' 'export JAVA_HOME=$J ANDROID_JAVA_HOME=$J PATH=$J/bin:$PATH' 'java -version' "timeout 265m prebuilts/build-tools/linux-x86/bin/ninja -f $n -j6 -k 0 systemimage systemextimage productimage vendorimage bootimage initbootimage vendorbootimage vbmetaimage vbmetasystemimage superimage" > /tmp/b.sh
+          sudo btrfs filesystem mkswapfile --size 4g /aosp/swap && sudo swapon /aosp/swap
+          printf '%s\n' 'cd /aosp' 'J=$(ls -d $PWD/prebuilts/jdk/jdk*/linux-x86 | sort -V | tail -1)' 'export JAVA_HOME=$J ANDROID_JAVA_HOME=$J PATH=$J/bin:$PATH' 'java -version' "timeout 225m prebuilts/build-tools/linux-x86/bin/ninja -f $n -j6 -k 0 systemimage systemextimage productimage vendorimage bootimage initbootimage vendorbootimage vbmetaimage vbmetasystemimage superimage" > /tmp/b.sh
         fi
         touch /tmp/b.log
         ( while sleep 120; do free -h | sed -n '2,3p'; df -h /aosp | tail -1; tail -n1 /tmp/b.log; done ) &
         mon=$!
         sudo systemctl stop systemd-oomd.service systemd-oomd.socket
-        ( while sleep 60; do f=$(df -BG --output=avail /aosp | tail -1 | tr -dc 0-9); if [ "$f" -lt 18 ]; then touch /tmp/diskstop; sudo pkill -INT -x ninja; break; fi; done ) &
+        ( while sleep 60; do f=$(df -BG --output=avail /aosp | tail -1 | tr -dc 0-9); if [ "$f" -lt 5 ]; then touch /tmp/diskstop; sudo pkill -INT -x ninja; break; fi; done ) &
         sudo systemd-run --scope -q -p MemoryHigh=14G -p MemoryMax=15G -p OOMPolicy=continue sudo -u "$USER" -H bash /tmp/b.sh > /tmp/b.log 2>&1
         rc=$?
         kill $mon
@@ -669,11 +708,12 @@ jobs:
         sudo swapoff /aosp/swap 2>/dev/null || true
         sudo rm -f /aosp/swap
         df -h /aosp
-        tar -I "zstd -T0 -3" -cf out.tar.zst out
+        tar --remove-files -I "zstd -T0 -3" -cf out.tar.zst out
         rm -rf out
         ls -lh out.tar.zst
+      id: pack
     - uses: actions/upload-artifact@v4
-      if: ${{ !cancelled() && steps.build.outputs.done != 'true' }}
+      if: ${{ !cancelled() && steps.pack.outcome == 'success' && steps.build.outputs.done != 'true' }}
       with:
         name: out8
         path: /aosp/out.tar.zst
