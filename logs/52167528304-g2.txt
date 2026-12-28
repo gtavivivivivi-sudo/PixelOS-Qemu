@@ -1,0 +1,261 @@
+[1108/94450] //external/error_prone:error_prone_core protoc [linux_glibc common]
+[1109/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/secagg/server/secagg_server_enums.proto [apex33]
+[1110/94450] //packages/modules/DeviceLock/DeviceLockController/proto:devicelockcontroller-proto-lite protoc [common apex34]
+[1111/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/client/client_runner_example_data.proto [apex33]
+[1112/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/client/diag_codes.proto [apex33]
+[1113/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/secagg/shared/secagg_messages.proto [apex33]
+[1114/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/client/example_query_result.proto [apex33]
+[1115/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/client/histogram_counters.proto [apex33]
+[1116/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/client/fl_runner.proto [apex33]
+[1117/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/client/cache/cache_manifest.proto [apex33]
+[1118/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/client/selector_context.proto [apex33]
+[1119/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/client/engine/engine.proto [apex33]
+[1120/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/client/http/http_resource_metadata.proto [apex33]
+[1121/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/client/http/java/jni.proto [apex33]
+[1122/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/protos/opstats.proto [apex33]
+[1123/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/protos/selection_criteria.proto [apex33]
+[1124/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/protos/federated_api.proto [apex33]
+[1125/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/protos/task_eligibility_context.proto [apex33]
+[1126/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/protos/federatedcompute/aggregations.proto [apex33]
+[1127/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/protos/federatedcompute/common.proto [apex33]
+[1128/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/protos/plan.proto [apex33]
+[1129/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/protos/federatedcompute/eligibility_eval_tasks.proto [apex33]
+[1130/94450] //system/extras/bootctl:bootctl clang++ bootctl.cpp
+[1131/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/protos/federatedcompute/secure_aggregations.proto [apex33]
+[1132/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/protos/ondevicepersonalization/common.proto [apex33]
+[1133/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/protos/federatedcompute/task_assignments.proto [apex33]
+[1134/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/protos/ondevicepersonalization/eligibility_spec.proto [apex33]
+[1135/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/protos/ondevicepersonalization/exception_reporting.proto [apex33]
+[1136/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc google/protobuf/any.proto [apex33]
+[1137/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/dictionary/dictionary.proto [apex33]
+[1138/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/protos/ondevicepersonalization/task_assignments.proto [apex33]
+[1139/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc google/protobuf/api.proto [apex33]
+[1140/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc google/protobuf/duration.proto [apex33]
+[1141/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc google/protobuf/empty.proto [apex33]
+[1142/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc google/protobuf/field_mask.proto [apex33]
+[1143/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc google/protobuf/source_context.proto [apex33]
+[1144/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc google/protobuf/struct.proto [apex33]
+[1145/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc google/protobuf/timestamp.proto [apex33]
+[1146/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc google/protobuf/type.proto [apex33]
+[1147/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc google/protobuf/wrappers.proto [apex33]
+[1148/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc google/protobuf/compiler/plugin.proto [apex33]
+[1149/94450] //external/federated-compute:federated-compute-cc-proto-lite protoc google/protobuf/descriptor.proto [apex33]
+[1150/94450] //packages/modules/Connectivity/framework:framework-connectivity-javastream-protos protoc [common]
+[1151/94450] //packages/modules/Connectivity/framework:framework-connectivity-javastream-protos protoc [common apex31]
+[1152/94450] //frameworks/base/proto:framework-protos protoc [common]
+[1153/94450] //packages/modules/HealthFitness/service/proto/phr:fhirspec-java-proto-lite protoc [common apex34]
+[1154/94450] //frameworks/native/tracing:frameworks-native-tracing-lite-cc-protos protoc frameworks_native_trace_packet.proto
+[1155/94450] //frameworks/base/proto/tracing:frameworks-base-tracing-winscope-lite-java-protos protoc 1 [linux_glibc common]
+[1156/94450] //frameworks/native/tracing:frameworks-native-tracing-winscope-lite-cc-protos protoc winscope/surfaceflinger_layers.proto
+[1157/94450] //frameworks/native/tracing:frameworks-native-tracing-winscope-lite-cc-protos protoc winscope/surfaceflinger_common.proto
+[1158/94450] //frameworks/native/tracing:frameworks-native-tracing-winscope-lite-cc-protos protoc winscope/surfaceflinger_transactions.proto
+[1159/94450] //frameworks/native/tracing:frameworks-native-tracing-winscope-lite-cc-protos protoc winscope/common/rect.proto
+[1160/94450] //frameworks/native/tracing:frameworks-native-tracing-winscope-lite-cc-protos protoc winscope/common/corner_radii.proto
+[1161/94450] //frameworks/native/tracing:frameworks-native-tracing-winscope-lite-cc-protos protoc winscope/layertracegenerator_trace.proto
+[1162/94450] //external/federated-compute:federated-compute-java-proto-lite protoc [common apex33]
+[1163/94450] //frameworks/native/tracing:frameworks-native-tracing-winscope-lite-cc-protos protoc winscope/surfaceflinger_layers.proto
+[1164/94450] //frameworks/native/cmds/atrace:atrace clang++ atrace.cpp
+[1165/94450] //frameworks/base/proto/tracing:frameworks-base-tracing-winscope-lite-java-protos protoc 0 [linux_glibc common]
+[1166/94450] //system/security/identity:credstore clang++ Credential.cpp
+[1167/94450] //frameworks/native/tracing:frameworks-native-tracing-winscope-lite-cc-protos clang++ proto/frameworks/native/tracing/winscope/common/rect.pb.cc
+[1168/94450] //frameworks/native/tracing:frameworks-native-tracing-winscope-lite-cc-protos protoc winscope/surfaceflinger_transactions.proto
+----GREP----
+37370:[35150/92779] //frameworks/av/media/liberror:libexpectedutils_headers license metadata
+37371:[35151/92779] //frameworks/av/media/liberror:liberror_headers license metadata
+37372-[35152/92779] //system/core/healthd:libhealthd_headers license metadata [apex10000]
+37373-[35153/92779] //frameworks/av/media/audioaidlconversion:libaudio_aidl_conversion_common_util_cpp license metadata
+37374-[35154/92779] //frameworks/av/media/audioaidlconversion:libaudio_aidl_conversion_common_util_ndk license metadata
+--
+37770:[35550/92779] //frameworks/av/media/liberror:libexpectedutils_headers license metadata
+37771-[35551/92779] Install: out/target/product/vsoc_x86_64_only/vendor/apex/com.google.cf.confirmationui.apex
+37772-[35552/92779] run host_apex_verifier
+37773:[35553/92779] //frameworks/av/media/liberror:liberror_headers license metadata
+37774-[35554/92779] //frameworks/av/media/audioaidlconversion:libaudio_aidl_conversion_common_util_cpp license metadata
+37775-[35555/92779] //frameworks/av:av-headers license metadata
+37776-[35556/92779] //frameworks/av/media/audioaidlconversion:libaudio_aidl_conversion_common_util_ndk license metadata
+--
+37785:[35565/92779] //frameworks/av/media/liberror:libexpectedutils_headers license metadata [apex10000]
+37786-[35566/92779] //hardware/interfaces/vibrator/aidl/default/apex:com.android.hardware.vibrator license metadata [common]
+37787:[35567/92779] //frameworks/av/media/liberror:liberror_headers license metadata [apex10000]
+37788-[35568/92779] //frameworks/av/media/audioaidlconversion:libaudio_aidl_conversion_common_util_cpp license metadata [apex10000]
+37789-[35569/92779] //frameworks/av:av-headers license metadata [apex10000]
+37790-[35570/92779] //frameworks/av/media/audioaidlconversion:libaudio_aidl_conversion_common_util_ndk license metadata [apex10000]
+--
+41225:[39005/92779] //frameworks/av/media/liberror:libexpectedutils_headers license metadata
+41226-[39006/92779] //system/libhwbinder:libhwbinder_headers license metadata
+41227-[39007/92779] //frameworks/native/libs/binder:libbinder_headers license metadata
+41228:[39008/92779] //frameworks/av/media/liberror:libexpectedutils_headers license metadata
+41229-[39009/92779] //system/libhwbinder:libhwbinder_headers license metadata [apex31]
+41230:[39010/92779] //frameworks/av/media/liberror:liberror_headers license metadata
+41231-[39011/92779] //frameworks/av/media/libmedia:libmedia_datasource_headers license metadata
+41232-[39012/92779] //system/libhwbinder:libhwbinder_headers license metadata [apex36]
+41233:[39013/92779] //frameworks/av/media/liberror:liberror_headers license metadata
+41234-[39014/92779] //frameworks/av/media/audioaidlconversion:libaudio_aidl_conversion_common_util_cpp license metadata
+41235-[39015/92779] //frameworks/native/services/utils:libserviceutils license metadata
+41236-[39016/92779] //frameworks/av/media/libmedia:libmedia_datasource_headers license metadata
+--
+41243:[39023/92779] //frameworks/av/media/liberror:libexpectedutils_headers license metadata [apex31]
+41244-[39024/92779] //system/libhwbinder:libhwbinder_headers license metadata [apex31]
+41245-[39025/92779] //external/vixl:libvixl license metadata [apex31]
+41246-[39026/92779] //external/vixl:libvixl license metadata [apex31]
+--
+41249:[39029/92779] //frameworks/av/media/liberror:liberror_headers license metadata [apex31]
+41250-[39030/92779] //external/libvpx:libvpx_avx license metadata [apex31]
+41251-[39031/92779] //external/libvpx:libvpx_avx2 license metadata
+41252-[39032/92779] //external/libvpx:libvpx_avx license metadata
+--
+42794:[40574/92779] //external/rust/android-crates-io/crates/thiserror:libthiserror license metadata [apex36]
+42795-[40575/92779] //packages/modules/Connectivity/common:libthreadflags license metadata
+42796-[40576/92779] //packages/modules/Connectivity/common:libthreadflags license metadata [apex31]
+42797-[40577/92779] //frameworks/native/libs/cputimeinstate:libtimeinstate license metadata
+----TAIL----
+      |                                                     , this
+frameworks/av/media/module/libmediatranscoding/TranscodingSessionController.cpp:1000:62: warning: implicit capture of 'this' with a capture default of '=' is deprecated [-Wdeprecated-this-capture]
+ 1000 |                  [=](const SessionKeyType& /*sessionKey*/) { mWatchdog->keepAlive(); });
+      |                                                              ^
+frameworks/av/media/module/libmediatranscoding/TranscodingSessionController.cpp:1000:19: note: add an explicit capture of 'this' to capture '*this' by reference
+ 1000 |                  [=](const SessionKeyType& /*sessionKey*/) { mWatchdog->keepAlive(); });
+      |                   ^
+      |                    , this
+frameworks/av/media/module/libmediatranscoding/TranscodingSessionController.cpp:1007:13: warning: implicit capture of 'this' with a capture default of '=' is deprecated [-Wdeprecated-this-capture]
+ 1007 |         if (mResourceLost) {
+      |             ^
+frameworks/av/media/module/libmediatranscoding/TranscodingSessionController.cpp:1006:57: note: add an explicit capture of 'this' to capture '*this' by reference
+ 1006 |     notifyClient(clientId, sessionId, "resource_lost", [=](const SessionKeyType& sessionKey) {
+      |                                                         ^
+      |                                                          , this
+8 warnings generated.
+[44297/92779] //frameworks/av/media/module/extractors/midi:libmidiextractor clang++ MidiExtractor.cpp [apex31]
+[44298/92779] //frameworks/base/libs/native_activity_thread:libminikin_system_font_bridge clang++ src/ffi/SystemFontsBridge.cpp
+[44299/92779] //frameworks/base/libs/native_activity_thread:libminikin_system_font_bridge clang++ libminikin_system_font_bridge_cxx_generated.cc
+[44300/92779] //frameworks/av/media/module/extractors/mkv:libmkvextractor clang++ MatroskaExtractor.cpp [apex31]
+[44301/92779] //frameworks/av/media/module/extractors/mp3:libmp3extractor clang++ MP3Extractor.cpp [apex31]
+[44302/92779] //frameworks/av/media/module/extractors/mp3:libmp3extractor clang++ VBRISeeker.cpp [apex31]
+[44303/92779] //frameworks/av/media/module/extractors/mp4:libmp4extractor clang++ HeifCleanAperture.cpp [apex31]
+[44304/92779] //frameworks/av/media/module/libmediatranscoding:libmediatranscoding link libmediatranscoding.so [apex31]
+[44305/92779] //frameworks/av/media/module/extractors/mp3:libmp3extractor clang++ XINGSeeker.cpp [apex31]
+[44306/92779] //frameworks/av/media/module/libmediatranscoding:libmediatranscoding strip libmediatranscoding.so [apex31]
+[44307/92779] //frameworks/av/media/module/libmediatranscoding:libmediatranscoding generate toc libmediatranscoding.so [apex31]
+[44308/92779] //frameworks/av/media/module/libmediatranscoding:libmediatranscoding copy libmediatranscoding.so [apex31]
+[44309/92779] //frameworks/av/media/module/extractors/mp4:libmp4extractor clang++ AC4Parser.cpp [apex31]
+[44310/92779] Install: out/target/product/vsoc_x86_64_only/apex/com.android.media/lib64/libmediatranscoding.so
+[44311/92779] //frameworks/av/media/module/extractors/mp4:libmp4extractor clang++ SampleIterator.cpp [apex31]
+[44312/92779] //frameworks/av/media/module/service.mediatranscoding:libmediatranscodingservice link libmediatranscodingservice.so [apex31]
+[44313/92779] //frameworks/native/libs/nativedisplay:libnativedisplay clang++ android/gui/FrameEvent.cpp
+[44314/92779] //frameworks/av/media/module/service.mediatranscoding:libmediatranscodingservice strip libmediatranscodingservice.so [apex31]
+[44315/92779] //frameworks/av/media/module/service.mediatranscoding:libmediatranscodingservice generate toc libmediatranscodingservice.so [apex31]
+[44316/92779] //frameworks/av/media/module/service.mediatranscoding:libmediatranscodingservice copy libmediatranscodingservice.so [apex31]
+[44317/92779] Install: out/target/product/vsoc_x86_64_only/apex/com.android.media/lib64/libmediatranscodingservice.so
+[44318/92779] //frameworks/av/media/module/extractors/mp4:libmp4extractor clang++ SampleTable.cpp [apex31]
+[44319/92779] //frameworks/base/tools/aapt2:aapt2 link aapt2 [apex37]
+[44320/92779] //frameworks/av/media/module/extractors/mp4:libmp4extractor clang++ ItemTable.cpp [apex31]
+[44321/92779] //frameworks/base/tools/aapt2:aapt2 strip aapt2 [apex37]
+[44322/92779] Install: out/target/product/vsoc_x86_64_only/apex/com.android.webapp/bin/aapt2
+[44323/92779] //frameworks/av/media/module/extractors/mp4:libmp4extractor clang++ MPEG4Extractor.cpp [apex31]
+[44324/92779] //frameworks/native/libs/nativedisplay:libnativedisplay clang++ surfacetexture/surface_texture.cpp
+[44325/92779] //frameworks/native/libs/nativedisplay:libnativedisplay clang++ surfacetexture/SurfaceTexture.cpp
+[44326/92779] //frameworks/native/libs/nativedisplay:libnativedisplay clang++ AChoreographer.cpp
+[44327/92779] //frameworks/native/libs/nativedisplay:libnativedisplay clang++ surfacetexture/ImageConsumer.cpp
+[44328/92779] //frameworks/native/libs/nativedisplay:libnativedisplay clang++ surfacetexture/LegacySurfaceTexture.cpp
+[44329/92779] //frameworks/native/libs/nativedisplay:libnativedisplay clang++ surfacetexture/EGLConsumer.cpp
+[44330/92779] //frameworks/native/libs/nativedisplay:libnativedisplay clang++ ADisplay.cpp
+[44331/92779] //art/libnativeloader:libnativeloader clang++ native_loader.cpp [apex31]
+[44332/92779] //frameworks/native/libs/nativedisplay:libnativedisplay clang++ surfacetexture/LegacyImageConsumer.cpp
+[44333/92779] //frameworks/native/libs/nativedisplay:libnativedisplay clang++ surfacetexture/LegacyEGLConsumer.cpp
+[44334/92779] //art/libnativeloader:libnativeloader clang++ native_loader_namespace.cpp [apex31]
+[44335/92779] //frameworks/native/libs/nativedisplay:libnativedisplay link libnativedisplay.so
+[44336/92779] //frameworks/native/libs/nativedisplay:libnativedisplay strip libnativedisplay.so
+[44337/92779] //frameworks/native/libs/nativedisplay:libnativedisplay generate toc libnativedisplay.so
+[44338/92779] //frameworks/native/libs/nativedisplay:libnativedisplay copy libnativedisplay.so
+[44339/92779] Install: out/target/product/vsoc_x86_64_only/system/lib64/libnativedisplay.so
+[44340/92779] //art/libnativeloader:libnativeloader clang++ library_namespaces.cpp [apex31]
+[44341/92779] //external/rust/crabbyavif:libndk_sys cp out
+[44342/92779] //art/libnativeloader:libnativeloader clang++ native_loader.cpp [apex31]
+[44343/92779] //packages/modules/Bluetooth/system/osi:libosi clang++ src/compat.cc [apex36]
+[44344/92779] //art/libnativeloader:libnativeloader clang++ native_loader_namespace.cpp [apex31]
+[44345/92779] //packages/modules/Bluetooth/system/osi:libosi clang++ src/allocator.cc [apex36]
+[44346/92779] //art/libnativeloader:libnativeloader clang++ public_libraries.cpp [apex31]
+[44347/92779] //frameworks/av/media/module/extractors/ogg:liboggextractor clang++ OggExtractor.cpp [apex31]
+[44348/92779] //packages/modules/Bluetooth/system/osi:libosi clang++ src/alarm.cc [apex36]
+[44349/92779] //packages/modules/Bluetooth/system/osi:libosi clang++ src/fixed_queue.cc [apex36]
+[44350/92779] //art/libnativeloader:libnativeloader clang++ library_namespaces.cpp [apex31]
+[44351/92779] //packages/modules/Bluetooth/system/osi:libosi clang++ src/mutex.cc [apex36]
+[44352/92779] //packages/modules/Bluetooth/system/osi:libosi clang++ src/config.cc [apex36]
+[44353/92779] //packages/modules/Bluetooth/system/osi:libosi clang++ src/future.cc [apex36]
+[44354/92779] //art/libnativeloader:libnativeloader link libnativeloader.so [apex31]
+[44355/92779] //art/libnativeloader:libnativeloader strip libnativeloader.so [apex31]
+[44356/92779] //packages/modules/Bluetooth/system/osi:libosi clang++ src/list.cc [apex36]
+[44357/92779] //art/libnativeloader:libnativeloader generate toc libnativeloader.so [apex31]
+[44358/92779] //art/libnativeloader:libnativeloader copy libnativeloader.so [apex31]
+[44359/92779] Install: out/target/product/vsoc_x86_64_only/apex/com.android.art/lib64/libnativeloader.so
+[44360/92779] Install: out/target/product/vsoc_x86_64_only/apex/com.android.art.debug/lib64/libnativeloader.so
+[44361/92779] Install: out/target/product/vsoc_x86_64_only/apex/com.android.art.testing/lib64/libnativeloader.so
+[44362/92779] //packages/modules/Bluetooth/system/osi:libosi clang++ src/reactor.cc [apex36]
+[44363/92779] //packages/modules/Bluetooth/system/osi:libosi clang++ src/socket.cc [apex36]
+[44364/92779] //packages/modules/Bluetooth/system/osi:libosi clang++ src/thread.cc [apex36]
+[44365/92779] //art/libnativeloader:libnativeloader clang++ public_libraries.cpp [apex31]
+[44366/92779] //packages/modules/Bluetooth/system/osi:libosi clang++ src/internal/semaphore.cc [apex36]
+[44367/92779] //art/libnativeloader:libnativeloader static link libnativeloader.a [apex31]
+[44368/92779] //packages/modules/Bluetooth/system/osi:libosi clang++ src/wakelock.cc [apex36]
+[44369/92779] //frameworks/native/libs/renderengine:librenderengine clang++ ColorSpaces.cpp
+[44370/92779] //art/tools/fuzzer:libart_fuzzerd-common static link libart_fuzzerd-common.a [apex31]
+[44371/92779] //art/cmdline:art_cmdline_tests link art_cmdline_tests [apex31]
+[44372/92779] //art/compiler:art_compiler_tests link art_compiler_tests [apex31]
+[44373/92779] //art/dex2oat:art_dex2oat_tests link art_dex2oat_tests [apex31]
+[44374/92779] //art/tools/dexanalyze:art_dexanalyze_tests link art_dexanalyze_tests [apex31]
+[44375/92779] //art/compiler:art_compiler_tests strip art_compiler_tests [apex31]
+[44376/92779] //art/cmdline:art_cmdline_tests strip art_cmdline_tests [apex31]
+[44377/92779] Install: out/target/product/vsoc_x86_64_only/apex/com.android.art.testing/bin/art/x86_64/art_cmdline_tests
+[44378/92779] Install: out/target/product/vsoc_x86_64_only/apex/com.android.art.testing/bin/art/x86_64/art_compiler_tests
+[44379/92779] //art/dex2oat:art_dex2oat_tests strip art_dex2oat_tests [apex31]
+[44380/92779] Install: out/target/product/vsoc_x86_64_only/apex/com.android.art.testing/bin/art/x86_64/art_dex2oat_tests
+[44381/92779] //art/tools/dexanalyze:art_dexanalyze_tests strip art_dexanalyze_tests [apex31]
+[44382/92779] Install: out/target/product/vsoc_x86_64_only/apex/com.android.art.testing/bin/art/x86_64/art_dexanalyze_tests
+[44383/92779] //art/dexlist:art_dexlist_tests link art_dexlist_tests [apex31]
+[44384/92779] //art/dexdump:art_dexdump_tests link art_dexdump_tests [apex31]
+[44385/92779] //art/dexoptanalyzer:art_dexoptanalyzer_tests link art_dexoptanalyzer_tests [apex31]
+[44386/92779] //art/disassembler:art_disassembler_tests link art_disassembler_tests [apex31]
+[44387/92779] //art/dexlist:art_dexlist_tests strip art_dexlist_tests [apex31]
+[44388/92779] Install: out/target/product/vsoc_x86_64_only/apex/com.android.art.testing/bin/art/x86_64/art_dexlist_tests
+[44389/92779] //art/dexdump:art_dexdump_tests strip art_dexdump_tests [apex31]
+[44390/92779] Install: out/target/product/vsoc_x86_64_only/apex/com.android.art.testing/bin/art/x86_64/art_dexdump_tests
+[44391/92779] //art/dexoptanalyzer:art_dexoptanalyzer_tests strip art_dexoptanalyzer_tests [apex31]
+[44392/92779] Install: out/target/product/vsoc_x86_64_only/apex/com.android.art.testing/bin/art/x86_64/art_dexoptanalyzer_tests
+[44393/92779] //art/disassembler:art_disassembler_tests strip art_disassembler_tests [apex31]
+[44394/92779] Install: out/target/product/vsoc_x86_64_only/apex/com.android.art.testing/bin/art/x86_64/art_disassembler_tests
+[44395/92779] //art/imgdiag:art_imgdiag_tests link art_imgdiag_tests [apex31]
+[44396/92779] //art/libartbase:art_libartbase_tests link art_libartbase_tests [apex31]
+[44397/92779] //art/libdexfile:art_libdexfile_tests link art_libdexfile_tests [apex31]
+[44398/92779] //art/libprofile:art_libprofile_tests link art_libprofile_tests [apex31]
+[44399/92779] //art/imgdiag:art_imgdiag_tests strip art_imgdiag_tests [apex31]
+[44400/92779] Install: out/target/product/vsoc_x86_64_only/apex/com.android.art.testing/bin/art/x86_64/art_imgdiag_tests
+[44401/92779] //art/libartbase:art_libartbase_tests strip art_libartbase_tests [apex31]
+[44402/92779] Install: out/target/product/vsoc_x86_64_only/apex/com.android.art.testing/bin/art/x86_64/art_libartbase_tests
+[44403/92779] //art/libdexfile:art_libdexfile_tests strip art_libdexfile_tests [apex31]
+[44404/92779] Install: out/target/product/vsoc_x86_64_only/apex/com.android.art.testing/bin/art/x86_64/art_libdexfile_tests
+[44405/92779] //art/libprofile:art_libprofile_tests strip art_libprofile_tests [apex31]
+[44406/92779] Install: out/target/product/vsoc_x86_64_only/apex/com.android.art.testing/bin/art/x86_64/art_libprofile_tests
+[44407/92779] //art/oatdump:art_oatdump_tests link art_oatdump_tests [apex31]
+[44408/92779] //art/odrefresh:art_odrefresh_tests link art_odrefresh_tests [apex31]
+[44409/92779] //art/profman:art_profman_tests link art_profman_tests [apex31]
+[44410/92779] //art/runtime:art_runtime_tests link art_runtime_tests [apex31]
+[44411/92779] //art/oatdump:art_oatdump_tests strip art_oatdump_tests [apex31]
+[44412/92779] //art/odrefresh:art_odrefresh_tests strip art_odrefresh_tests [apex31]
+[44413/92779] Install: out/target/product/vsoc_x86_64_only/apex/com.android.art.testing/bin/art/x86_64/art_odrefresh_tests
+[44414/92779] Install: out/target/product/vsoc_x86_64_only/apex/com.android.art.testing/bin/art/x86_64/art_oatdump_tests
+[44415/92779] //packages/modules/Bluetooth/system/osi:libosi static link libosi.a [apex36]
+[44416/92779] //packages/modules/Bluetooth/system/rust:libbluetooth_stack_sys rustc bindings.rs [apex36]
+[44417/92779] //art/profman:art_profman_tests strip art_profman_tests [apex31]
+[44418/92779] Install: out/target/product/vsoc_x86_64_only/apex/com.android.art.testing/bin/art/x86_64/art_profman_tests
+[44419/92779] //art/sigchainlib:art_sigchain_tests link art_sigchain_tests [apex31]
+[44420/92779] //art/runtime:art_runtime_tests strip art_runtime_tests [apex31]
+[44421/92779] Install: out/target/product/vsoc_x86_64_only/apex/com.android.art.testing/bin/art/x86_64/art_runtime_tests
+[44422/92779] //art/sigchainlib:art_sigchain_tests strip art_sigchain_tests [apex31]
+[44423/92779] Install: out/target/product/vsoc_x86_64_only/apex/com.android.art.testing/bin/art/x86_64/art_sigchain_tests
+[44424/92779] //packages/modules/Bluetooth/system/rust:libbluetooth_rs clippy src/lib.rs [apex36]
+[44425/92779] //frameworks/native/libs/renderengine:librenderengine clang++ ExternalTexture.cpp
+[44426/92779] //frameworks/native/libs/renderengine:librenderengine clang++ RenderEngine.cpp
+[44427/92779] //frameworks/native/libs/renderengine:librenderengine clang++ skia/AutoBackendTexture.cpp
+[44428/92779] //frameworks/native/libs/renderengine:librenderengine clang++ skia/SkiaRELogHandler.cpp
+[44429/92779] //frameworks/native/libs/renderengine:librenderengine clang++ threaded/RenderEngineThreaded.cpp
+ninja: build stopped: interrupted by user.
