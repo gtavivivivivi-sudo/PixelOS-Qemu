@@ -111,16 +111,16 @@ jobs:
       shell: bash
       run: |
         set +e
-        sudo btrfs filesystem mkswapfile --size 4g /aosp/swap && sudo swapon /aosp/swap
+        sudo btrfs filesystem mkswapfile --size 40g /aosp/swap && sudo swapon /aosp/swap
         echo zstd | sudo tee /sys/module/zswap/parameters/compressor
         echo 1 | sudo tee /sys/module/zswap/parameters/enabled
-        printf '%s\n' 'cd /aosp' 'export SKIP_ABI_CHECKS=true' 'export SOONG_ALLOW_MISSING_DEPENDENCIES=true' 'source build/envsetup.sh && breakfast cf userdebug && timeout 200m build/soong/soong_ui.bash --make-mode nothing && echo 4k-noabi > out/.cfg_id && sudo swapoff /aosp/swap && sudo rm /aosp/swap && sudo btrfs filesystem mkswapfile --size 4g /aosp/swap && sudo swapon /aosp/swap && timeout 110m build/soong/soong_ui.bash --make-mode -k systemimage systemextimage productimage vendorimage bootimage initbootimage vendorbootimage vbmetaimage vbmetasystemimage superimage' > /tmp/b.sh
+        printf '%s\n' 'cd /aosp' 'export SKIP_ABI_CHECKS=true' 'export SOONG_ALLOW_MISSING_DEPENDENCIES=true' 'source build/envsetup.sh && breakfast cf userdebug && timeout 200m build/soong/soong_ui.bash --make-mode nothing && echo 4k-noabi > out/.cfg_id && sudo swapoff /aosp/swap && sudo rm /aosp/swap && sudo btrfs filesystem mkswapfile --size 8g /aosp/swap && sudo swapon /aosp/swap && timeout 110m build/soong/soong_ui.bash --make-mode -k systemimage systemextimage productimage vendorimage bootimage initbootimage vendorbootimage vbmetaimage vbmetasystemimage superimage' > /tmp/b.sh
         n=$(cd /aosp && ls out/combined-custom_cf*.ninja 2>/dev/null | head -1)
         echo "::notice title=plan::ninja file: ${n:-none}"
         if [ "$(cat /aosp/out/.cfg_id 2>/dev/null)" != 4k-noabi ]; then n=; rm -rf /aosp/out/soong/.intermediates; echo "::notice title=plan::config changed, full analysis"; fi
         if [ -n "$n" ]; then
           sudo swapoff /aosp/swap; sudo rm -f /aosp/swap
-          sudo btrfs filesystem mkswapfile --size 4g /aosp/swap && sudo swapon /aosp/swap
+          sudo btrfs filesystem mkswapfile --size 8g /aosp/swap && sudo swapon /aosp/swap
           printf '%s\n' 'cd /aosp' 'J=$(ls -d $PWD/prebuilts/jdk/jdk*/linux-x86 | sort -V | tail -1)' 'export JAVA_HOME=$J ANDROID_JAVA_HOME=$J PATH=$J/bin:$PATH' 'java -version' "timeout 225m prebuilts/build-tools/linux-x86/bin/ninja -f $n -j6 -k 0 systemimage systemextimage productimage vendorimage bootimage initbootimage vendorbootimage vbmetaimage vbmetasystemimage superimage" > /tmp/b.sh
         fi
         touch /tmp/b.log
@@ -290,16 +290,16 @@ jobs:
       shell: bash
       run: |
         set +e
-        sudo btrfs filesystem mkswapfile --size 4g /aosp/swap && sudo swapon /aosp/swap
+        sudo btrfs filesystem mkswapfile --size 40g /aosp/swap && sudo swapon /aosp/swap
         echo zstd | sudo tee /sys/module/zswap/parameters/compressor
         echo 1 | sudo tee /sys/module/zswap/parameters/enabled
-        printf '%s\n' 'cd /aosp' 'export SKIP_ABI_CHECKS=true' 'export SOONG_ALLOW_MISSING_DEPENDENCIES=true' 'source build/envsetup.sh && breakfast cf userdebug && timeout 200m build/soong/soong_ui.bash --make-mode nothing && echo 4k-noabi > out/.cfg_id && sudo swapoff /aosp/swap && sudo rm /aosp/swap && sudo btrfs filesystem mkswapfile --size 4g /aosp/swap && sudo swapon /aosp/swap && timeout 110m build/soong/soong_ui.bash --make-mode -k systemimage systemextimage productimage vendorimage bootimage initbootimage vendorbootimage vbmetaimage vbmetasystemimage superimage' > /tmp/b.sh
+        printf '%s\n' 'cd /aosp' 'export SKIP_ABI_CHECKS=true' 'export SOONG_ALLOW_MISSING_DEPENDENCIES=true' 'source build/envsetup.sh && breakfast cf userdebug && timeout 200m build/soong/soong_ui.bash --make-mode nothing && echo 4k-noabi > out/.cfg_id && sudo swapoff /aosp/swap && sudo rm /aosp/swap && sudo btrfs filesystem mkswapfile --size 8g /aosp/swap && sudo swapon /aosp/swap && timeout 110m build/soong/soong_ui.bash --make-mode -k systemimage systemextimage productimage vendorimage bootimage initbootimage vendorbootimage vbmetaimage vbmetasystemimage superimage' > /tmp/b.sh
         n=$(cd /aosp && ls out/combined-custom_cf*.ninja 2>/dev/null | head -1)
         echo "::notice title=plan::ninja file: ${n:-none}"
         if [ "$(cat /aosp/out/.cfg_id 2>/dev/null)" != 4k-noabi ]; then n=; rm -rf /aosp/out/soong/.intermediates; echo "::notice title=plan::config changed, full analysis"; fi
         if [ -n "$n" ]; then
           sudo swapoff /aosp/swap; sudo rm -f /aosp/swap
-          sudo btrfs filesystem mkswapfile --size 4g /aosp/swap && sudo swapon /aosp/swap
+          sudo btrfs filesystem mkswapfile --size 8g /aosp/swap && sudo swapon /aosp/swap
           printf '%s\n' 'cd /aosp' 'J=$(ls -d $PWD/prebuilts/jdk/jdk*/linux-x86 | sort -V | tail -1)' 'export JAVA_HOME=$J ANDROID_JAVA_HOME=$J PATH=$J/bin:$PATH' 'java -version' "timeout 225m prebuilts/build-tools/linux-x86/bin/ninja -f $n -j6 -k 0 systemimage systemextimage productimage vendorimage bootimage initbootimage vendorbootimage vbmetaimage vbmetasystemimage superimage" > /tmp/b.sh
         fi
         touch /tmp/b.log
@@ -471,16 +471,16 @@ jobs:
       shell: bash
       run: |
         set +e
-        sudo btrfs filesystem mkswapfile --size 4g /aosp/swap && sudo swapon /aosp/swap
+        sudo btrfs filesystem mkswapfile --size 40g /aosp/swap && sudo swapon /aosp/swap
         echo zstd | sudo tee /sys/module/zswap/parameters/compressor
         echo 1 | sudo tee /sys/module/zswap/parameters/enabled
-        printf '%s\n' 'cd /aosp' 'export SKIP_ABI_CHECKS=true' 'export SOONG_ALLOW_MISSING_DEPENDENCIES=true' 'source build/envsetup.sh && breakfast cf userdebug && timeout 200m build/soong/soong_ui.bash --make-mode nothing && echo 4k-noabi > out/.cfg_id && sudo swapoff /aosp/swap && sudo rm /aosp/swap && sudo btrfs filesystem mkswapfile --size 4g /aosp/swap && sudo swapon /aosp/swap && timeout 110m build/soong/soong_ui.bash --make-mode -k systemimage systemextimage productimage vendorimage bootimage initbootimage vendorbootimage vbmetaimage vbmetasystemimage superimage' > /tmp/b.sh
+        printf '%s\n' 'cd /aosp' 'export SKIP_ABI_CHECKS=true' 'export SOONG_ALLOW_MISSING_DEPENDENCIES=true' 'source build/envsetup.sh && breakfast cf userdebug && timeout 200m build/soong/soong_ui.bash --make-mode nothing && echo 4k-noabi > out/.cfg_id && sudo swapoff /aosp/swap && sudo rm /aosp/swap && sudo btrfs filesystem mkswapfile --size 8g /aosp/swap && sudo swapon /aosp/swap && timeout 110m build/soong/soong_ui.bash --make-mode -k systemimage systemextimage productimage vendorimage bootimage initbootimage vendorbootimage vbmetaimage vbmetasystemimage superimage' > /tmp/b.sh
         n=$(cd /aosp && ls out/combined-custom_cf*.ninja 2>/dev/null | head -1)
         echo "::notice title=plan::ninja file: ${n:-none}"
         if [ "$(cat /aosp/out/.cfg_id 2>/dev/null)" != 4k-noabi ]; then n=; rm -rf /aosp/out/soong/.intermediates; echo "::notice title=plan::config changed, full analysis"; fi
         if [ -n "$n" ]; then
           sudo swapoff /aosp/swap; sudo rm -f /aosp/swap
-          sudo btrfs filesystem mkswapfile --size 4g /aosp/swap && sudo swapon /aosp/swap
+          sudo btrfs filesystem mkswapfile --size 8g /aosp/swap && sudo swapon /aosp/swap
           printf '%s\n' 'cd /aosp' 'J=$(ls -d $PWD/prebuilts/jdk/jdk*/linux-x86 | sort -V | tail -1)' 'export JAVA_HOME=$J ANDROID_JAVA_HOME=$J PATH=$J/bin:$PATH' 'java -version' "timeout 225m prebuilts/build-tools/linux-x86/bin/ninja -f $n -j6 -k 0 systemimage systemextimage productimage vendorimage bootimage initbootimage vendorbootimage vbmetaimage vbmetasystemimage superimage" > /tmp/b.sh
         fi
         touch /tmp/b.log
@@ -652,16 +652,16 @@ jobs:
       shell: bash
       run: |
         set +e
-        sudo btrfs filesystem mkswapfile --size 4g /aosp/swap && sudo swapon /aosp/swap
+        sudo btrfs filesystem mkswapfile --size 40g /aosp/swap && sudo swapon /aosp/swap
         echo zstd | sudo tee /sys/module/zswap/parameters/compressor
         echo 1 | sudo tee /sys/module/zswap/parameters/enabled
-        printf '%s\n' 'cd /aosp' 'export SKIP_ABI_CHECKS=true' 'export SOONG_ALLOW_MISSING_DEPENDENCIES=true' 'source build/envsetup.sh && breakfast cf userdebug && timeout 200m build/soong/soong_ui.bash --make-mode nothing && echo 4k-noabi > out/.cfg_id && sudo swapoff /aosp/swap && sudo rm /aosp/swap && sudo btrfs filesystem mkswapfile --size 4g /aosp/swap && sudo swapon /aosp/swap && timeout 110m build/soong/soong_ui.bash --make-mode -k systemimage systemextimage productimage vendorimage bootimage initbootimage vendorbootimage vbmetaimage vbmetasystemimage superimage' > /tmp/b.sh
+        printf '%s\n' 'cd /aosp' 'export SKIP_ABI_CHECKS=true' 'export SOONG_ALLOW_MISSING_DEPENDENCIES=true' 'source build/envsetup.sh && breakfast cf userdebug && timeout 200m build/soong/soong_ui.bash --make-mode nothing && echo 4k-noabi > out/.cfg_id && sudo swapoff /aosp/swap && sudo rm /aosp/swap && sudo btrfs filesystem mkswapfile --size 8g /aosp/swap && sudo swapon /aosp/swap && timeout 110m build/soong/soong_ui.bash --make-mode -k systemimage systemextimage productimage vendorimage bootimage initbootimage vendorbootimage vbmetaimage vbmetasystemimage superimage' > /tmp/b.sh
         n=$(cd /aosp && ls out/combined-custom_cf*.ninja 2>/dev/null | head -1)
         echo "::notice title=plan::ninja file: ${n:-none}"
         if [ "$(cat /aosp/out/.cfg_id 2>/dev/null)" != 4k-noabi ]; then n=; rm -rf /aosp/out/soong/.intermediates; echo "::notice title=plan::config changed, full analysis"; fi
         if [ -n "$n" ]; then
           sudo swapoff /aosp/swap; sudo rm -f /aosp/swap
-          sudo btrfs filesystem mkswapfile --size 4g /aosp/swap && sudo swapon /aosp/swap
+          sudo btrfs filesystem mkswapfile --size 8g /aosp/swap && sudo swapon /aosp/swap
           printf '%s\n' 'cd /aosp' 'J=$(ls -d $PWD/prebuilts/jdk/jdk*/linux-x86 | sort -V | tail -1)' 'export JAVA_HOME=$J ANDROID_JAVA_HOME=$J PATH=$J/bin:$PATH' 'java -version' "timeout 225m prebuilts/build-tools/linux-x86/bin/ninja -f $n -j6 -k 0 systemimage systemextimage productimage vendorimage bootimage initbootimage vendorbootimage vbmetaimage vbmetasystemimage superimage" > /tmp/b.sh
         fi
         touch /tmp/b.log
