@@ -1,0 +1,213 @@
+[1114/59556] //external/error_prone:error_prone_core protoc [linux_glibc common]
+[1115/59556] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/secagg/shared/secagg_messages.proto [apex33]
+[1116/59556] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/client/client_runner_example_data.proto [apex33]
+[1117/59556] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/client/diag_codes.proto [apex33]
+[1118/59556] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/client/histogram_counters.proto [apex33]
+[1119/59556] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/client/example_query_result.proto [apex33]
+[1120/59556] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/client/fl_runner.proto [apex33]
+[1121/59556] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/client/cache/cache_manifest.proto [apex33]
+[1122/59556] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/client/engine/engine.proto [apex33]
+[1123/59556] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/client/selector_context.proto [apex33]
+[1124/59556] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/client/http/http_resource_metadata.proto [apex33]
+[1125/59556] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/client/http/java/jni.proto [apex33]
+[1126/59556] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/protos/opstats.proto [apex33]
+[1127/59556] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/protos/selection_criteria.proto [apex33]
+[1128/59556] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/protos/task_eligibility_context.proto [apex33]
+[1129/59556] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/protos/federated_api.proto [apex33]
+[1130/59556] //packages/modules/DeviceLock/DeviceLockController/proto:devicelockcontroller-proto-lite protoc [common apex34]
+[1131/59556] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/protos/federatedcompute/common.proto [apex33]
+[1132/59556] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/protos/federatedcompute/aggregations.proto [apex33]
+[1133/59556] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/protos/plan.proto [apex33]
+[1134/59556] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/protos/federatedcompute/secure_aggregations.proto [apex33]
+[1135/59556] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/protos/federatedcompute/task_assignments.proto [apex33]
+[1136/59556] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/protos/federatedcompute/eligibility_eval_tasks.proto [apex33]
+[1137/59556] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/protos/ondevicepersonalization/common.proto [apex33]
+[1138/59556] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/protos/ondevicepersonalization/eligibility_spec.proto [apex33]
+[1139/59556] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/protos/ondevicepersonalization/exception_reporting.proto [apex33]
+[1140/59556] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/dictionary/dictionary.proto [apex33]
+[1141/59556] //external/federated-compute:federated-compute-cc-proto-lite protoc google/protobuf/any.proto [apex33]
+[1142/59556] //external/federated-compute:federated-compute-cc-proto-lite protoc fcp/protos/ondevicepersonalization/task_assignments.proto [apex33]
+[1143/59556] //external/federated-compute:federated-compute-cc-proto-lite protoc google/protobuf/duration.proto [apex33]
+[1144/59556] //external/federated-compute:federated-compute-cc-proto-lite protoc google/protobuf/api.proto [apex33]
+[1145/59556] //external/federated-compute:federated-compute-cc-proto-lite protoc google/protobuf/empty.proto [apex33]
+[1146/59556] //external/federated-compute:federated-compute-cc-proto-lite protoc google/protobuf/field_mask.proto [apex33]
+[1147/59556] //external/federated-compute:federated-compute-cc-proto-lite protoc google/protobuf/struct.proto [apex33]
+[1148/59556] //external/federated-compute:federated-compute-cc-proto-lite protoc google/protobuf/source_context.proto [apex33]
+[1149/59556] //external/federated-compute:federated-compute-cc-proto-lite protoc google/protobuf/timestamp.proto [apex33]
+[1150/59556] //frameworks/native/cmds/atrace:atrace clang++ atrace.cpp
+[1151/59556] //external/federated-compute:federated-compute-cc-proto-lite protoc google/protobuf/descriptor.proto [apex33]
+[1152/59556] //external/federated-compute:federated-compute-cc-proto-lite protoc google/protobuf/type.proto [apex33]
+[1153/59556] //external/federated-compute:federated-compute-cc-proto-lite protoc google/protobuf/wrappers.proto [apex33]
+[1154/59556] //external/federated-compute:federated-compute-cc-proto-lite protoc google/protobuf/compiler/plugin.proto [apex33]
+[1155/59556] //packages/modules/Connectivity/framework:framework-connectivity-javastream-protos protoc [common apex31]
+[1156/59556] //packages/modules/Connectivity/framework:framework-connectivity-javastream-protos protoc [common]
+[1157/59556] //frameworks/base/proto:framework-protos protoc [common]
+[1158/59556] //packages/modules/HealthFitness/service/proto/phr:fhirspec-java-proto-lite protoc [common apex34]
+[1159/59556] //frameworks/base/proto/tracing:frameworks-base-tracing-winscope-lite-java-protos protoc 1 [linux_glibc common]
+[1160/59556] //frameworks/native/tracing:frameworks-native-tracing-winscope-lite-cc-protos protoc winscope/surfaceflinger_layers.proto
+[1161/59556] //frameworks/native/tracing:frameworks-native-tracing-winscope-lite-cc-protos protoc winscope/surfaceflinger_common.proto
+[1162/59556] //frameworks/native/tracing:frameworks-native-tracing-lite-cc-protos protoc frameworks_native_trace_packet.proto
+[1163/59556] //frameworks/native/tracing:frameworks-native-tracing-winscope-lite-cc-protos protoc winscope/common/rect.proto
+[1164/59556] //frameworks/native/tracing:frameworks-native-tracing-winscope-lite-cc-protos protoc winscope/surfaceflinger_transactions.proto
+[1165/59556] //frameworks/native/tracing:frameworks-native-tracing-winscope-lite-cc-protos protoc winscope/common/corner_radii.proto
+[1166/59556] //frameworks/native/tracing:frameworks-native-tracing-winscope-lite-cc-protos protoc winscope/layertracegenerator_trace.proto
+[1167/59556] //frameworks/native/tracing:frameworks-native-tracing-winscope-lite-cc-protos protoc winscope/surfaceflinger_layers.proto
+[1168/59556] //external/federated-compute:federated-compute-java-proto-lite protoc [common apex33]
+[1169/59556] //frameworks/base/proto/tracing:frameworks-base-tracing-winscope-lite-java-protos protoc 0 [linux_glibc common]
+[1170/59556] //system/security/identity:credstore clang++ Credential.cpp
+[1171/59556] //frameworks/native/tracing:frameworks-native-tracing-winscope-lite-cc-protos clang++ proto/frameworks/native/tracing/winscope/common/rect.pb.cc
+[1172/59556] //frameworks/native/tracing:frameworks-native-tracing-winscope-lite-cc-protos clang++ proto/frameworks/native/tracing/winscope/surfaceflinger_common.pb.cc
+[1173/59556] //frameworks/native/tracing:frameworks-native-tracing-winscope-lite-cc-protos protoc winscope/surfaceflinger_transactions.proto
+[1174/59556] //frameworks/native/tracing:frameworks-native-tracing-winscope-lite-cc-protos protoc winscope/surfaceflinger_common.proto
+----GREP----
+----TAIL----
+frameworks/base/packages/SettingsLib/Metadata/src/com/android/settingslib/metadata/preferencesapi/preconditions/PreferencePrecondition.kt:73:55: warning: 'val context: Context' is deprecated. All context usages will be replaced with ApiContext.
+        val liveValue = pref.storage(operationContext.context, operationContext.apiContext).getValue(key, value.javaClass)
+                                                      ^^^^^^^
+frameworks/base/packages/SettingsLib/Metadata/src/com/android/settingslib/metadata/preferencesapi/preconditions/reusable/DeviceHasMultipleProfiles.kt:64:38: warning: 'val context: Context' is deprecated. All context usages will be replaced with ApiContext.
+        val userManager = apiContext.context.getSystemService(UserManager::class.java)
+                                     ^^^^^^^
+frameworks/base/packages/SettingsLib/Metadata/src/com/android/settingslib/metadata/preferencesapi/preconditions/reusable/DeviceHasMultipleProfiles.kt:72:66: warning: 'val context: Context' is deprecated. All context usages will be replaced with ApiContext.
+                Custom(reasonString ?: getDescription(apiContext.context), Stability.UNSTABLE)
+                                                                 ^^^^^^^
+frameworks/base/packages/SettingsLib/Metadata/src/com/android/settingslib/metadata/preferencesapi/preconditions/reusable/DeviceHasSingleProfile.kt:64:38: warning: 'val context: Context' is deprecated. All context usages will be replaced with ApiContext.
+        val userManager = apiContext.context.getSystemService(UserManager::class.java)
+                                     ^^^^^^^
+frameworks/base/packages/SettingsLib/Metadata/src/com/android/settingslib/metadata/preferencesapi/preconditions/reusable/DeviceHasSingleProfile.kt:72:66: warning: 'val context: Context' is deprecated. All context usages will be replaced with ApiContext.
+                Custom(reasonString ?: getDescription(apiContext.context), Stability.UNSTABLE)
+                                                                 ^^^^^^^
+frameworks/base/packages/SettingsLib/Metadata/src/com/android/settingslib/metadata/preferencesapi/preconditions/reusable/DeviceIsNotLowRam.kt:55:24: warning: 'val context: Context' is deprecated. All context usages will be replaced with ApiContext.
+            apiContext.context.getSystemService(ActivityManager::class.java)
+                       ^^^^^^^
+frameworks/base/packages/SettingsLib/Metadata/src/com/android/settingslib/metadata/preferencesapi/preconditions/reusable/DeviceIsNotLowRam.kt:62:79: warning: 'val context: Context' is deprecated. All context usages will be replaced with ApiContext.
+                HardwareUnsupported(reasonString ?: getDescription(apiContext.context))
+                                                                              ^^^^^^^
+frameworks/base/packages/SettingsLib/Metadata/src/com/android/settingslib/metadata/preferencesapi/preconditions/reusable/HasProfileOfType.kt:73:38: warning: 'val context: Context' is deprecated. All context usages will be replaced with ApiContext.
+        val userManager = apiContext.context.getSystemService(UserManager::class.java)
+                                     ^^^^^^^
+frameworks/base/packages/SettingsLib/Metadata/src/com/android/settingslib/metadata/preferencesapi/preconditions/reusable/HasProfileOfType.kt:80:40: warning: 'val context: Context' is deprecated. All context usages will be replaced with ApiContext.
+            isProfileOfType(apiContext.context, userManager, it)
+                                       ^^^^^^^
+frameworks/base/packages/SettingsLib/Metadata/src/com/android/settingslib/metadata/preferencesapi/preconditions/reusable/HasProfileOfType.kt:92:40: warning: 'val context: Context' is deprecated. All context usages will be replaced with ApiContext.
+            buildDisallowed(apiContext.context, reasonRes)
+                                       ^^^^^^^
+frameworks/base/packages/SettingsLib/Metadata/src/com/android/settingslib/metadata/preferencesapi/preconditions/reusable/HasProfileOfType.kt:94:40: warning: 'val context: Context' is deprecated. All context usages will be replaced with ApiContext.
+            buildDisallowed(apiContext.context, reasonString ?: getDescription(apiContext.context))
+                                       ^^^^^^^
+frameworks/base/packages/SettingsLib/Metadata/src/com/android/settingslib/metadata/preferencesapi/preconditions/reusable/HasProfileOfType.kt:94:91: warning: 'val context: Context' is deprecated. All context usages will be replaced with ApiContext.
+            buildDisallowed(apiContext.context, reasonString ?: getDescription(apiContext.context))
+                                                                                          ^^^^^^^
+frameworks/base/packages/SettingsLib/Metadata/src/com/android/settingslib/metadata/preferencesapi/preconditions/reusable/IsManagedProfile.kt:55:38: warning: 'val context: Context' is deprecated. All context usages will be replaced with ApiContext.
+        val userManager = apiContext.context.getSystemService(UserManager::class.java)
+                                     ^^^^^^^
+frameworks/base/packages/SettingsLib/Metadata/src/com/android/settingslib/metadata/preferencesapi/preconditions/reusable/IsManagedProfile.kt:62:66: warning: 'val context: Context' is deprecated. All context usages will be replaced with ApiContext.
+                Custom(reasonString ?: getDescription(apiContext.context), Stability.UNSTABLE)
+                                                                 ^^^^^^^
+frameworks/base/packages/SettingsLib/Metadata/src/com/android/settingslib/metadata/preferencesapi/preconditions/reusable/IsRestrictedProfile.kt:55:38: warning: 'val context: Context' is deprecated. All context usages will be replaced with ApiContext.
+        val userManager = apiContext.context.getSystemService(UserManager::class.java)
+                                     ^^^^^^^
+frameworks/base/packages/SettingsLib/Metadata/src/com/android/settingslib/metadata/preferencesapi/preconditions/reusable/IsRestrictedProfile.kt:62:66: warning: 'val context: Context' is deprecated. All context usages will be replaced with ApiContext.
+                Custom(reasonString ?: getDescription(apiContext.context), Stability.UNSTABLE)
+                                                                 ^^^^^^^
+frameworks/base/packages/SettingsLib/Metadata/src/com/android/settingslib/metadata/preferencesapi/preconditions/reusable/NoUserRestriction.kt:64:38: warning: 'val context: Context' is deprecated. All context usages will be replaced with ApiContext.
+        val userManager = apiContext.context.getSystemService(UserManager::class.java)
+                                     ^^^^^^^
+frameworks/base/packages/SettingsLib/Metadata/src/com/android/settingslib/metadata/preferencesapi/preconditions/reusable/NoUserRestriction.kt:75:81: warning: 'val context: Context' is deprecated. All context usages will be replaced with ApiContext.
+                EnterpriseRestriction(reasonString ?: getDescription(apiContext.context))
+                                                                                ^^^^^^^
+frameworks/base/packages/SettingsLib/Metadata/src/com/android/settingslib/metadata/preferencesapi/preconditions/reusable/PackageIsEnabled.kt:52:38: warning: 'val context: Context' is deprecated. All context usages will be replaced with ApiContext.
+            val appInfo = apiContext.context.packageManager.getApplicationInfo(
+                                     ^^^^^^^
+frameworks/base/packages/SettingsLib/Metadata/src/com/android/settingslib/metadata/preferencesapi/preconditions/reusable/PackageIsEnabled.kt:59:44: warning: 'val context: Context' is deprecated. All context usages will be replaced with ApiContext.
+                buildDisallowed(apiContext.context)
+                                           ^^^^^^^
+frameworks/base/packages/SettingsLib/Metadata/src/com/android/settingslib/metadata/preferencesapi/preconditions/reusable/PackageIsEnabled.kt:62:40: warning: 'val context: Context' is deprecated. All context usages will be replaced with ApiContext.
+            buildDisallowed(apiContext.context)
+                                       ^^^^^^^
+frameworks/base/packages/SettingsLib/Metadata/src/com/android/settingslib/metadata/preferencesapi/preconditions/reusable/WorkProfileIsTurnedOn.kt:53:38: warning: 'val context: Context' is deprecated. All context usages will be replaced with ApiContext.
+        val userManager = apiContext.context.getSystemService(UserManager::class.java)
+                                     ^^^^^^^
+frameworks/base/packages/SettingsLib/Metadata/src/com/android/settingslib/metadata/preferencesapi/preconditions/reusable/WorkProfileIsTurnedOn.kt:61:81: warning: 'val context: Context' is deprecated. All context usages will be replaced with ApiContext.
+                EnterpriseRestriction(reasonString ?: getDescription(apiContext.context))
+                                                                                ^^^^^^^
+frameworks/base/packages/SettingsLib/Metadata/src/com/android/settingslib/metadata/preferencesapi/types/CustomEnum.kt:36:7: warning: unchecked cast of 'EType<out Comparable<*> & Serializable>' to 'EType<T (of fun <T : Any, E : Enum<E>, EnumApi<T>> CustomEnum)>'.
+    } as EType<T>
+      ^^^^^^^^^^^
+frameworks/base/packages/SettingsLib/Metadata/src/com/android/settingslib/metadata/preferencesapi/types/CustomEnum.kt:49:7: warning: unchecked cast of 'EType<out Comparable<*> & Serializable>' to 'EType<T (of fun <T : Any, E : Enum<E>, EnumApi<T>> CustomEnum)>'.
+    } as EType<T>
+      ^^^^^^^^^^^
+frameworks/base/packages/SettingsLib/Metadata/src/com/android/settingslib/metadata/preferencesapi/types/Date.kt:29:42: warning: the corresponding parameter in the supertype 'ApiType' is named 'internalValue'. This may cause problems when calling this function with named arguments.
+  override fun convertInternalToExternal(internal: LocalDate): String =
+                                         ^^^^^^^^
+frameworks/base/packages/SettingsLib/Metadata/src/com/android/settingslib/metadata/preferencesapi/types/Date.kt:32:42: warning: the corresponding parameter in the supertype 'ApiType' is named 'externalValue'. This may cause problems when calling this function with named arguments.
+  override fun convertExternalToInternal(external: String): LocalDate =
+                                         ^^^^^^^^
+frameworks/base/packages/SettingsLib/Metadata/src/com/android/settingslib/metadata/preferencesapi/types/GeneratedType.kt:64:7: warning: unchecked cast of 'EType<out Comparable<*> & Serializable>' to 'EType<T (of fun <T : Any> GeneratedType)>'.
+    } as EType<T>
+      ^^^^^^^^^^^
+frameworks/base/packages/SettingsLib/Metadata/src/com/android/settingslib/metadata/preferencesapi/types/GeneratedType.kt:79:7: warning: unchecked cast of 'EType<out Comparable<*> & Serializable>' to 'EType<T (of fun <T : Any> GeneratedType)>'.
+    } as EType<T>
+      ^^^^^^^^^^^
+frameworks/base/packages/SettingsLib/Metadata/src/com/android/settingslib/metadata/preferencesapi/types/GeneratedType.kt:83:1: warning: expected performance impact from inlining is insignificant. Inlining works best for functions with parameters of function types.
+inline fun GeneratedParameterType(
+^^^^^^
+frameworks/base/packages/SettingsLib/Metadata/src/com/android/settingslib/metadata/preferencesapi/types/GeneratedType.kt:90:1: warning: expected performance impact from inlining is insignificant. Inlining works best for functions with parameters of function types.
+inline fun GeneratedParameterType(
+^^^^^^
+frameworks/base/packages/SettingsLib/Metadata/src/com/android/settingslib/metadata/preferencesapi/types/TimeOfDay.kt:33:44: warning: the corresponding parameter in the supertype 'ApiType' is named 'internalValue'. This may cause problems when calling this function with named arguments.
+    override fun convertInternalToExternal(internal: LocalTime): String =
+                                           ^^^^^^^^
+frameworks/base/packages/SettingsLib/Metadata/src/com/android/settingslib/metadata/preferencesapi/types/TimeOfDay.kt:36:44: warning: the corresponding parameter in the supertype 'ApiType' is named 'externalValue'. This may cause problems when calling this function with named arguments.
+    override fun convertExternalToInternal(external: String): LocalTime =
+                                           ^^^^^^^^
+frameworks/base/packages/SettingsLib/Metadata/src/com/android/settingslib/metadata/preferencesapi/types/Year.kt:27:42: warning: the corresponding parameter in the supertype 'DirectApiType' is named 'internalValue'. This may cause problems when calling this function with named arguments.
+  override fun convertInternalToExternal(internal: String): String = if (internal.length == 4 && internal.all { it.isDigit() }) internal else error("Invalid year: $internal")
+                                         ^^^^^^^^
+frameworks/base/packages/SettingsLib/Metadata/src/com/android/settingslib/metadata/preferencesapi/types/Year.kt:28:42: warning: the corresponding parameter in the supertype 'DirectApiType' is named 'externalValue'. This may cause problems when calling this function with named arguments.
+  override fun convertExternalToInternal(external: String): String = if (external.length == 4 && external.all { it.isDigit() }) external else error("Invalid year: $external")
+                                         ^^^^^^^^
+[34244/54317] //packages/apps/SecureElement:statslog-secure-element javac [common]
+[34245/54317] //packages/apps/Settings:statslog-settings turbine [common]
+[34246/54317] //packages/apps/Settings:statslog-settings javac [common]
+[34247/54317] //frameworks/base/telephony/java:statslog-telephony turbine [common]
+[34248/54317] //packages/modules/Bluetooth/android/app:BluetoothLib kotlinc [common apex36]
+[34249/54317] //frameworks/base/packages/SettingsLib/Preference:SettingsLibPreference kotlinc [common apex31]
+frameworks/base/packages/SettingsLib/Preference/src/com/android/settingslib/preference/PreferenceBinding.kt:99:36: warning: 'val arguments: Bundle?' is deprecated. This property will be removed once the catalyst framework stops passing the arguments as a bundle. Use the keyParameters instead.
+                    screenMetadata.arguments?.let {
+                                   ^^^^^^^^^
+frameworks/base/packages/SettingsLib/Preference/src/com/android/settingslib/preference/PreferenceFragment.kt:196:38: warning: 'fun createForUi(context: Context, screenKey: String?, args: Bundle?): PreferenceScreenMetadata?' is deprecated. This method will be removed once the catalyst framework stops passing the arguments as a bundle. Use createForUiWithKeyParameters instead.
+            PreferenceScreenRegistry.createForUi(
+                                     ^^^^^^^^^^^
+frameworks/base/packages/SettingsLib/Preference/src/com/android/settingslib/preference/PreferenceFragment.kt:199:17: warning: 'fun getPreferenceScreenBindingArgs(context: Context): Bundle?' is deprecated. This method will be removed once the catalyst framework stops passing the arguments as a bundle. Use getPreferenceScreenBindingKeyParameters instead.
+                getPreferenceScreenBindingArgs(context),
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+frameworks/base/packages/SettingsLib/Preference/src/com/android/settingslib/preference/PreferenceScreenBindingHelper.kt:362:42: warning: 'fun createForUi(context: Context, screenKey: String?, args: Bundle?): PreferenceScreenMetadata?' is deprecated. This method will be removed once the catalyst framework stops passing the arguments as a bundle. Use createForUiWithKeyParameters instead.
+                PreferenceScreenRegistry.createForUi(context, preferenceScreen.key, args)
+                                         ^^^^^^^^^^^
+frameworks/base/packages/SettingsLib/Preference/src/com/android/settingslib/preference/PreferenceScreenFactory.kt:98:49: warning: 'fun createForUi(context: Context, screenKey: String?, args: Bundle?): PreferenceScreenMetadata?' is deprecated. This method will be removed once the catalyst framework stops passing the arguments as a bundle. Use createForUiWithKeyParameters instead.
+        val metadata = PreferenceScreenRegistry.createForUi(context, screenKey, args) ?: return null
+                                                ^^^^^^^^^^^
+frameworks/base/packages/SettingsLib/Preference/src/com/android/settingslib/preference/PreferenceScreenFactory.kt:139:42: warning: 'fun createForUi(context: Context, screenKey: String?, args: Bundle?): PreferenceScreenMetadata?' is deprecated. This method will be removed once the catalyst framework stops passing the arguments as a bundle. Use createForUiWithKeyParameters instead.
+                PreferenceScreenRegistry.createForUi(context, preference.key, args)
+                                         ^^^^^^^^^^^
+[34250/54317] //frameworks/base/telephony/java:statslog-telephony javac [common]
+[34251/54317] //frameworks/base/packages/SettingsLib/Preference:SettingsLibPreference kotlinc [common apex33]
+frameworks/base/packages/SettingsLib/Preference/src/com/android/settingslib/preference/PreferenceBinding.kt:99:36: warning: 'val arguments: Bundle?' is deprecated. This property will be removed once the catalyst framework stops passing the arguments as a bundle. Use the keyParameters instead.
+                    screenMetadata.arguments?.let {
+                                   ^^^^^^^^^
+frameworks/base/packages/SettingsLib/Preference/src/com/android/settingslib/preference/PreferenceFragment.kt:196:38: warning: 'fun createForUi(context: Context, screenKey: String?, args: Bundle?): PreferenceScreenMetadata?' is deprecated. This method will be removed once the catalyst framework stops passing the arguments as a bundle. Use createForUiWithKeyParameters instead.
+            PreferenceScreenRegistry.createForUi(
+                                     ^^^^^^^^^^^
+frameworks/base/packages/SettingsLib/Preference/src/com/android/settingslib/preference/PreferenceFragment.kt:199:17: warning: 'fun getPreferenceScreenBindingArgs(context: Context): Bundle?' is deprecated. This method will be removed once the catalyst framework stops passing the arguments as a bundle. Use getPreferenceScreenBindingKeyParameters instead.
+                getPreferenceScreenBindingArgs(context),
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+frameworks/base/packages/SettingsLib/Preference/src/com/android/settingslib/preference/PreferenceScreenBindingHelper.kt:362:42: warning: 'fun createForUi(context: Context, screenKey: String?, args: Bundle?): PreferenceScreenMetadata?' is deprecated. This method will be removed once the catalyst framework stops passing the arguments as a bundle. Use createForUiWithKeyParameters instead.
+                PreferenceScreenRegistry.createForUi(context, preferenceScreen.key, args)
+                                         ^^^^^^^^^^^
+frameworks/base/packages/SettingsLib/Preference/src/com/android/settingslib/preference/PreferenceScreenFactory.kt:98:49: warning: 'fun createForUi(context: Context, screenKey: String?, args: Bundle?): PreferenceScreenMetadata?' is deprecated. This method will be removed once the catalyst framework stops passing the arguments as a bundle. Use createForUiWithKeyParameters instead.
+        val metadata = PreferenceScreenRegistry.createForUi(context, screenKey, args) ?: return null
+                                                ^^^^^^^^^^^
+frameworks/base/packages/SettingsLib/Preference/src/com/android/settingslib/preference/PreferenceScreenFactory.kt:139:42: warning: 'fun createForUi(context: Context, screenKey: String?, args: Bundle?): PreferenceScreenMetadata?' is deprecated. This method will be removed once the catalyst framework stops passing the arguments as a bundle. Use createForUiWithKeyParameters instead.
+                PreferenceScreenRegistry.createForUi(context, preference.key, args)
+                                         ^^^^^^^^^^^
+ninja: build stopped: interrupted by user.
