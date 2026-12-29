@@ -1,0 +1,8 @@
+ninja: error: 'vendor/pixel/gsans/overlay/frameworks/base/core/res/res/values/strings.xml', needed by 'out/soong/.intermediates/frameworks/base/core/res/framework-res__custom_cf__auto_generated_rro_product/android_x86_64_silvermont/aapt2/vendor/pixel/gsans/overlay/frameworks/base/core/res/res/values_config.arsc.flat', missing and no known rule to make it
+----GREP----
+4:ninja: error: 'vendor/pixel/gsans/overlay/frameworks/base/core/res/res/values/strings.xml', needed by 'out/soong/.intermediates/frameworks/base/core/res/framework-res__custom_cf__auto_generated_rro_product/android_x86_64_silvermont/aapt2/vendor/pixel/gsans/overlay/frameworks/base/core/res/res/values_config.arsc.flat', missing and no known rule to make it
+----TAIL----
+openjdk version "25" 2025-09-16
+OpenJDK Runtime Environment Android_PDK (build 25+-15202453)
+OpenJDK 64-Bit Server VM Android_PDK (build 25+-15202453, mixed mode, sharing)
+ninja: error: 'vendor/pixel/gsans/overlay/frameworks/base/core/res/res/values/strings.xml', needed by 'out/soong/.intermediates/frameworks/base/core/res/framework-res__custom_cf__auto_generated_rro_product/android_x86_64_silvermont/aapt2/vendor/pixel/gsans/overlay/frameworks/base/core/res/res/values_config.arsc.flat', missing and no known rule to make it
