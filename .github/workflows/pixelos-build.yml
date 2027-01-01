@@ -28,7 +28,7 @@ jobs:
         sudo lvcreate -l 100%FREE -n lv vg
         sudo apt-get update -qq && sudo apt-get install -y -qq btrfs-progs
         sudo mkfs.btrfs -q /dev/vg/lv
-        sudo mkdir /aosp && sudo mount -o compress-force=zstd:7 /dev/vg/lv /aosp && sudo chown $USER /aosp
+        sudo mkdir /aosp && sudo mount -o compress-force=zstd:9 /dev/vg/lv /aosp && sudo chown $USER /aosp
         df -h / /mnt /aosp; nproc; free -h
     - name: Install repo
       run: |
@@ -39,24 +39,53 @@ jobs:
         git config --global user.email probe@example.com
         git config --global color.ui false
         git lfs install
+    - name: Take pinned manifest
+      if: github.job != 'g1'
+      uses: actions/download-artifact@v4
+      with: { name: manifest, path: /tmp/pin }
     - name: Sync PixelOS seventeen-qpr2
       run: |
         set -o pipefail
         cd /aosp
         repo init -u https://github.com/PixelOS-AOSP/android_manifest.git \
           -b seventeen-qpr2 --depth=1 --git-lfs -g default,-darwin
-        ( while sleep 300; do df -h /aosp | tail -1; done ) &
+        # ватчдог: мало места или 20 минут без роста на диске, тогда останавливаем синк
+        ( last=0; still=0
+          while sleep 60; do
+            free=$(df -BG --output=avail /aosp | tail -1 | tr -dc 0-9); used=$(df -BM --output=used /aosp | tail -1 | tr -dc 0-9)
+            if [ $((used - last)) -lt 50 ]; then still=$((still+1)); else still=0; fi; last=$used
+            echo "watchdog: свободно ${free}G, занято ${used}M, без роста ${still} мин"
+            if [ "$free" -lt 8 ]; then echo "::error::watchdog: мало места при синке (${free}G)"; pkill -f 'repo.*sync'; break; fi
+            if [ "$still" -ge 20 ]; then echo "::error::watchdog: загрузка зависла"; pkill -f 'repo.*sync'; break; fi
+          done ) &
+        dog=$!
+        echo $dog > /tmp/dog.pid
+        if [ -s /tmp/pin/pinned.xml ]; then
+          cp /tmp/pin/pinned.xml .repo/manifests/pinned.xml && repo init -m pinned.xml
+        else
         python3 - <<'PY'
         import os,re,subprocess,xml.etree.ElementTree as ET
         x=ET.fromstring(subprocess.check_output(['repo','manifest']))
-        drop=re.compile(r'darwin|^device/google/[^/]+-kernels?(/|$)|^kernel/prebuilts/.*riscv64|^device/(amlogic|linaro)/|^prebuilts/(clang/host|go|rust-toolchain)/linux-arm64$')
+        drop=re.compile(r'darwin|^device/google/[^/]+-kernels?(/|$)|^kernel/prebuilts/.*riscv64|^device/(amlogic|linaro)/|^kernel/prebuilts/.*(arm64|/arm$)|^prebuilts/(clang/host|go|rust-toolchain)/linux-arm64$')
         names=[p.get('name') for p in x.findall('project') if drop.search(p.get('path') or p.get('name'))]
         os.makedirs('.repo/local_manifests',exist_ok=True)
         open('.repo/local_manifests/trim.xml','w').write('<manifest>'+''.join(f'<remove-project name="{n}"/>' for n in sorted(set(names)))+'</manifest>')
         print('removed',len(names),names)
         PY
+        fi
         set -o pipefail
-        timeout 5h repo sync -c -j8 --no-tags --no-clone-bundle --optimized-fetch --fail-fast 2>&1 | tee /tmp/sync.log 2>&1 | tee /tmp/sync.log
+        timeout 5h repo sync -c -j8 --no-tags --no-clone-bundle --optimized-fetch --fail-fast 2>&1 | tee /tmp/sync.log
+        kill $(cat /tmp/dog.pid) 2>/dev/null || true
+        missing=$(repo list -p | while read -r d; do [ -n "$(ls -A "$d" 2>/dev/null)" ] || echo "$d"; done)
+        if [ -n "$missing" ]; then echo "::error::не докачались: $(echo $missing | head -c 2000)"; exit 1; fi
+        lfs=$(grep -rlI -m1 '^version https://git-lfs' vendor 2>/dev/null | head -5)
+        if [ -n "$lfs" ]; then echo "::error::LFS-файлы не скачаны: $(echo $lfs)"; exit 1; fi
+        echo "::notice title=sync_ok::все проекты на месте, $(df -h /aosp | tail -1)"
+        [ -s /tmp/pin/pinned.xml ] || { mkdir -p /tmp/pin && repo manifest -r -o /tmp/pin/pinned.xml; }
+    - name: Save pinned manifest
+      if: github.job == 'g1'
+      uses: actions/upload-artifact@v4
+      with: { name: manifest, path: /tmp/pin/pinned.xml, retention-days: 5 }
     - name: Drop git metadata
       run: |
         (cd /aosp && repo manifest -o /tmp/manifest.xml)
@@ -167,7 +196,8 @@ jobs:
         sudo swapoff /aosp/swap 2>/dev/null || true
         sudo rm -f /aosp/swap
         df -h /aosp
-        tar --remove-files -I "zstd -T0 -3" -cf out.tar.zst out
+        rm -rf out/soong/.temp out/.temp out/verbose.log* out/build.trace* out/soong.log* out/error.log
+        tar --remove-files -I "zstd -T0 -12" -cf out.tar.zst out
         rm -rf out
         ls -lh out.tar.zst
       id: pack
@@ -207,7 +237,7 @@ jobs:
         sudo lvcreate -l 100%FREE -n lv vg
         sudo apt-get update -qq && sudo apt-get install -y -qq btrfs-progs
         sudo mkfs.btrfs -q /dev/vg/lv
-        sudo mkdir /aosp && sudo mount -o compress-force=zstd:7 /dev/vg/lv /aosp && sudo chown $USER /aosp
+        sudo mkdir /aosp && sudo mount -o compress-force=zstd:9 /dev/vg/lv /aosp && sudo chown $USER /aosp
         df -h / /mnt /aosp; nproc; free -h
     - name: Install repo
       run: |
@@ -218,24 +248,53 @@ jobs:
         git config --global user.email probe@example.com
         git config --global color.ui false
         git lfs install
+    - name: Take pinned manifest
+      if: github.job != 'g1'
+      uses: actions/download-artifact@v4
+      with: { name: manifest, path: /tmp/pin }
     - name: Sync PixelOS seventeen-qpr2
       run: |
         set -o pipefail
         cd /aosp
         repo init -u https://github.com/PixelOS-AOSP/android_manifest.git \
           -b seventeen-qpr2 --depth=1 --git-lfs -g default,-darwin
-        ( while sleep 300; do df -h /aosp | tail -1; done ) &
+        # ватчдог: мало места или 20 минут без роста на диске, тогда останавливаем синк
+        ( last=0; still=0
+          while sleep 60; do
+            free=$(df -BG --output=avail /aosp | tail -1 | tr -dc 0-9); used=$(df -BM --output=used /aosp | tail -1 | tr -dc 0-9)
+            if [ $((used - last)) -lt 50 ]; then still=$((still+1)); else still=0; fi; last=$used
+            echo "watchdog: свободно ${free}G, занято ${used}M, без роста ${still} мин"
+            if [ "$free" -lt 8 ]; then echo "::error::watchdog: мало места при синке (${free}G)"; pkill -f 'repo.*sync'; break; fi
+            if [ "$still" -ge 20 ]; then echo "::error::watchdog: загрузка зависла"; pkill -f 'repo.*sync'; break; fi
+          done ) &
+        dog=$!
+        echo $dog > /tmp/dog.pid
+        if [ -s /tmp/pin/pinned.xml ]; then
+          cp /tmp/pin/pinned.xml .repo/manifests/pinned.xml && repo init -m pinned.xml
+        else
         python3 - <<'PY'
         import os,re,subprocess,xml.etree.ElementTree as ET
         x=ET.fromstring(subprocess.check_output(['repo','manifest']))
-        drop=re.compile(r'darwin|^device/google/[^/]+-kernels?(/|$)|^kernel/prebuilts/.*riscv64|^device/(amlogic|linaro)/|^prebuilts/(clang/host|go|rust-toolchain)/linux-arm64$')
+        drop=re.compile(r'darwin|^device/google/[^/]+-kernels?(/|$)|^kernel/prebuilts/.*riscv64|^device/(amlogic|linaro)/|^kernel/prebuilts/.*(arm64|/arm$)|^prebuilts/(clang/host|go|rust-toolchain)/linux-arm64$')
         names=[p.get('name') for p in x.findall('project') if drop.search(p.get('path') or p.get('name'))]
         os.makedirs('.repo/local_manifests',exist_ok=True)
         open('.repo/local_manifests/trim.xml','w').write('<manifest>'+''.join(f'<remove-project name="{n}"/>' for n in sorted(set(names)))+'</manifest>')
         print('removed',len(names),names)
         PY
+        fi
         set -o pipefail
-        timeout 5h repo sync -c -j8 --no-tags --no-clone-bundle --optimized-fetch --fail-fast 2>&1 | tee /tmp/sync.log 2>&1 | tee /tmp/sync.log
+        timeout 5h repo sync -c -j8 --no-tags --no-clone-bundle --optimized-fetch --fail-fast 2>&1 | tee /tmp/sync.log
+        kill $(cat /tmp/dog.pid) 2>/dev/null || true
+        missing=$(repo list -p | while read -r d; do [ -n "$(ls -A "$d" 2>/dev/null)" ] || echo "$d"; done)
+        if [ -n "$missing" ]; then echo "::error::не докачались: $(echo $missing | head -c 2000)"; exit 1; fi
+        lfs=$(grep -rlI -m1 '^version https://git-lfs' vendor 2>/dev/null | head -5)
+        if [ -n "$lfs" ]; then echo "::error::LFS-файлы не скачаны: $(echo $lfs)"; exit 1; fi
+        echo "::notice title=sync_ok::все проекты на месте, $(df -h /aosp | tail -1)"
+        [ -s /tmp/pin/pinned.xml ] || { mkdir -p /tmp/pin && repo manifest -r -o /tmp/pin/pinned.xml; }
+    - name: Save pinned manifest
+      if: github.job == 'g1'
+      uses: actions/upload-artifact@v4
+      with: { name: manifest, path: /tmp/pin/pinned.xml, retention-days: 5 }
     - name: Drop git metadata
       run: |
         (cd /aosp && repo manifest -o /tmp/manifest.xml)
@@ -346,7 +405,8 @@ jobs:
         sudo swapoff /aosp/swap 2>/dev/null || true
         sudo rm -f /aosp/swap
         df -h /aosp
-        tar --remove-files -I "zstd -T0 -3" -cf out.tar.zst out
+        rm -rf out/soong/.temp out/.temp out/verbose.log* out/build.trace* out/soong.log* out/error.log
+        tar --remove-files -I "zstd -T0 -12" -cf out.tar.zst out
         rm -rf out
         ls -lh out.tar.zst
       id: pack
@@ -388,7 +448,7 @@ jobs:
         sudo lvcreate -l 100%FREE -n lv vg
         sudo apt-get update -qq && sudo apt-get install -y -qq btrfs-progs
         sudo mkfs.btrfs -q /dev/vg/lv
-        sudo mkdir /aosp && sudo mount -o compress-force=zstd:7 /dev/vg/lv /aosp && sudo chown $USER /aosp
+        sudo mkdir /aosp && sudo mount -o compress-force=zstd:9 /dev/vg/lv /aosp && sudo chown $USER /aosp
         df -h / /mnt /aosp; nproc; free -h
     - name: Install repo
       run: |
@@ -399,24 +459,53 @@ jobs:
         git config --global user.email probe@example.com
         git config --global color.ui false
         git lfs install
+    - name: Take pinned manifest
+      if: github.job != 'g1'
+      uses: actions/download-artifact@v4
+      with: { name: manifest, path: /tmp/pin }
     - name: Sync PixelOS seventeen-qpr2
       run: |
         set -o pipefail
         cd /aosp
         repo init -u https://github.com/PixelOS-AOSP/android_manifest.git \
           -b seventeen-qpr2 --depth=1 --git-lfs -g default,-darwin
-        ( while sleep 300; do df -h /aosp | tail -1; done ) &
+        # ватчдог: мало места или 20 минут без роста на диске, тогда останавливаем синк
+        ( last=0; still=0
+          while sleep 60; do
+            free=$(df -BG --output=avail /aosp | tail -1 | tr -dc 0-9); used=$(df -BM --output=used /aosp | tail -1 | tr -dc 0-9)
+            if [ $((used - last)) -lt 50 ]; then still=$((still+1)); else still=0; fi; last=$used
+            echo "watchdog: свободно ${free}G, занято ${used}M, без роста ${still} мин"
+            if [ "$free" -lt 8 ]; then echo "::error::watchdog: мало места при синке (${free}G)"; pkill -f 'repo.*sync'; break; fi
+            if [ "$still" -ge 20 ]; then echo "::error::watchdog: загрузка зависла"; pkill -f 'repo.*sync'; break; fi
+          done ) &
+        dog=$!
+        echo $dog > /tmp/dog.pid
+        if [ -s /tmp/pin/pinned.xml ]; then
+          cp /tmp/pin/pinned.xml .repo/manifests/pinned.xml && repo init -m pinned.xml
+        else
         python3 - <<'PY'
         import os,re,subprocess,xml.etree.ElementTree as ET
         x=ET.fromstring(subprocess.check_output(['repo','manifest']))
-        drop=re.compile(r'darwin|^device/google/[^/]+-kernels?(/|$)|^kernel/prebuilts/.*riscv64|^device/(amlogic|linaro)/|^prebuilts/(clang/host|go|rust-toolchain)/linux-arm64$')
+        drop=re.compile(r'darwin|^device/google/[^/]+-kernels?(/|$)|^kernel/prebuilts/.*riscv64|^device/(amlogic|linaro)/|^kernel/prebuilts/.*(arm64|/arm$)|^prebuilts/(clang/host|go|rust-toolchain)/linux-arm64$')
         names=[p.get('name') for p in x.findall('project') if drop.search(p.get('path') or p.get('name'))]
         os.makedirs('.repo/local_manifests',exist_ok=True)
         open('.repo/local_manifests/trim.xml','w').write('<manifest>'+''.join(f'<remove-project name="{n}"/>' for n in sorted(set(names)))+'</manifest>')
         print('removed',len(names),names)
         PY
+        fi
         set -o pipefail
-        timeout 5h repo sync -c -j8 --no-tags --no-clone-bundle --optimized-fetch --fail-fast 2>&1 | tee /tmp/sync.log 2>&1 | tee /tmp/sync.log
+        timeout 5h repo sync -c -j8 --no-tags --no-clone-bundle --optimized-fetch --fail-fast 2>&1 | tee /tmp/sync.log
+        kill $(cat /tmp/dog.pid) 2>/dev/null || true
+        missing=$(repo list -p | while read -r d; do [ -n "$(ls -A "$d" 2>/dev/null)" ] || echo "$d"; done)
+        if [ -n "$missing" ]; then echo "::error::не докачались: $(echo $missing | head -c 2000)"; exit 1; fi
+        lfs=$(grep -rlI -m1 '^version https://git-lfs' vendor 2>/dev/null | head -5)
+        if [ -n "$lfs" ]; then echo "::error::LFS-файлы не скачаны: $(echo $lfs)"; exit 1; fi
+        echo "::notice title=sync_ok::все проекты на месте, $(df -h /aosp | tail -1)"
+        [ -s /tmp/pin/pinned.xml ] || { mkdir -p /tmp/pin && repo manifest -r -o /tmp/pin/pinned.xml; }
+    - name: Save pinned manifest
+      if: github.job == 'g1'
+      uses: actions/upload-artifact@v4
+      with: { name: manifest, path: /tmp/pin/pinned.xml, retention-days: 5 }
     - name: Drop git metadata
       run: |
         (cd /aosp && repo manifest -o /tmp/manifest.xml)
@@ -527,7 +616,8 @@ jobs:
         sudo swapoff /aosp/swap 2>/dev/null || true
         sudo rm -f /aosp/swap
         df -h /aosp
-        tar --remove-files -I "zstd -T0 -3" -cf out.tar.zst out
+        rm -rf out/soong/.temp out/.temp out/verbose.log* out/build.trace* out/soong.log* out/error.log
+        tar --remove-files -I "zstd -T0 -12" -cf out.tar.zst out
         rm -rf out
         ls -lh out.tar.zst
       id: pack
@@ -569,7 +659,7 @@ jobs:
         sudo lvcreate -l 100%FREE -n lv vg
         sudo apt-get update -qq && sudo apt-get install -y -qq btrfs-progs
         sudo mkfs.btrfs -q /dev/vg/lv
-        sudo mkdir /aosp && sudo mount -o compress-force=zstd:7 /dev/vg/lv /aosp && sudo chown $USER /aosp
+        sudo mkdir /aosp && sudo mount -o compress-force=zstd:9 /dev/vg/lv /aosp && sudo chown $USER /aosp
         df -h / /mnt /aosp; nproc; free -h
     - name: Install repo
       run: |
@@ -580,24 +670,53 @@ jobs:
         git config --global user.email probe@example.com
         git config --global color.ui false
         git lfs install
+    - name: Take pinned manifest
+      if: github.job != 'g1'
+      uses: actions/download-artifact@v4
+      with: { name: manifest, path: /tmp/pin }
     - name: Sync PixelOS seventeen-qpr2
       run: |
         set -o pipefail
         cd /aosp
         repo init -u https://github.com/PixelOS-AOSP/android_manifest.git \
           -b seventeen-qpr2 --depth=1 --git-lfs -g default,-darwin
-        ( while sleep 300; do df -h /aosp | tail -1; done ) &
+        # ватчдог: мало места или 20 минут без роста на диске, тогда останавливаем синк
+        ( last=0; still=0
+          while sleep 60; do
+            free=$(df -BG --output=avail /aosp | tail -1 | tr -dc 0-9); used=$(df -BM --output=used /aosp | tail -1 | tr -dc 0-9)
+            if [ $((used - last)) -lt 50 ]; then still=$((still+1)); else still=0; fi; last=$used
+            echo "watchdog: свободно ${free}G, занято ${used}M, без роста ${still} мин"
+            if [ "$free" -lt 8 ]; then echo "::error::watchdog: мало места при синке (${free}G)"; pkill -f 'repo.*sync'; break; fi
+            if [ "$still" -ge 20 ]; then echo "::error::watchdog: загрузка зависла"; pkill -f 'repo.*sync'; break; fi
+          done ) &
+        dog=$!
+        echo $dog > /tmp/dog.pid
+        if [ -s /tmp/pin/pinned.xml ]; then
+          cp /tmp/pin/pinned.xml .repo/manifests/pinned.xml && repo init -m pinned.xml
+        else
         python3 - <<'PY'
         import os,re,subprocess,xml.etree.ElementTree as ET
         x=ET.fromstring(subprocess.check_output(['repo','manifest']))
-        drop=re.compile(r'darwin|^device/google/[^/]+-kernels?(/|$)|^kernel/prebuilts/.*riscv64|^device/(amlogic|linaro)/|^prebuilts/(clang/host|go|rust-toolchain)/linux-arm64$')
+        drop=re.compile(r'darwin|^device/google/[^/]+-kernels?(/|$)|^kernel/prebuilts/.*riscv64|^device/(amlogic|linaro)/|^kernel/prebuilts/.*(arm64|/arm$)|^prebuilts/(clang/host|go|rust-toolchain)/linux-arm64$')
         names=[p.get('name') for p in x.findall('project') if drop.search(p.get('path') or p.get('name'))]
         os.makedirs('.repo/local_manifests',exist_ok=True)
         open('.repo/local_manifests/trim.xml','w').write('<manifest>'+''.join(f'<remove-project name="{n}"/>' for n in sorted(set(names)))+'</manifest>')
         print('removed',len(names),names)
         PY
+        fi
         set -o pipefail
-        timeout 5h repo sync -c -j8 --no-tags --no-clone-bundle --optimized-fetch --fail-fast 2>&1 | tee /tmp/sync.log 2>&1 | tee /tmp/sync.log
+        timeout 5h repo sync -c -j8 --no-tags --no-clone-bundle --optimized-fetch --fail-fast 2>&1 | tee /tmp/sync.log
+        kill $(cat /tmp/dog.pid) 2>/dev/null || true
+        missing=$(repo list -p | while read -r d; do [ -n "$(ls -A "$d" 2>/dev/null)" ] || echo "$d"; done)
+        if [ -n "$missing" ]; then echo "::error::не докачались: $(echo $missing | head -c 2000)"; exit 1; fi
+        lfs=$(grep -rlI -m1 '^version https://git-lfs' vendor 2>/dev/null | head -5)
+        if [ -n "$lfs" ]; then echo "::error::LFS-файлы не скачаны: $(echo $lfs)"; exit 1; fi
+        echo "::notice title=sync_ok::все проекты на месте, $(df -h /aosp | tail -1)"
+        [ -s /tmp/pin/pinned.xml ] || { mkdir -p /tmp/pin && repo manifest -r -o /tmp/pin/pinned.xml; }
+    - name: Save pinned manifest
+      if: github.job == 'g1'
+      uses: actions/upload-artifact@v4
+      with: { name: manifest, path: /tmp/pin/pinned.xml, retention-days: 5 }
     - name: Drop git metadata
       run: |
         (cd /aosp && repo manifest -o /tmp/manifest.xml)
@@ -708,7 +827,8 @@ jobs:
         sudo swapoff /aosp/swap 2>/dev/null || true
         sudo rm -f /aosp/swap
         df -h /aosp
-        tar --remove-files -I "zstd -T0 -3" -cf out.tar.zst out
+        rm -rf out/soong/.temp out/.temp out/verbose.log* out/build.trace* out/soong.log* out/error.log
+        tar --remove-files -I "zstd -T0 -12" -cf out.tar.zst out
         rm -rf out
         ls -lh out.tar.zst
       id: pack
