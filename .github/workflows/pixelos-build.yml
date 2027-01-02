@@ -78,7 +78,7 @@ jobs:
         kill $(cat /tmp/dog.pid) 2>/dev/null || true
         missing=$(repo list -p | while read -r d; do [ -n "$(ls -A "$d" 2>/dev/null)" ] || echo "$d"; done)
         if [ -n "$missing" ]; then echo "::error::не докачались: $(echo $missing | head -c 2000)"; exit 1; fi
-        lfs=$(grep -rlI -m1 '^version https://git-lfs' vendor 2>/dev/null | head -5)
+        lfs=$(grep -rlI -m1 '^version https://git-lfs' vendor 2>/dev/null | head -5 || true)
         if [ -n "$lfs" ]; then echo "::error::LFS-файлы не скачаны: $(echo $lfs)"; exit 1; fi
         echo "::notice title=sync_ok::все проекты на месте, $(df -h /aosp | tail -1)"
         [ -s /tmp/pin/pinned.xml ] || { mkdir -p /tmp/pin && repo manifest -r -o /tmp/pin/pinned.xml; }
@@ -287,7 +287,7 @@ jobs:
         kill $(cat /tmp/dog.pid) 2>/dev/null || true
         missing=$(repo list -p | while read -r d; do [ -n "$(ls -A "$d" 2>/dev/null)" ] || echo "$d"; done)
         if [ -n "$missing" ]; then echo "::error::не докачались: $(echo $missing | head -c 2000)"; exit 1; fi
-        lfs=$(grep -rlI -m1 '^version https://git-lfs' vendor 2>/dev/null | head -5)
+        lfs=$(grep -rlI -m1 '^version https://git-lfs' vendor 2>/dev/null | head -5 || true)
         if [ -n "$lfs" ]; then echo "::error::LFS-файлы не скачаны: $(echo $lfs)"; exit 1; fi
         echo "::notice title=sync_ok::все проекты на месте, $(df -h /aosp | tail -1)"
         [ -s /tmp/pin/pinned.xml ] || { mkdir -p /tmp/pin && repo manifest -r -o /tmp/pin/pinned.xml; }
@@ -498,7 +498,7 @@ jobs:
         kill $(cat /tmp/dog.pid) 2>/dev/null || true
         missing=$(repo list -p | while read -r d; do [ -n "$(ls -A "$d" 2>/dev/null)" ] || echo "$d"; done)
         if [ -n "$missing" ]; then echo "::error::не докачались: $(echo $missing | head -c 2000)"; exit 1; fi
-        lfs=$(grep -rlI -m1 '^version https://git-lfs' vendor 2>/dev/null | head -5)
+        lfs=$(grep -rlI -m1 '^version https://git-lfs' vendor 2>/dev/null | head -5 || true)
         if [ -n "$lfs" ]; then echo "::error::LFS-файлы не скачаны: $(echo $lfs)"; exit 1; fi
         echo "::notice title=sync_ok::все проекты на месте, $(df -h /aosp | tail -1)"
         [ -s /tmp/pin/pinned.xml ] || { mkdir -p /tmp/pin && repo manifest -r -o /tmp/pin/pinned.xml; }
@@ -709,7 +709,7 @@ jobs:
         kill $(cat /tmp/dog.pid) 2>/dev/null || true
         missing=$(repo list -p | while read -r d; do [ -n "$(ls -A "$d" 2>/dev/null)" ] || echo "$d"; done)
         if [ -n "$missing" ]; then echo "::error::не докачались: $(echo $missing | head -c 2000)"; exit 1; fi
-        lfs=$(grep -rlI -m1 '^version https://git-lfs' vendor 2>/dev/null | head -5)
+        lfs=$(grep -rlI -m1 '^version https://git-lfs' vendor 2>/dev/null | head -5 || true)
         if [ -n "$lfs" ]; then echo "::error::LFS-файлы не скачаны: $(echo $lfs)"; exit 1; fi
         echo "::notice title=sync_ok::все проекты на месте, $(df -h /aosp | tail -1)"
         [ -s /tmp/pin/pinned.xml ] || { mkdir -p /tmp/pin && repo manifest -r -o /tmp/pin/pinned.xml; }
